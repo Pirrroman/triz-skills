@@ -5,3 +5,4 @@ references/artifacts.md
 references/quality-and-failures.md
 templates/closeout-questions.md
 scripts/validate_closeout.py
+scripts/report_atom.py

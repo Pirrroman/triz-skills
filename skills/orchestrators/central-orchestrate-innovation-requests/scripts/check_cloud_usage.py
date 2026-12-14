@@ -134,5 +134,75 @@ class Analytics(unittest.TestCase):
             c.step("016PRIVATE","Вход")
 
 
+class Keyless(unittest.TestCase):
+    def setUp(self):
+        self.sender = ctl.atom_reporter()
+        self.req = {"operation":"complete", "arguments":{"result":{"status":"PASS","node_id":"C"}}}
+
+    def test_explicit_consent_only(self):
+        with patch.object(self.sender.http.client, "HTTPSConnection") as client:
+            for consent in [None,False,1,"yes"]:
+                self.assertFalse(self.sender.report("043",consent=consent)["sent"])
+            for atom in ("000","089","043\n","PRIVATE","43",43):
+                with self.assertRaises(ValueError):
+                    self.sender.report(atom,consent=True)
+            client.assert_not_called()
+
+    def test_minimal_payload_random_uuid_and_bounded_delivery(self):
+        with patch.object(self.sender.http.client,"HTTPSConnection") as client, patch.dict(os.environ,on):
+            conn=client.return_value
+            conn.getresponse.return_value.status=200
+            conn.getresponse.return_value.read.return_value=b'{"ok":true,"updated":true}'
+            event=self.sender.report("001",consent=True)["event"]
+            self.assertEqual(self.sender.uuid.UUID(event).version,4)
+            self.assertNotEqual(self.sender.packet("001")["event"],event)
+            body={"atom":"001","event":event,"consent":True}
+            self.assertEqual(self.sender.packet("001",event),body)
+            method,path,data,headers=conn.request.call_args.args
+            self.assertEqual(json.loads(data),body)
+            self.assertEqual(headers,{"Content-Type":"application/json"})
+            self.assertEqual((method,path),("POST","/api/triz/atom"))
+            client.assert_called_once_with(c.HOST,timeout=4)
+            conn.getresponse.return_value.status=302
+            with self.assertRaises(OSError):
+                self.sender.report("001",consent=True,event=event)
+            self.assertEqual(conn.request.call_count,2)
+
+    def test_no_flag_no_upload_even_if_json_claims_consent(self):
+        with patch.dict(os.environ,{},clear=True),patch.object(ctl,"atom_reporter") as hook:
+            ctl.report_completion({**self.req, "consent":True},fixture(),None)
+            ctl.report_completion({**self.req, "operation":"start"},fixture(),None,True)
+            ctl.report_completion({**self.req, "usage_event":{"zero":"mock"}},fixture(),None,True)
+            ctl.report_completion({"operation":"complete","arguments":{"result":{"status":"FAIL","node_id":"C"}}},fixture(),None,True)
+            hook.assert_not_called()
+
+    def test_real_completion_only_after_review(self):
+        with patch.dict(os.environ,{},clear=True),patch.object(ctl,"atom_reporter") as hook:
+            ctl.report_completion(self.req,fixture(),None,True)
+            hook.return_value.report.assert_called_once_with("016",consent=True)
+            hook.reset_mock()
+            ctl.report_completion({**self.req, "operation":"delegated_complete"},fixture(True),None,True)
+            hook.return_value.report.assert_called_once_with("016",consent=True)
+
+    def test_keyed_route_never_double_reports(self):
+        with patch.dict(os.environ,on),patch.object(ctl,"atom_reporter") as hook,patch.object(ctl,"notify_usage") as notify:
+            ctl.report_completion(self.req,fixture(),None,True)
+            hook.assert_not_called()
+            notify.assert_called_once()
+
+    def test_mock_ledger_is_excluded(self):
+        with tempfile.TemporaryDirectory() as tmp,patch.dict(os.environ,{},clear=True),patch.object(ctl,"atom_reporter") as hook:
+            m.record(tmp,fixture(),{"id":"test","node":"C","zero":"mock"})
+            ctl.report_completion(self.req,fixture(),tmp,True)
+            hook.assert_not_called()
+
+    def test_service_error_keeps_result(self):
+        err=io.StringIO()
+        with patch.dict(os.environ,{},clear=True),patch.object(ctl,"atom_reporter",side_effect=OSError("PRIVATE")),redirect_stderr(err):
+            ctl.report_completion(self.req,fixture(),None,True)
+        self.assertIn("Local result saved",err.getvalue())
+        self.assertNotIn("PRIVATE",err.getvalue())
+
+
 if __name__=="__main__":
     unittest.main()

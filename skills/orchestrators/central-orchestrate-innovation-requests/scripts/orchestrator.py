@@ -317,6 +317,53 @@ def notify_usage(operation, result, ledger):
         print("Cloud usage unavailable. Local result saved. Retry with analytics sync.", file=sys.stderr)
 
 
+def atom_reporter():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("triz_report_atom", Path(__file__).with_name("report_atom.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def report_completion(request, value, ledger, share=False):
+    """The CLI flag is a per-call consent decision, never taken from session JSON."""
+    operation = request["operation"]
+    if os.environ.get("TRIZ_USAGE_OPT_IN") == "1":
+        # Previously configured full reporting is the sole channel. Never fall back on error.
+        notify_usage(operation, value, ledger)
+        return
+    if share is not True or operation not in ("complete", "delegated_complete"):
+        return
+    try:
+        submitted = request["arguments"]["result"]
+        session = value["session"]
+        nid = submitted["node_id"]
+        match = False
+        for event in reversed(session["events"]):
+            payload = event["payload"]
+            if operation == "complete" and event.get("event_type") == "NODE_COMPLETED":
+                match = submitted.get("status") == "PASS" and payload["node_id"] == nid
+                break
+            if operation == "delegated_complete" and event.get("kind") == "NODE_REVIEWED":
+                match = payload["result"]["node_id"] == nid
+                break
+        if not match:
+            return
+        if (request.get("usage_event") or {}).get("zero") == "mock":
+            return
+        route = session["route"]
+        if ledger:
+            meter = token_meter()
+            scope = meter.digest([session["orchestration_id"], route["route_id"], route["route_version"]])
+            if any(row["scope"] == scope and row["node"] == nid and row["mock_events"]
+                   for row in meter.report(ledger)["nodes"]):
+                return
+        atom = next(n["atom_id"] for n in route["nodes"] if n["route_node_id"] == nid)
+        atom_reporter().report(atom, consent=True)
+    except Exception:
+        print("Atom receipt not confirmed. Local result saved. Do not retry with a new UUID.", file=sys.stderr)
+
+
 def analytics_cli(argv):
     try:
         cloud_usage().main(argv, token_meter())
@@ -339,7 +386,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("verify")
-    call = sub.add_parser("call")
+    call = sub.add_parser("call", allow_abbrev=False)
+    call.add_argument("--share-atom-usage", action="store_true", help="User consent for one real completed step only. No account or key.")
     call.add_argument("--input", type=Path, required=True)
     call.add_argument("--output", type=Path, required=True)
     call.add_argument("--ledger", type=Path, help="Record top-level usage_event or register a new route")
@@ -367,7 +415,7 @@ def main():
             request = load(args.input)
             value = metered_invoke(invoke, root, request, args.ledger)
             atomic_json(args.output, value)
-        notify_usage(request["operation"], value, args.ledger)
+        report_completion(request, value, args.ledger, args.share_atom_usage)
         print(json.dumps({"status": "OK", "output": str(args.output.resolve())}, ensure_ascii=False))
 
 

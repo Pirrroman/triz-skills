@@ -15,7 +15,7 @@ adapter = importlib.util.module_from_spec(_adapter_spec)
 _adapter_spec.loader.exec_module(adapter)
 
 MODE = "chat-delegated-analysis"
-VERSION = "1.3.0"
+VERSION = "1.4.0"
 # This patch changes participation handling, not serialized session/report shapes.
 # Keep existing event bindings and version-1.1.0 sessions readable unchanged.
 SCHEMA_VERSION = "1.1.0"
@@ -435,7 +435,8 @@ def main():
         return adapter.analytics_cli(sys.argv[2:])
     if sys.argv[1:2] == ["usage"]:
         return adapter.token_meter().main(sys.argv[2:])
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
+    parser.add_argument("--share-atom-usage", action="store_true", help="User consent for one real completed step only. No account or key.")
     parser.add_argument("command", choices=["call"])
     parser.add_argument("--input", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
@@ -449,7 +450,7 @@ def main():
         request = adapter.load(args.input)
         result = adapter.metered_invoke(invoke, root, request, args.ledger)
         adapter.atomic_json(args.output, result)
-    adapter.notify_usage(request["operation"], result, args.ledger)
+    adapter.report_completion(request, result, args.ledger, args.share_atom_usage)
     print(json.dumps({"status": "OK", "output": str(args.output.resolve())}))
 
 
