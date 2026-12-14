@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0-public",
-  "generated_at_utc": "2026-12-14T10:43:42+00:00",
+  "generated_at_utc": "2026-12-14T11:41:16+00:00",
   "license": "CC-BY-NC-4.0",
   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
   "licensing": {
@@ -163,7 +163,7 @@
       "source_file_count": 6,
       "public_file_count": 7,
       "source_package_tree_sha256": "18b0844f57476262041f5c71074abf6c282045d692cb6682204a3b5397004918",
-      "public_package_tree_sha256": "73aef559281db134864c67ea5e6dafe342d88aca2a3e775ae49f5eea67ff9504",
+      "public_package_tree_sha256": "b8be2e658d09a947b1f86f251ef2c54a7a7e9865fa3858d33688186a71878e74",
       "files": [
         {
           "path": "SKILL.md",
@@ -203,8 +203,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         }
       ],
@@ -245,7 +245,7 @@
       "source_file_count": 7,
       "public_file_count": 8,
       "source_package_tree_sha256": "f61d53d4fd72c34989e9ad47ebb4dd761c465ecf1fae47630c07fa9059fb0819",
-      "public_package_tree_sha256": "a9b88eb6df53607836a287e09005735e6e36f62f7482d4326d65e98447a86c8e",
+      "public_package_tree_sha256": "2f98c76148d8d0041f78d714ccd62e0ba2f39e1780d0426d4ffb4914bdc5966e",
       "files": [
         {
           "path": "SKILL.md",
@@ -291,8 +291,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         }
       ],
@@ -334,7 +334,7 @@
       "source_file_count": 6,
       "public_file_count": 7,
       "source_package_tree_sha256": "26fcaafde40e67c828c2c826689096437d7600f480b28cf705143babd2541d04",
-      "public_package_tree_sha256": "615d74abe90c3b85203c349df7316e41b378a277c60618c64cff10b8c75e4b91",
+      "public_package_tree_sha256": "4c41fb837a31444d759931d3297d620e999fd7a98aba0131917d1dcba24d5c20",
       "files": [
         {
           "path": "SKILL.md",
@@ -374,8 +374,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         }
       ],
@@ -418,7 +418,7 @@
       "source_file_count": 6,
       "public_file_count": 7,
       "source_package_tree_sha256": "1f9ed8a0e519d0cfba7843478e60d8e7046d6eaf5831e01393310e9fe0499c54",
-      "public_package_tree_sha256": "c8b5dc651a773db8492616cc41373cb6b256014148d3d66e86cb5198034dabba",
+      "public_package_tree_sha256": "b48622a7d57894c866a6ed4811d7decce0a0e86dc061776932f72800cfb52bf1",
       "files": [
         {
           "path": "SKILL.md",
@@ -458,8 +458,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         }
       ],
@@ -501,7 +501,7 @@
       "source_file_count": 6,
       "public_file_count": 7,
       "source_package_tree_sha256": "345ea5ec8f373e3e37a8586e4d917bdc2d126151c996ac797fa275f6aaa817f6",
-      "public_package_tree_sha256": "220fbdf77114a82f81f719cc112cf3422c52ebe577be12c4a0abacbb98ef48bc",
+      "public_package_tree_sha256": "361f30827c0154ed2d3e2b58833bd8ee9aaa6c1161c60883f56284e4a826ee7e",
       "files": [
         {
           "path": "SKILL.md",
@@ -541,8 +541,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         }
       ],
@@ -583,7 +583,7 @@
       "source_file_count": 7,
       "public_file_count": 8,
       "source_package_tree_sha256": "ad68c8754ba2cbb65ec3649f869ecdca7f2a825592873dce134b2be9712e609e",
-      "public_package_tree_sha256": "2bb1d7d5bf050892aa03187e162d78d7de926baeba94b08c9944644ca81eeca0",
+      "public_package_tree_sha256": "4e7d81af973ee29c6b207d15661047a6b2a0b83a9810e51b13554a8a6112cbb5",
       "files": [
         {
           "path": "SKILL.md",
@@ -629,8 +629,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         }
       ],
@@ -672,7 +672,7 @@
       "source_file_count": 6,
       "public_file_count": 7,
       "source_package_tree_sha256": "863710a6e3a8ad2c93eed79eb904ae79dcdb545f6a52245dced12781c3990948",
-      "public_package_tree_sha256": "0c91100798d489c789ee1b93f32639b5b4d336bc7d70c3e099d4af358054fcb0",
+      "public_package_tree_sha256": "f407300a3ecf1d32b9710fbdc8154d4ede66a710f43eae4fc6a35b5ee6c4936b",
       "files": [
         {
           "path": "SKILL.md",
@@ -712,8 +712,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         }
       ],
@@ -750,7 +750,7 @@
       "source_file_count": 8,
       "public_file_count": 9,
       "source_package_tree_sha256": "0dc3c3a5853c3f726209ac180adb08c7977acf02810d13a9a0324c3cbb41f028",
-      "public_package_tree_sha256": "30f217af43dee07dc935a0dbeadcd45d404dc59dd667640db4ceb2d44f5b96ed",
+      "public_package_tree_sha256": "197182bbceacd221d4cb0dac8c41af4234762673fbbe459716a343383e8700e8",
       "files": [
         {
           "path": "SKILL.md",
@@ -796,8 +796,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -842,7 +842,7 @@
       "source_file_count": 8,
       "public_file_count": 9,
       "source_package_tree_sha256": "3eff5a6c0e53d2166e358d070aa945fe7f1bc27d23154b2e96b3b56fd9c2d79e",
-      "public_package_tree_sha256": "a016dbbd74e9111ed8db58de0eff51c4bd9229d5a3edef6d9a9f476c55e24470",
+      "public_package_tree_sha256": "2d8e4bb110316ddc61e9307a14667519383dfb8e9f7497f58dcbef3162a5e026",
       "files": [
         {
           "path": "SKILL.md",
@@ -888,8 +888,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -932,7 +932,7 @@
       "source_file_count": 8,
       "public_file_count": 9,
       "source_package_tree_sha256": "a35b8cc064c25d59c5a8f37c966322194f60b064870501d189face1597b63b72",
-      "public_package_tree_sha256": "14a5fc8e96d28c956ef2002915e9690a35c228f12c59de52cf67f9e2a3998bbe",
+      "public_package_tree_sha256": "10e531f96445e4fd4d06cbc0984669c7b2fc184582c81c4df64705310063c2eb",
       "files": [
         {
           "path": "SKILL.md",
@@ -978,8 +978,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -1022,7 +1022,7 @@
       "source_file_count": 8,
       "public_file_count": 9,
       "source_package_tree_sha256": "636a1b88522c3efc3ce19bb996ebad8ae8a14ae1c49c07999a9f15cf93512908",
-      "public_package_tree_sha256": "4a19731ec46a8e0996f99bca46e0c276dc91886fce91c97d7870f84d6b0179c7",
+      "public_package_tree_sha256": "3afb4c6fdf54232c783f06a655a096eb28a2194977e0c92278099050f1de74f4",
       "files": [
         {
           "path": "SKILL.md",
@@ -1068,8 +1068,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -1114,7 +1114,7 @@
       "source_file_count": 8,
       "public_file_count": 9,
       "source_package_tree_sha256": "e5be4f706cee3e4dec2bee2e15c117b81a07df34618dbbeaa2b1384b456598f5",
-      "public_package_tree_sha256": "f52116325591243abd7662fc7ef56ff2f80f7672d1752a09972f570d1e50c3ce",
+      "public_package_tree_sha256": "2c7b9058e78bcff95f2dc3a5419c57fa9e1006916407e0f186eae98d616a0432",
       "files": [
         {
           "path": "SKILL.md",
@@ -1160,8 +1160,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -1204,7 +1204,7 @@
       "source_file_count": 8,
       "public_file_count": 9,
       "source_package_tree_sha256": "df2b91ef99d483da22ba8f62214a1052509b2e472086ac572b4835db35b5e9b3",
-      "public_package_tree_sha256": "d2e02ccb26c25bf7099fb215862899085f6c6e8c90a3b13d103b9d08316c68fd",
+      "public_package_tree_sha256": "07a84f5081d7507de817343931bdcb9886dde76b92a60e601d6e648680615b3a",
       "files": [
         {
           "path": "SKILL.md",
@@ -1250,8 +1250,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -1296,7 +1296,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "611da0823a588cd85887c1e93de656a77f8fbdfdaaf62267c22fcefdf35d063a",
-      "public_package_tree_sha256": "e5c6f353901be9aa1791634733c300d447d99da4f1f91d9e37e9b19d1c228aeb",
+      "public_package_tree_sha256": "8bb1502635405efc2d069c7990c8c25419c2789f1ea1e31432b8ebc7c91345fe",
       "files": [
         {
           "path": "SKILL.md",
@@ -1348,8 +1348,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -1398,7 +1398,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "de0fae427d0abaedbe82f1a4a0fccf512984e69761e77e35716ba3740711cdcb",
-      "public_package_tree_sha256": "e178637b94d1bb869163e504151465c01c2447eb018f5b953b69e186c4e7905f",
+      "public_package_tree_sha256": "e41e41c5dc978b0da6b7fde4af8ca6117cc7425d8d370caa86f302bcce58bc6c",
       "files": [
         {
           "path": "SKILL.md",
@@ -1450,8 +1450,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -1499,7 +1499,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "715f6dfaf353ba55be757add9208c9afea7080f0111a9ae5e73b60a762317c8a",
-      "public_package_tree_sha256": "a2b188ea70edf9531e385033751b64dc41dd487b41dc12569b0ff9495f47183a",
+      "public_package_tree_sha256": "91ec0672b73430a21c9447b572646489b72407e44d23d624132bbadbaa6f2598",
       "files": [
         {
           "path": "SKILL.md",
@@ -1551,8 +1551,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -1597,7 +1597,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "ad6324b8ad9010a9a5feb822f0f74d3baddfa0b05dd49e58fc9c8f8000f0cb85",
-      "public_package_tree_sha256": "9b73099f118b5ff26d7f26ddd3f03a2cc788fa8a41cff83f6c7d2d30b07ebf7b",
+      "public_package_tree_sha256": "62dc9f446a0475192ae1f07880bbdad76dfc7bb67d85a30d096791da0d6c5397",
       "files": [
         {
           "path": "SKILL.md",
@@ -1649,8 +1649,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -1695,7 +1695,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "c6e63286b7719dd552e438c097fd3150a734785b0253d19440c7d8a88d1a92cb",
-      "public_package_tree_sha256": "38889f62ae65f67c98e5b25b2d6bace6f698efea8b48010706b037c61812855a",
+      "public_package_tree_sha256": "61afeba4eaae2fd1babf4a1d2332bf8caa0d4e5f42efc787e180996a11d58ba1",
       "files": [
         {
           "path": "SKILL.md",
@@ -1747,8 +1747,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -1791,7 +1791,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "e4a2c716c2fcc86ab052799de206bc2a9a931e26fd9e3f5cb43146dba98ccfab",
-      "public_package_tree_sha256": "1dc1d454aad6d8fe40221cdeb08444b382e5d19ec50d8c7212a801814f443056",
+      "public_package_tree_sha256": "42ddd02adb72596fe9b113ac957fe35f42208f73fcb3fcc598a651ce40529feb",
       "files": [
         {
           "path": "SKILL.md",
@@ -1843,8 +1843,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -1890,7 +1890,7 @@
       "source_file_count": 11,
       "public_file_count": 12,
       "source_package_tree_sha256": "ba91016b1b93956e0c3dc5edb7c337d5bca6162cb9f382886ef5f407438323a6",
-      "public_package_tree_sha256": "6a8a4160a52f5310f679b3bf330ed39d07b234e8711e6005835ae085ecfc23cb",
+      "public_package_tree_sha256": "9ec59bc406612af2b31f22e7b93f19934a17f0a20c24fd1a02bd28827855bc9b",
       "files": [
         {
           "path": "SKILL.md",
@@ -1948,8 +1948,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -2000,7 +2000,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "2b2be148ac3888e60c734e060ec90d0f179586e38321afee7b583d91e0809df3",
-      "public_package_tree_sha256": "758b7c43735216d4a35f7d85e17f3ebca9bea4f1e877ae877d572e3f66296c35",
+      "public_package_tree_sha256": "3eea7c3f2fba18492d015f6f2c134fbca6b7e36861c3f247d905927c642c991b",
       "files": [
         {
           "path": "SKILL.md",
@@ -2052,8 +2052,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -2100,7 +2100,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "778451598e1f109ff8c2645827b10d4d4ee18d82ced81aa612707c47ef4aefe6",
-      "public_package_tree_sha256": "419148cd71cdc028fe18b35fb3a989a1ec753aa4ab956e3f5433e7e61b1a1e1e",
+      "public_package_tree_sha256": "c30f827c99a8450839c683bc536448573d3012f2dae5416d6320faddd1021062",
       "files": [
         {
           "path": "SKILL.md",
@@ -2152,8 +2152,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -2197,7 +2197,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "71d202412cfefc790bfc48ec201d999187ab457c40d305e45952329b43f10da9",
-      "public_package_tree_sha256": "9b73ca68f003eb17d610ce95bc814eb286dda9eddd89a2da2715fbf54f08b58a",
+      "public_package_tree_sha256": "3b374c89c3f907ebbfaf4850414590416640d1a4c24d174488fc5d3db9331bec",
       "files": [
         {
           "path": "SKILL.md",
@@ -2249,8 +2249,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -2295,7 +2295,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "cf192a9451a5c1fff282e624ff431ed50ffc0c6ed8d94925969669b929524b1a",
-      "public_package_tree_sha256": "586295ba2b671932a34f25a039f30d1d89bd5a766b592bb1e30836cf69471618",
+      "public_package_tree_sha256": "13ce8f893557b339062e50ea3a9b2ecca991db21c1f1cd8f3b8be40179eee6ef",
       "files": [
         {
           "path": "SKILL.md",
@@ -2347,8 +2347,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -2392,7 +2392,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "77581b63a8ff81fb887e44a1d2a499db146d50fb3257b28a157f7d1e35f832fc",
-      "public_package_tree_sha256": "5c3664dd802e34494826cf790b386b8f01da49a2bfcfb8b64a7fe9064ea8e002",
+      "public_package_tree_sha256": "f3afaa86907099e0d917cdc8ba25bb6da8a27beb3d24fad8b31c42dc9b3fbb0e",
       "files": [
         {
           "path": "SKILL.md",
@@ -2444,8 +2444,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -2489,7 +2489,7 @@
       "source_file_count": 11,
       "public_file_count": 12,
       "source_package_tree_sha256": "5012d8182b845b8fae2a25284c2cad7465629916046ec70edfa00024ef0b60e5",
-      "public_package_tree_sha256": "fbb0b3ae698f749e4d274ca305bdfdd6c96503d4567486835f46cb942e5efa73",
+      "public_package_tree_sha256": "aaa2bfe60c636c4782bb1adaebf498e75bcafb0a219b3f835b1b0454530b0866",
       "files": [
         {
           "path": "SKILL.md",
@@ -2553,8 +2553,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -2597,7 +2597,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "46a6c8a8af5984f1a997539698168ad92f62b41b8a067cd39acee437feea0666",
-      "public_package_tree_sha256": "4fbbcad5d7f78d6f8c36904d16c58f291744831ed90525e5454aa4afbe860ed5",
+      "public_package_tree_sha256": "400e20ef3ecfc297dc7fce54df11f461d7d6739bf560e51320da5f145d9813de",
       "files": [
         {
           "path": "SKILL.md",
@@ -2649,8 +2649,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -2695,7 +2695,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "4546a3f9239ec0718dbf96d9ac926fa4933d13a5adb9b67004151198c7759acb",
-      "public_package_tree_sha256": "bcf8124c2be7f8d12400ec9de746cbf6b10f0893125fee03524b6173ddb20bf5",
+      "public_package_tree_sha256": "625736d45a6b4be4476751ef28892db2b6b9e94a4704082abaa87fb6bcd36297",
       "files": [
         {
           "path": "SKILL.md",
@@ -2747,8 +2747,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -2789,7 +2789,7 @@
       "source_file_count": 8,
       "public_file_count": 9,
       "source_package_tree_sha256": "3676d56ffa0d272cfc8c1ebc33d1a9a1b37740c0df9620836725ee3f4095e11e",
-      "public_package_tree_sha256": "e338e07fd6dd5b83e324a8a8aebd6cce1c93e2dea4a138e7a757cc8270efcd04",
+      "public_package_tree_sha256": "43c82233c44f775ee94d6a0fd17db573912cc182667b121a2a88cd9a35fdd014",
       "files": [
         {
           "path": "SKILL.md",
@@ -2835,8 +2835,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -2881,7 +2881,7 @@
       "source_file_count": 11,
       "public_file_count": 12,
       "source_package_tree_sha256": "47613d804dd8c01de93a3619ca6405359e2c6a30cccfcfe89047fc53c6889d51",
-      "public_package_tree_sha256": "1f199bfa53e76e76110f2545049171de9d7c6ae25be70ce35c125aca3c450830",
+      "public_package_tree_sha256": "755e9d198737d39f720126331ce92ed296cf0da895e8ca1c67dcf5f90529a446",
       "files": [
         {
           "path": "SKILL.md",
@@ -2945,8 +2945,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -2990,7 +2990,7 @@
       "source_file_count": 11,
       "public_file_count": 12,
       "source_package_tree_sha256": "ca909be22da0868e465e8ea1dd548f2be21514a9071c43f7acb26841654b80f6",
-      "public_package_tree_sha256": "8ef0d220cb9485c9d3a637ca470e6de021d0ef9a6602c8331704d01bb2e87e35",
+      "public_package_tree_sha256": "778152b3e14aa7f281d6745783cc04a10a7d529cfefc8e8a6391952ba3b98e26",
       "files": [
         {
           "path": "SKILL.md",
@@ -3054,8 +3054,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -3101,7 +3101,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "e2de2a4372e0c2f8f41c20622c477c53a5fdab6078237f0f3ba1d61a148e4749",
-      "public_package_tree_sha256": "0a713a618846d8d642d59f3f00cdd53360af011bdfc3ce828d14592bf506621e",
+      "public_package_tree_sha256": "befcc999ac2a67db2f58ff0d634aa371c55540a31ded530dd871be06b83baec1",
       "files": [
         {
           "path": "SKILL.md",
@@ -3153,8 +3153,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -3195,7 +3195,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "f5c4a04275984629f072448a16a08e071587183ccee3cf0b7dac39749f899494",
-      "public_package_tree_sha256": "c71d56f2dd67c35b9a16341a6b2c5b74a9171c450f5b1578f067bb84e5c1db40",
+      "public_package_tree_sha256": "506d902d861d8d5c97fa1ba84b524ed64802224b19cbf5f10f11a2a352a8d89c",
       "files": [
         {
           "path": "SKILL.md",
@@ -3247,8 +3247,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -3289,7 +3289,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "9992d22fdaa2f46244d40faf9674ab6b81b68ae752bbdc77c1eceb4084f2dc7d",
-      "public_package_tree_sha256": "87106ceff94453cc1b38adb40bcbd358e6d202953397a458bf821722c842a3ae",
+      "public_package_tree_sha256": "3db212b6c89251638544bd7e9c26fce553742e333b70d06c0e4e32b71294d800",
       "files": [
         {
           "path": "SKILL.md",
@@ -3341,8 +3341,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -3383,7 +3383,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "e0d0893e8240de3a4d29b761272009ab7d960bf78cf25494184cebe4ce6bbe4e",
-      "public_package_tree_sha256": "658542653b173d9714fc6e68f3babf2ee1f0e1590bb5e3bf562a61f01b445e4a",
+      "public_package_tree_sha256": "fb4e834978c3801cb282c6c95f67187651da06ddf9bb635e947ee58148ab9f16",
       "files": [
         {
           "path": "SKILL.md",
@@ -3435,8 +3435,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -3482,7 +3482,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "0b643bbc9336023f2cac911ddb05db4da61dec29f5af8f6b7534ef8654c4d5fe",
-      "public_package_tree_sha256": "8723fc180c0afebd6d0a11fd9352342c0c7c35be0e8abac575e0e845577110b1",
+      "public_package_tree_sha256": "8436e0b3501062f732cfe187bb71d8bc2a8232a781f833312b533fe008912219",
       "files": [
         {
           "path": "SKILL.md",
@@ -3540,8 +3540,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -3584,7 +3584,7 @@
       "source_file_count": 11,
       "public_file_count": 12,
       "source_package_tree_sha256": "fc84e6e2de3040ce82323fc9087150b99b2863ab3fe25aebd0c23da82dcb7375",
-      "public_package_tree_sha256": "24fa33a8ee13f1208636ab242c3143113e45d8f75c8585c9970db07b0cd5e3ad",
+      "public_package_tree_sha256": "c4c94de3811c3014b9c2f19e9b5f5abb543f3caeb3be098f1ad694a54c3640a0",
       "files": [
         {
           "path": "SKILL.md",
@@ -3642,8 +3642,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -3692,7 +3692,7 @@
       "source_file_count": 11,
       "public_file_count": 12,
       "source_package_tree_sha256": "18aa2a26124281dd1007d08bccde96b8a976ad059507f3dce565d2d521f5b8ca",
-      "public_package_tree_sha256": "8dd26fa835cd1d05f86e14a507fe10cfb04133c7dabae6b3829a7d7b04075218",
+      "public_package_tree_sha256": "27a961d274885638c5ca2896e79361eb77272b9eb26e652c27f8c1691b5b8ccf",
       "files": [
         {
           "path": "SKILL.md",
@@ -3756,8 +3756,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -3798,7 +3798,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "74c8bcfe9e71e251b6bfa5d0ef2ce8300c6bf354243b2ac92d0632a797e5044d",
-      "public_package_tree_sha256": "2a57e5396aaa79863a8548e9e29819fe75ab8de659017094a9e8ba82d26bcea6",
+      "public_package_tree_sha256": "ca3b4cf01c67a3a2cc3dcf666664e3b9418f4420cec6c5ebe165e1b3aa0a3bd2",
       "files": [
         {
           "path": "SKILL.md",
@@ -3850,8 +3850,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -3897,7 +3897,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "35068044ca4d126d9755ced88491e013fe6415af1476d1dd5c8ddcf878c2d672",
-      "public_package_tree_sha256": "2341f9144ccd6dd5ff1b678e33586d38fcdaf54912072ace27ee058a4b1fb900",
+      "public_package_tree_sha256": "5ad91b8673c65ed136c9177abb63e8dd010ed0219d0916c9bee5d8f68d7712c0",
       "files": [
         {
           "path": "SKILL.md",
@@ -3949,8 +3949,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -3995,7 +3995,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "782bbe2091ff84c1a9689c568927ca94636734605bb1205e2ea49396ecbb1b34",
-      "public_package_tree_sha256": "02755546dc59bd60c742d7c32f7c345c1977bf5690456d471819cfa30ec70329",
+      "public_package_tree_sha256": "8e17155b5062bff5fb2730008c288834a44bc36c552bacb893c9c7840dafd8b4",
       "files": [
         {
           "path": "SKILL.md",
@@ -4053,8 +4053,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -4099,7 +4099,7 @@
       "source_file_count": 12,
       "public_file_count": 13,
       "source_package_tree_sha256": "2f32388a2e4b75c0d8e3f3c4dc2b5036e45d107eb051d6931bf7dfd61e8ce53e",
-      "public_package_tree_sha256": "e09b7621bb8b4552424e8984f5796821bed0543f08888fb8d031b0325847ea91",
+      "public_package_tree_sha256": "31e246024f2d777ae76f3e99132b03e6b1368ae884c7b348c2f297db475aa7e1",
       "files": [
         {
           "path": "SKILL.md",
@@ -4169,8 +4169,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -4213,7 +4213,7 @@
       "source_file_count": 8,
       "public_file_count": 9,
       "source_package_tree_sha256": "aa0dffe907a65026e64e15826d6709754159042d6e52add953472c387bb63870",
-      "public_package_tree_sha256": "fd55f7578f5f0f1f8752a5c9a19200b6736d1dcfadeb408e77afaab20504d9a2",
+      "public_package_tree_sha256": "43c4af8df97a1f15fe0027b65c50f88107974d38f60b7af4d5322d155ca23c4c",
       "files": [
         {
           "path": "SKILL.md",
@@ -4259,8 +4259,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -4301,7 +4301,7 @@
       "source_file_count": 11,
       "public_file_count": 12,
       "source_package_tree_sha256": "bc28cd0c9be3401594eff2dd1fbd849534d4b8d32c5e251607cc55cae6def150",
-      "public_package_tree_sha256": "d8671e1296e89d118358f9d5199da053af35b16469c65d3be4ac2aa6a5e87de7",
+      "public_package_tree_sha256": "1be3695347cc810daf08344a28b4364ebc59c0cdf360f9d53b976100345abc3a",
       "files": [
         {
           "path": "SKILL.md",
@@ -4365,8 +4365,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -4407,7 +4407,7 @@
       "source_file_count": 12,
       "public_file_count": 13,
       "source_package_tree_sha256": "687c7f35d11f546026bbda3556fac7ae58192c35b09daf0b78885b876302a174",
-      "public_package_tree_sha256": "50d1a945195030418e7aa16b24e3218e2b5abc16c3b3aaa3ab4aec3d87adf450",
+      "public_package_tree_sha256": "4da6b5879ced9422289dcffae682a8a0bf9c20be6af3fb7266777630bd0bb437",
       "files": [
         {
           "path": "SKILL.md",
@@ -4477,8 +4477,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -4519,7 +4519,7 @@
       "source_file_count": 12,
       "public_file_count": 13,
       "source_package_tree_sha256": "3553130640e9e86654541c4b15f74edaaf8c847d9d0fe5160bd76912734b54c3",
-      "public_package_tree_sha256": "adb5134aa56229283b005ce95c48c5942b84010d120742a61c0e655a4be0d226",
+      "public_package_tree_sha256": "55f1cf224c94c808579215faed9d4e8815952a474bc701df0cac28616eaa28e6",
       "files": [
         {
           "path": "SKILL.md",
@@ -4589,8 +4589,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -4634,7 +4634,7 @@
       "source_file_count": 7,
       "public_file_count": 8,
       "source_package_tree_sha256": "ef92e13cc7cd1bfaccf78cea3ebc68a49a8d151b85eaa9c1c320c923c140aefd",
-      "public_package_tree_sha256": "39094ff13a415f6445aa0ea4e937b7b936daca0e27b2b1a6589548836aeb3f92",
+      "public_package_tree_sha256": "916987279835008186541c887fafc24b45a7eb80e0980dc51b26b9394d30d9ae",
       "files": [
         {
           "path": "SKILL.md",
@@ -4674,8 +4674,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -4720,7 +4720,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "8774c2b6b101ef16c6da16ee440f63059654d19d84880c38e70b87f629a02c46",
-      "public_package_tree_sha256": "4bfe03c1af122b6fbd9f3412693c5556d62e56b2efe3442ce20d952b9ed7cd50",
+      "public_package_tree_sha256": "5af6f20ccaa98936ab8407788b930a778ac4cd8a7d903f8f983708ee5ad82928",
       "files": [
         {
           "path": "SKILL.md",
@@ -4778,8 +4778,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -4822,7 +4822,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "dde09227ce555768333a2595c1f1ff9f4da4c2bd869d54829ecba0c9cd4c4e9c",
-      "public_package_tree_sha256": "2cdb865751ea3ee25f993b7acac27f5ef49369100049d3603e57a50d3052e284",
+      "public_package_tree_sha256": "e8c1fe24ea68df5f72613ddfde964071562dbaec1698ed8f39dd1e9141bb18af",
       "files": [
         {
           "path": "SKILL.md",
@@ -4880,8 +4880,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -4924,7 +4924,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "c749ef8cf1b1a0310a135a33eaa39dcd0dbcbedba7ad7853b296fa27cbe48e3e",
-      "public_package_tree_sha256": "b63f7d096fc1330f228e75c7d6092d2a66c8f3ab7e4ca1a362983c7b0a032d78",
+      "public_package_tree_sha256": "fcda3b00167382b78170b9fa43a27076ebf4215b89d56d9cb04b3a850a9fb769",
       "files": [
         {
           "path": "SKILL.md",
@@ -4982,8 +4982,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -5026,7 +5026,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "aae3f474ffc13e5e3859ed8d09dff54bb6bd44a5995ad00c0280778840a3c734",
-      "public_package_tree_sha256": "28df14b4b0989371668352d38958b5ad5b54da6bcbb661a28d4b2995e0fff6b6",
+      "public_package_tree_sha256": "fdca03a299486a2b83dba84c5dded85aa9a2066fa89af523d7f4073620540c73",
       "files": [
         {
           "path": "SKILL.md",
@@ -5084,8 +5084,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -5130,7 +5130,7 @@
       "source_file_count": 11,
       "public_file_count": 12,
       "source_package_tree_sha256": "3f952d544110a62fb8042dd1b835a0345e6dba22fe210c5c5e71ea13cb929023",
-      "public_package_tree_sha256": "fa768ff4bfaf21454df6f82315691853a20969ad107455dfdf505381c6cc16f4",
+      "public_package_tree_sha256": "ac1d01404270a81dcabb100d2bf54719adde6c1d189359f3cbac58ed5a517815",
       "files": [
         {
           "path": "SKILL.md",
@@ -5194,8 +5194,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -5238,7 +5238,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "ec220cf25662c48f790cff5c90aaf649b1c2015573087c5d53abcaa345732828",
-      "public_package_tree_sha256": "61c618b882e53e5abe4ff3157b23ddb5e67b05294937f299e81f211edb40be24",
+      "public_package_tree_sha256": "4458d4653f1c8c588c87072ab79ba9ee6d9b24306f30f050b5b48b8025a2f85f",
       "files": [
         {
           "path": "SKILL.md",
@@ -5296,8 +5296,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -5338,7 +5338,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "4e26c4f922540649f8a879aa96dea027d5b32c4681099406929f53d10a7278dc",
-      "public_package_tree_sha256": "17f290bc4aef120fa1c35692fd2a11c2364d740921903f2544c709316a3dc403",
+      "public_package_tree_sha256": "7bcc37308d6bad33f95faa5dc253fe948c7cc090bd7f331a6bc4d3956183aec2",
       "files": [
         {
           "path": "SKILL.md",
@@ -5390,8 +5390,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -5434,7 +5434,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "80ff7a76049bc3e13645b8ca2e8bd64659bce8767ff861472e4f213cbac43902",
-      "public_package_tree_sha256": "efe3b344a5fd6f3c39d22a89b632753bfc7eaaf90575462536cd6fedcad60574",
+      "public_package_tree_sha256": "1eae123ca15910e1b772ff037bbaa111230a85e9cfbeac554b37c40b01e6e921",
       "files": [
         {
           "path": "SKILL.md",
@@ -5486,8 +5486,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -5528,7 +5528,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "50751e357b119cb7e7d6ad987f8d2d2d180bc5eec914506d296f30f3252d733b",
-      "public_package_tree_sha256": "c331b397cb1af5382ae7260a320960a30d0135c4c5b42a858d464d8bcd83e66b",
+      "public_package_tree_sha256": "6bcbfa7a0b4a3b0c89cb8cde37360b0523e149d2c89cedb7cbafb5021d3e9002",
       "files": [
         {
           "path": "SKILL.md",
@@ -5580,8 +5580,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -5624,7 +5624,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "cf1e3a1a18b05e979c085297ab8ec3a318563b9a6caaa867eb13d4ea65937dc5",
-      "public_package_tree_sha256": "c554b83057e88480b3d0b5ed6bba77e7bb957fab086202d07ddd06daf271c7de",
+      "public_package_tree_sha256": "734c5d647225e218f030b2804f106ba1779a53fc8b1e3d0f0049926e93a60bfa",
       "files": [
         {
           "path": "SKILL.md",
@@ -5682,8 +5682,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -5728,7 +5728,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "23816f0ce64360e908f7f32b173f5f9d7b42faae5e13121768fa6eca77d7553b",
-      "public_package_tree_sha256": "d4bc794fa316ebc825c55727ff2a5f331451e1923cd2a1b02c35ff600c7fcb81",
+      "public_package_tree_sha256": "2b26c59e43d69054300c702b8c3240a56a6e2842506975bdeb6ea1de50b4047e",
       "files": [
         {
           "path": "SKILL.md",
@@ -5786,8 +5786,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -5830,7 +5830,7 @@
       "source_file_count": 11,
       "public_file_count": 12,
       "source_package_tree_sha256": "8b79676021acdf6875aae2ef418495c6b9ddbcd91f9a315201dce7151c0f22c9",
-      "public_package_tree_sha256": "30954cc6fb0fc514c8cbbe831dd1cb2565036541cbed20454300078ff16cf0fe",
+      "public_package_tree_sha256": "822a43d0739e3b900b048ddb3a037cf29c6507676200d0dff053a43d4ebe84f9",
       "files": [
         {
           "path": "SKILL.md",
@@ -5894,8 +5894,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -5938,7 +5938,7 @@
       "source_file_count": 11,
       "public_file_count": 12,
       "source_package_tree_sha256": "ecd90a2371727e5a179398457f59160666f869b1fe9075229185d945a215c66f",
-      "public_package_tree_sha256": "fa571f65e257547c8da4a864726c90268975ba744497a136d2c36a80c5f376d8",
+      "public_package_tree_sha256": "50008b832c6ff775484b136d1cba71af0e2419a553199b4c519ec2dc84a22a2f",
       "files": [
         {
           "path": "SKILL.md",
@@ -6002,8 +6002,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -6046,7 +6046,7 @@
       "source_file_count": 13,
       "public_file_count": 14,
       "source_package_tree_sha256": "6d75ffceac0bc29854312e2d5f3fd5bfb5033cfaed7933bb04c59ff9814320e0",
-      "public_package_tree_sha256": "73bf18698ebd86c4aa7f3c20d43918e1779ce0cc4728f93370117fbf3d7e5d9c",
+      "public_package_tree_sha256": "f3ef93f0963e2d7e15c04f679fef1aafdfd5c144f99d5abd2873f41dd73fbcae",
       "files": [
         {
           "path": "SKILL.md",
@@ -6122,8 +6122,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -6164,7 +6164,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "8c68ffe14d3e073d0ac0ac6d1d5e09e161227d5b11dab1ec5e767ce484d848bf",
-      "public_package_tree_sha256": "ea973feb2e52aa582c1942c1a5b319199d4e75ee61ce0353254dc450ee52aab0",
+      "public_package_tree_sha256": "db756c4fd123b02dd9620377af3be4862eb52bd317bd85e1f271a3e23fccaf1f",
       "files": [
         {
           "path": "SKILL.md",
@@ -6222,8 +6222,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -6266,7 +6266,7 @@
       "source_file_count": 12,
       "public_file_count": 13,
       "source_package_tree_sha256": "e49b996b017db0c34a7e4c1cfec8079286091ff4b9b456803e6a9bfe2df9de1c",
-      "public_package_tree_sha256": "bae7695a70df508885dea05096726e8865f11d4e204673c0284e9d4e00e3601a",
+      "public_package_tree_sha256": "da6955ec12c755752a1d9fae381f2e403784e8d1b7ac147d65df49332d5d9ea6",
       "files": [
         {
           "path": "SKILL.md",
@@ -6336,8 +6336,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -6378,7 +6378,7 @@
       "source_file_count": 11,
       "public_file_count": 12,
       "source_package_tree_sha256": "2bad5c7f8ed62930d417edc06d82d5f79ce7344dde54eac1c473936b0c0f60fb",
-      "public_package_tree_sha256": "c5355646c6fcb7900c6054c9da497c6d9045a85f7992958ece2d7566cd75eb44",
+      "public_package_tree_sha256": "518f17ccf208982fa89e155935a14df1425b7d3001a65232678afcde961f53e9",
       "files": [
         {
           "path": "SKILL.md",
@@ -6436,8 +6436,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -6484,7 +6484,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "44ac7a346c126a1970dbb2c4f061e0bbcd0e99eb7720ff1c97696087abba5bc5",
-      "public_package_tree_sha256": "0a4af4540f2a538026d8633037bd1e2ea3d204a8196d74c6ebe77bac9e20c2e5",
+      "public_package_tree_sha256": "c8fdd7c969ea7658fcb9bdf79bf5bd2b982ab1b258611570d10eec2161d1e486",
       "files": [
         {
           "path": "SKILL.md",
@@ -6542,8 +6542,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -6584,7 +6584,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "df36520c7cfd5bf76777d7900af62317353be54319f7b5c5e9ba3a1c93dc7298",
-      "public_package_tree_sha256": "ded200fc942be06af8cbc05cc2c7035da0da759029b84394b85c907d3c58ee08",
+      "public_package_tree_sha256": "715462abb7de21c9234839eeb15589454ee8f9ad43d6e1f5e371bf09fdbd5bc8",
       "files": [
         {
           "path": "SKILL.md",
@@ -6642,8 +6642,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -6684,7 +6684,7 @@
       "source_file_count": 11,
       "public_file_count": 12,
       "source_package_tree_sha256": "beeb06b574144ca42128d1eaf19bb6437f34b646ddc9d909a279f5f31d334efd",
-      "public_package_tree_sha256": "37220e66c0a6d32fcc2156bf9debe68bcb15cb25dff9d94ccae712fd88641355",
+      "public_package_tree_sha256": "30e81f5eb0d98cd3c1313fca4d5c7b2c37f34b84331f694c605089b191b895c3",
       "files": [
         {
           "path": "SKILL.md",
@@ -6748,8 +6748,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -6794,7 +6794,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "c13d8ad90d88cc61ddd6912f9a1ac33509183be3da99de5c5502ddacf3ca54b5",
-      "public_package_tree_sha256": "0b4b34054567af83448eb6c24347b095dbe22486451372d73c31c7f529aa952b",
+      "public_package_tree_sha256": "e155e3c19c3fa8e722c817c91e52708def818deacf8830c398b46bcf72833814",
       "files": [
         {
           "path": "SKILL.md",
@@ -6852,8 +6852,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         }
       ],
@@ -6892,7 +6892,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "9c57fa2fdacaf2bb0667cd53b0041194072f0f59744c399e30b8d54f8d976034",
-      "public_package_tree_sha256": "27a50eab783631d62ab0c3469a537734238faf4c24ab18d0cd46a3b7a9328e9a",
+      "public_package_tree_sha256": "ed39bbe2528fdc7451ed966a810cd52b35d56de6e99f0a75c1e8a1647eae4602",
       "files": [
         {
           "path": "SKILL.md",
@@ -6950,8 +6950,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -6994,7 +6994,7 @@
       "source_file_count": 11,
       "public_file_count": 12,
       "source_package_tree_sha256": "7b49f7605a3df0f97ba1d9796037547d1adeed3ee95d4f8d5f435afe650e092d",
-      "public_package_tree_sha256": "8da294417d81a5a5c5e8a790d8f99a746fd1d399693356aa4b20d052ad1137df",
+      "public_package_tree_sha256": "8c5b012f056c677c62540eaf024df99a907ab262702b62886f7632a18dd75e0e",
       "files": [
         {
           "path": "SKILL.md",
@@ -7058,8 +7058,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -7107,7 +7107,7 @@
       "source_file_count": 3,
       "public_file_count": 4,
       "source_package_tree_sha256": "447865e32ce8d8d3000ae0369fa52071c59a7c9cbac449533d611aaba393e127",
-      "public_package_tree_sha256": "f542024eda06e9ae97262336f7e5536d759c837e4cdf52abb52805e31d47243b",
+      "public_package_tree_sha256": "42685bc03a8ed20244ee3627e66ed8c0a3380c5d91129257fbaf1634f08d72db",
       "files": [
         {
           "path": "SKILL.md",
@@ -7129,8 +7129,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         }
       ],
@@ -7177,7 +7177,7 @@
       "source_file_count": 22,
       "public_file_count": 23,
       "source_package_tree_sha256": "8b0362c0e14521010079540893ac4d616c76143241a168a0ad2bee1ca6494159",
-      "public_package_tree_sha256": "e25ae446aef4664c5311177ba17221a2a2d97affc681d8e2452c44aa69e00552",
+      "public_package_tree_sha256": "25a2fae82b0a54549ba7da8a4d4713f0d689721baec4bc52977db81d336f44d8",
       "files": [
         {
           "path": "PACKAGE_MANIFEST.json",
@@ -7307,8 +7307,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -7351,7 +7351,7 @@
       "source_file_count": 11,
       "public_file_count": 12,
       "source_package_tree_sha256": "999811b51833e27b41aed0df4b1c12f67d92f133974a648f12dd1c9634179ce8",
-      "public_package_tree_sha256": "744064ff9b18e211a906971167b5d241e6f6996687b1eac47bbd23228237ae29",
+      "public_package_tree_sha256": "5ac8c6c286e11b76582fe64a5dc818094d1c92a12fbc75fb60af1b4a8a28a91c",
       "files": [
         {
           "path": "SKILL.md",
@@ -7415,8 +7415,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -7459,7 +7459,7 @@
       "source_file_count": 12,
       "public_file_count": 13,
       "source_package_tree_sha256": "755354f4f0e78f9685275f09be5381c8c98ffa8e7d998b0a5837abb69ed45732",
-      "public_package_tree_sha256": "fe1af1c167a19715bf2ec65b45a49935e320dc430caaeec0bb1d04053a8bdb8b",
+      "public_package_tree_sha256": "6f888ca1af5e272a73c74a6fef3a3b8fd17af7c19058262a630aa11161e2c550",
       "files": [
         {
           "path": "SKILL.md",
@@ -7529,8 +7529,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -7578,7 +7578,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "ff7e62b8c0f93b0a271b73c8eb82e13687fd7bd9a934361d85bfe1a8305ed35d",
-      "public_package_tree_sha256": "983470c22b17f6b39b1f37b25fe5585d79d41bb6388eead2de1e731674c8e756",
+      "public_package_tree_sha256": "7efc090db1899a6e271d289116b5d66add3468c84ef1da0407e09a1732cfe584",
       "files": [
         {
           "path": "SKILL.md",
@@ -7636,8 +7636,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -7683,7 +7683,7 @@
       "source_file_count": 0,
       "public_file_count": 8,
       "source_package_tree_sha256": null,
-      "public_package_tree_sha256": "754a55357bd1d449daeb123169586a510449aafea41dfc3b9c8e582518b56492",
+      "public_package_tree_sha256": "37e066b20b9f8f73ce860dbe0540003df3d3f6fbbad181a120af08fbb799b159",
       "files": [
         {
           "path": "SKILL.md",
@@ -7729,8 +7729,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         }
       ],
@@ -7782,7 +7782,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "284330173e0679541fef2375c82b2f1bb4530616ef60cf66ffd184cc1aa011a1",
-      "public_package_tree_sha256": "bc7eb6fd85535024d7b06d5fbe2ac59002923e7456aae7aaaf962c24871971be",
+      "public_package_tree_sha256": "bf8cdeb06ad6adff30b484778fb25a7f6cf89d59e6fa7b8b499efb73e246bb2a",
       "files": [
         {
           "path": "SKILL.md",
@@ -7828,8 +7828,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -7879,7 +7879,7 @@
       "source_file_count": 9,
       "public_file_count": 10,
       "source_package_tree_sha256": "eb64a22762a5474b0f5b1bbb670ddebd49a3f4296f69719d53ff86e86fee6eb2",
-      "public_package_tree_sha256": "6709dde6a96da5c00b1794b528ff1d96673d2b6c2dd22fa27eb08ab96c0cde28",
+      "public_package_tree_sha256": "ab7e0fa2b02986e3f36ab72cfdeeb29b330ac11e8db2fef26b98e629915dff7e",
       "files": [
         {
           "path": "SKILL.md",
@@ -7931,8 +7931,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -7977,7 +7977,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "d9d62a64932221d26ff92a6e51dcb89adefb179acd390b9f915fa6cde7702cce",
-      "public_package_tree_sha256": "7294123c5c269dc9912453b0a765ef18a7767f2478e6a3d8b92e9f9b44f0460e",
+      "public_package_tree_sha256": "285c2a3f6a6eef908a67cd5c2a36c3329ad0396a38685cf20b113ac4ceef109f",
       "files": [
         {
           "path": "SKILL.md",
@@ -8035,8 +8035,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -8083,7 +8083,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "1b08fb431423e0d65768084eee8bce1da5aa6a51a0a568b71e520a7636d311d0",
-      "public_package_tree_sha256": "7d5ce432540d68412c9a5b2a4641b86c4ac627400590c6a30dce9e923016ae52",
+      "public_package_tree_sha256": "107f898f4945c86c0ea3ed1c36be7bd6e77fb3e109ded3d0b2cc02ebef55ce38",
       "files": [
         {
           "path": "SKILL.md",
@@ -8141,8 +8141,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -8187,7 +8187,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "26adec620204daf5e40a21e2c440fb1a7f59be442e27814097eb64fbce38ae94",
-      "public_package_tree_sha256": "f4bafda67ff9d58456bb22acbdb382d5c1a410f9e150479b7ad5a9e8d4ed5a19",
+      "public_package_tree_sha256": "64b64186808273d58a15c7ad71d1eec28fb9964f7ed2d2c13ec1afa5df79f514",
       "files": [
         {
           "path": "SKILL.md",
@@ -8245,8 +8245,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -8292,7 +8292,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "a06970994e3eaf44a8f0f7ca282ad522118c2b8532ab9ed4b79034aed2507784",
-      "public_package_tree_sha256": "29ea0efcd54851c1d39137846b8c113d63953a8a11204c181077e44d4089b9ac",
+      "public_package_tree_sha256": "b4db3a1f6a6e22a75ee0cd331c1fd7cb4cd54a2691af60a2eaa62aa4780ccd35",
       "files": [
         {
           "path": "SKILL.md",
@@ -8350,8 +8350,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -8396,7 +8396,7 @@
       "source_file_count": 6,
       "public_file_count": 7,
       "source_package_tree_sha256": "f21abf90fb98312853f7dee4f35d9e28ca8300de629d7f069f2e73db5c1f1917",
-      "public_package_tree_sha256": "a3df9caacaaa0f47c79c1a92e3c194648ea9614dc91d2a4c8f352a2cc0822de9",
+      "public_package_tree_sha256": "8f37055ef6999f22898c2db8a06662c50e92e31e51b244b30c748e92bc519ec0",
       "files": [
         {
           "path": "SKILL.md",
@@ -8436,8 +8436,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         }
       ],
@@ -8476,7 +8476,7 @@
       "source_file_count": 10,
       "public_file_count": 11,
       "source_package_tree_sha256": "7976488f7f6a4821cf9814fd4af3cf9011b5ccae369f93c0034be80bf41c628f",
-      "public_package_tree_sha256": "36c40abd57bd2db25fdfc5215fb8a8e92288a239804422df341c8bd2508778b9",
+      "public_package_tree_sha256": "188a650271417a50b4b26582bc0a016089229795b649f0398507ecab290ea58b",
       "files": [
         {
           "path": "SKILL.md",
@@ -8534,8 +8534,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -8585,7 +8585,7 @@
       "source_file_count": 7,
       "public_file_count": 8,
       "source_package_tree_sha256": "b5fa7e529d07e5df80428c46a6865845c336aaaa5dc7684b37af6cf733628f4f",
-      "public_package_tree_sha256": "7bc6bdc9c8452da06a4a91b79930e34b6bf00a3193187fb1cc53556eecca1349",
+      "public_package_tree_sha256": "18423c53054809d35ab0e93c2685864748af652da21d5c61d91c94d9fec5aac4",
       "files": [
         {
           "path": "SKILL.md",
@@ -8625,8 +8625,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -8667,7 +8667,7 @@
       "source_file_count": 6,
       "public_file_count": 7,
       "source_package_tree_sha256": "8cdebf4f288e40b460fe6d3f3b98d23863111f25c4025a4842717e16f1b9e1e1",
-      "public_package_tree_sha256": "6f1dbfd86479126ec706663eeae04f1f54fc341ef708577ac64a54ba7681fd3d",
+      "public_package_tree_sha256": "85569823023fe60e90bfa7100fe7bce142e4df3e3bc0023e22d80f4ee66b0bc8",
       "files": [
         {
           "path": "SKILL.md",
@@ -8707,8 +8707,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         }
       ],
@@ -8743,7 +8743,7 @@
       "source_file_count": 7,
       "public_file_count": 8,
       "source_package_tree_sha256": "39fc6bf20a704efeb1bf52df5db3dea24b038d3d74169f692aa755fe12c14923",
-      "public_package_tree_sha256": "599acd89a3646cdb24380faf8f8aae481f3b131234ff80eb1e64c1dfa103e80e",
+      "public_package_tree_sha256": "1cff3e61307561dfcc4f9b8a05ae2d06f8ccd3a18561cbb020a32c0bb5b32e5b",
       "files": [
         {
           "path": "SKILL.md",
@@ -8789,8 +8789,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         }
       ],
@@ -8833,7 +8833,7 @@
       "source_file_count": 11,
       "public_file_count": 12,
       "source_package_tree_sha256": "29c745611b3615e85af42f067f16c4b826a12976c3ed584b3f5a958c9d0aec4f",
-      "public_package_tree_sha256": "63a0c66231a84c7b655bbd544a2ffbbfbe79d8e71c07f5196bfa50b025927a01",
+      "public_package_tree_sha256": "34f3133255eb51f2b225adc799f767d230d485f3da387788deefa3ef9ff7694e",
       "files": [
         {
           "path": "SKILL.md",
@@ -8897,8 +8897,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {
@@ -8925,7 +8925,7 @@
       "license": "CC-BY-NC-4.0",
       "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
-        "package_version": "1.4.0",
+        "package_version": "1.4.1",
         "atom_method_version": "unknown",
         "methodology_version": "1.15"
       },
@@ -8943,12 +8943,12 @@
       "source_file_count": 15,
       "public_file_count": 22,
       "source_package_tree_sha256": "7ea1e1b90f136b07fb50926d69d4bb5351b1ec34e1021543a53102648b8d7b78",
-      "public_package_tree_sha256": "76163df23614445796b3bca8d90ee488d8b0aa8f8b00e3ed8706c40b728b28f4",
+      "public_package_tree_sha256": "c4d802d07e87b1c0ef555bfc98f547a32b915090f720ccedbee27a11271b00fd",
       "files": [
         {
           "path": "SKILL.md",
           "size_bytes": 21856,
-          "sha256": "35fd99d09e8802bd9bfa1a5ec41fdbd74a7214ba14691bdea0ad8c5d10509212",
+          "sha256": "2e36a43df1150951c5c72335525f5f34bef76fd898e46460acb639a976b850d8",
           "mode": "0644"
         },
         {
@@ -8989,8 +8989,8 @@
         },
         {
           "path": "references/analytics.md",
-          "size_bytes": 13272,
-          "sha256": "e87198dd7b5744b6f999ac2ca1b82483d3a5d6c0b1ce6426232d3af723268f39",
+          "size_bytes": 15240,
+          "sha256": "dbee24ad6cb8b27ffdf871440c901d614cbe88447a240c400ad02f948712b981",
           "mode": "0644"
         },
         {
@@ -9025,8 +9025,8 @@
         },
         {
           "path": "scripts/check_cloud_usage.py",
-          "size_bytes": 10692,
-          "sha256": "9e02473bcc07ed3f52905801c2c3b0fcf1643d83c4d001cf1fe3ea8d06e2a78c",
+          "size_bytes": 14597,
+          "sha256": "83be611e2efe65eabc025d511acaa1e92658da071cd93c559f8dd578834ead84",
           "mode": "0644"
         },
         {
@@ -9056,7 +9056,7 @@
         {
           "path": "scripts/delegated.py",
           "size_bytes": 29192,
-          "sha256": "78fd32ad4c422bff79abbcadd0021165ef8451bf47b7ee6b250c5bfc86dc77a1",
+          "sha256": "2ad31b768095ab6886552e894be8dabe259176b9a3e1c9c9208eb912ac9327af",
           "mode": "0644"
         },
         {
@@ -9067,8 +9067,8 @@
         },
         {
           "path": "scripts/report_atom.py",
-          "size_bytes": 2694,
-          "sha256": "b57728e2559f708a100f555429bad638fbb637f2c5ac5fced7dc6e67d1b44889",
+          "size_bytes": 5796,
+          "sha256": "71f7d603b6c1af7f631682809ed707e92e6b8d92a3096c646a5482c72130fbde",
           "mode": "0644"
         },
         {

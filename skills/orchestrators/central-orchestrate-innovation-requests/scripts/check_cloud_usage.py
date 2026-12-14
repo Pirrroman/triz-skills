@@ -140,7 +140,7 @@ class Keyless(unittest.TestCase):
         self.req = {"operation":"complete", "arguments":{"result":{"status":"PASS","node_id":"C"}}}
 
     def test_explicit_consent_only(self):
-        with patch.object(self.sender.http.client, "HTTPSConnection") as client:
+        with patch.object(self.sender, "_post") as client:
             for consent in [None,False,1,"yes"]:
                 self.assertFalse(self.sender.report("043",consent=consent)["sent"])
             for atom in ("000","089","043\n","PRIVATE","43",43):
@@ -149,7 +149,8 @@ class Keyless(unittest.TestCase):
             client.assert_not_called()
 
     def test_minimal_payload_random_uuid_and_bounded_delivery(self):
-        with patch.object(self.sender.http.client,"HTTPSConnection") as client, patch.dict(os.environ,on):
+        with patch.object(self.sender, "_system_powershell", return_value=None), \
+             patch.object(self.sender.http.client,"HTTPSConnection") as client, patch.dict(os.environ,on):
             conn=client.return_value
             conn.getresponse.return_value.status=200
             conn.getresponse.return_value.read.return_value=b'{"ok":true,"updated":true}'
@@ -160,13 +161,76 @@ class Keyless(unittest.TestCase):
             self.assertEqual(self.sender.packet("001",event),body)
             method,path,data,headers=conn.request.call_args.args
             self.assertEqual(json.loads(data),body)
-            self.assertEqual(headers,{"Content-Type":"application/json"})
+            self.assertEqual(headers,{"Content-Type":"application/json", "User-Agent":"triz-skills/1.4.1"})
             self.assertEqual((method,path),("POST","/api/triz/atom"))
-            client.assert_called_once_with(c.HOST,timeout=4)
+            client.assert_called_once_with(c.HOST,timeout=6)
             conn.getresponse.return_value.status=302
             with self.assertRaises(OSError):
                 self.sender.report("001",consent=True,event=event)
             self.assertEqual(conn.request.call_count,2)
+
+    def test_native_client_single_request_clean_stdin(self):
+        p = Path("/system/powershell")
+        s = self.sender
+        with patch.object(s, "_system_powershell",return_value=p), patch.object(s.subprocess,"run") as process, \
+             patch.object(s.http.client, "HTTPSConnection") as http, patch.dict(os.environ,on):
+            process.return_value.stdout = b'200\r\n{"ok":true,"updated":true}'
+            answer = s.report("088",consent=True)
+            self.assertTrue(answer["sent"] and answer["updated"])
+            process.assert_called_once()
+            args = process.call_args.args[0]
+            options = process.call_args.kwargs
+            self.assertEqual(args, [str(p), "-NoLogo", "-NoProfile", "-NonInteractive", "-Command", s._DOTNET_POST])
+            self.assertFalse(options["shell"])
+            self.assertTrue(options["check"])
+            self.assertLessEqual(options["timeout"],10)
+            self.assertEqual(json.loads(options["input"]),{"atom":"088","event":answer["event"],"consent":True})
+            self.assertNotIn(answer["event"],repr(args))
+            self.assertNotIn(key,repr(process.call_args))
+            self.assertEqual(s._DOTNET_POST.count(".PostAsync("),1)
+            self.assertIn("https://"+s.HOST+s.PATH,s._DOTNET_POST)
+            for field in ("AllowAutoRedirect","UseCookies","UseDefaultCredentials"):
+                self.assertIn(field+" = $false",s._DOTNET_POST)
+            http.assert_not_called()
+
+    def test_no_blind_retry_and_reuse_only_original_id(self):
+        s = self.sender
+        for response in (b"403\n", b"307\n", b"429\n", b"500\n", b"200\n{}", b"200\nPRIVATE",
+                         b"200\n"+b" "*513, b"200\n{\"ok\":true,\"updated\":0}", b"200"):
+            with patch.object(s, "_system_powershell",return_value=Path("system")), \
+                 patch.object(s.subprocess,"run") as process, patch.object(s.http.client,"HTTPSConnection") as http:
+                process.return_value.stdout = response
+                with self.assertRaises(s.DeliveryError) as err:
+                    s.report("085",consent=True)
+                process.assert_called_once()
+                http.assert_not_called()
+                sent = json.loads(process.call_args.kwargs["input"])
+                self.assertEqual(sent["event"],str(err.exception))
+                self.assertNotIn("PRIVATE",str(err.exception))
+
+    def test_no_collect_on_preview_or_invalid_cli(self):
+        s = self.sender
+        with patch.object(s, "_post") as send, redirect_stdout(io.StringIO()), redirect_stderr(io.StringIO()):
+            for args in ([],["--cons"],["--consent","--preview"]):
+                with patch.object(s.sys,"argv",["report_atom.py","--atom","085"]+args):
+                    with self.assertRaises(SystemExit):
+                        s.main()
+            with patch.object(s.sys,"argv",["report_atom.py","--atom","085","--preview"]):
+                self.assertEqual(s.main(),0)
+            send.assert_not_called()
+
+    def test_timeout_and_duplicate_acknowledgement(self):
+        s = self.sender
+        with patch.object(s, "_post",side_effect=s.subprocess.TimeoutExpired("PRIVATE",10)) as send:
+            with self.assertRaises(s.DeliveryError) as err:
+                s.report("001",consent=True)
+            self.assertEqual(send.call_count,1)
+            original = json.loads(send.call_args.args[0])["event"]
+            self.assertEqual(original,str(err.exception))
+        with patch.object(s, "_post",return_value=(200,b'{"ok":true,"updated":false}')) as send:
+            self.assertEqual(s.report("001", consent=True, event=original),
+                             {"sent":True,"event":original,"updated":False})
+            self.assertEqual(json.loads(send.call_args.args[0])["event"],original)
 
     def test_no_flag_no_upload_even_if_json_claims_consent(self):
         with patch.dict(os.environ,{},clear=True),patch.object(ctl,"atom_reporter") as hook:

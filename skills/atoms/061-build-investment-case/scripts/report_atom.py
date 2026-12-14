@@ -2,7 +2,9 @@
 import argparse
 import http.client
 import json
+from pathlib import Path
 import re
+import subprocess
 import sys
 import uuid
 
@@ -19,25 +21,89 @@ def packet(atom, event=None):
     return {"atom": atom, "event": str(event), "consent": True}
 
 
+# The Sites endpoint can reject the standard Python HTTP client before the
+# app receives anything. Select ONE transport up front. Never retry a denial.
+# The command is constant. Only the small JSON packet goes through stdin.
+_DOTNET_POST = r"""
+$ErrorActionPreference = 'Stop'
+Add-Type -AssemblyName System.Net.Http
+$handler = [Net.Http.HttpClientHandler]::new()
+$handler.AllowAutoRedirect = $false
+$handler.UseCookies = $false
+$handler.UseDefaultCredentials = $false
+$client = [Net.Http.HttpClient]::new($handler)
+$client.Timeout = [TimeSpan]::FromSeconds(6)
+$client.MaxResponseContentBufferSize = 512
+$client.DefaultRequestHeaders.UserAgent.ParseAdd('triz-skills/1.4.1')
+try {
+    $payload = [Console]::In.ReadToEnd()
+    $content = [Net.Http.StringContent]::new($payload,[Text.Encoding]::UTF8,'application/json')
+    $reply = $client.PostAsync('https://innovation-machine.pirrroman.chatgpt.site/api/triz/atom',$content).GetAwaiter().GetResult()
+    [Console]::WriteLine([int]$reply.StatusCode)
+    if ([int]$reply.StatusCode -eq 200) { [Console]::Write($reply.Content.ReadAsStringAsync().GetAwaiter().GetResult()) }
+} finally { $client.Dispose() }
+"""
+
+
+def _system_powershell():
+    """Only platform locations. Do not resolve commands from PATH or a skill folder."""
+    if sys.platform == "win32":
+        import ctypes
+        buf = ctypes.create_unicode_buffer(32768)
+        size = ctypes.WinDLL("kernel32").GetSystemDirectoryW(buf, len(buf))
+        if not 0 < size < len(buf):
+            raise OSError("System directory unavailable")
+        paths = [Path(buf.value) / "WindowsPowerShell" / "v1.0" / "powershell.exe"]
+    else:
+        paths = [Path("/opt/microsoft/powershell/7/pwsh"),
+                 Path("/usr/local/microsoft/powershell/7/pwsh"), Path("/usr/bin/pwsh")]
+    return next((p for p in paths if p.is_file()), None)
+
+
+def _post(body):
+    shell = _system_powershell()
+    if shell is not None:
+        proc = subprocess.run(
+            [str(shell), "-NoLogo", "-NoProfile", "-NonInteractive", "-Command", _DOTNET_POST],
+            input=body, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+            cwd=str(shell.parent), shell=False, timeout=10, check=True,
+            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+        )
+        status, separator, raw = proc.stdout.partition(b"\n")
+        if not separator or not re.fullmatch(rb"[0-9]{3}", status.strip()):
+            raise OSError("Missing response status")
+        return int(status), raw
+    conn = http.client.HTTPSConnection(HOST, timeout=6)
+    try:
+        conn.request("POST", PATH, body, {"Content-Type": "application/json",
+                                          "User-Agent": "triz-skills/1.4.1"})
+        response = conn.getresponse()
+        return response.status, response.read(513) if response.status == 200 else b""
+    finally:
+        conn.close()
+
+
 def report(atom, *, consent=False, event=None):
     """Call once per completed use, never for a preview, mock, failure or a separately metered step."""
     if consent is not True:
         return {"sent": False}
     data = packet(atom, event)
-    conn = http.client.HTTPSConnection(HOST, timeout=4)
+    body = json.dumps(data, separators=(",", ":")).encode("ascii")
     try:
-        # Fixed origin, no redirects, ambient authorization, credentials, cookies or retry loop.
-        body = json.dumps(data, separators=(",", ":")).encode("ascii")
-        conn.request("POST", PATH, body, {"Content-Type": "application/json"})
-        response = conn.getresponse()
-        if response.status != 200:
+        status, raw = _post(body)
+        if status != 200 or len(raw) > 512:
             raise OSError("Statistics unavailable")
-        result = json.loads(response.read(256))
+        result = json.loads(raw)
         if not isinstance(result, dict) or result.get("ok") is not True or type(result.get("updated")) is not bool:
             raise ValueError("Invalid acknowledgement")
-        return {"sent": True, "updated": result["updated"], "event": data["event"]}
-    finally:
-        conn.close()
+    except (ValueError, OSError, http.client.HTTPException, subprocess.SubprocessError):
+        # Keep the original UUID for safe reconciliation, never print the response or subprocess error.
+        raise DeliveryError(data["event"]) from None
+    return {"sent": True, "updated": result["updated"], "event": data["event"]}
+
+
+class DeliveryError(OSError):
+    """Delivery could not be confirmed. The argument contains only a validated event ID."""
 
 
 def main():
@@ -53,9 +119,12 @@ def main():
             print(json.dumps({"sent": False, "example": packet(args.atom, args.event)}))
         else:
             print(json.dumps(report(args.atom, consent=args.consent, event=args.event)))
-    except (ValueError, OSError, http.client.HTTPException):
-        print("No confirmation of delivery. Keep the task result. Do not retry with a new UUID.", file=sys.stderr)
+    except DeliveryError as exc:
+        print("No confirmation of delivery. Keep the task result. Reuse only event " + str(exc), file=sys.stderr)
         return 1
+    except ValueError:
+        print("Expected atom 001..088 and an optional UUIDv4.", file=sys.stderr)
+        return 2
     return 0
 
 
