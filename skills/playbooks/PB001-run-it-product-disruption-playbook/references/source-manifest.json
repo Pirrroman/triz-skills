@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "skill_release": "1.1.0",
+  "playbook_id": "PB-001",
+  "playbook_version": "1.0",
+  "methodology_version": "1.15",
+  "methodology_release_date": "2026-09-03",
+  "updated_at": "2026-09-30",
+  "source_files": [
+    {
+      "file": "01-03_-_-_v1.15_20260903.docx",
+      "sha256": "ba66d7815088b860bf7cecbdd2a393bdd86ec642e23b0a85f0a45749ce87c127"
+    },
+    {
+      "file": "02-06_-_-_Wiki_-_playbook_v1.15_20260903.docx",
+      "sha256": "0d2e6476209ec1f7aae1409a92aff6297b46f22b4cc8b41ea70661dd0199d3bd"
+    },
+    {
+      "file": "03-04_-_v1.15_20260903.xlsx",
+      "sha256": "2280b08ad8424443ed76745782687980c447407b5a2ccc992e072f84596cccf8"
+    },
+    {
+      "file": "04-05_-_Wiki_-_-_v1.15_20260903.docx",
+      "sha256": "5c4261a6ac658c77f394a64ccbabacdd10753d44362b36a70fa45decd2711fae"
+    },
+    {
+      "file": "05-01_-_-_v1.15_20260903.xlsx",
+      "sha256": "19190048df3edb8f263122efe9b5df34f99df53c000a3096d32271f5c4b30300"
+    },
+    {
+      "file": "06-02_-_-_v1.15_20260903.docx",
+      "sha256": "4fc4d7473289fd31fcb0c05563a370584edc47cf91f12ffeb7440dda1663722b"
+    }
+  ],
+  "registry_package": {
+    "path": "orchestrate-innovation-requests/assets/orchestrator-v0.1.0.zip",
+    "sha256": "30da923af4c9310c6483984077bea3e61b2a6c5df5484a5b004d49b5856cee0e",
+    "source_build_id": "release-v115-e93d3c5f6dda",
+    "article_path": "orchestrator/registry/playbook-articles/PB-001.md",
+    "article_sha256": "39e063a0e1fa92bd39200b877ef44f4a01934e14754bad23a2abe8445301a452",
+    "article_source_docx_sha256": "0d2e6476209ec1f7aae1409a92aff6297b46f22b4cc8b41ea70661dd0199d3bd"
+  },
+  "projection_rules": {
+    "nodes.csv": "04_Плейбуки: Узлы; all PB-001 rows; exact original fields plus existing personal atom-skill names; skill_name is a discovery hint, not an execution-version authority.",
+    "transitions.csv": "04_Плейбуки: Переходы; all PB-001 rows.",
+    "profiles.csv": "04_Плейбуки: Профили маршрутов; all 11 PB-001 profiles including coverage profiles; planning precedents only.",
+    "sources.csv": "04_Плейбуки: Источники плейбуков; original verification dates retained, no fresh web verification claimed.",
+    "expected_outputs": "Workbook output lists are inventory only. Required/conditional applicability is resolved by current atom contract/mode in the central controller."
+  },
+  "counts": {
+    "nodes.csv": 62,
+    "transitions.csv": 99,
+    "profiles.csv": 11,
+    "sources.csv": 3
+  },
+  "files": {
+    "references/nodes.csv": "4087eb086d39529980f753fb52aee1b4a6b4219c380bb7ffeeb5ce46d4b21efa",
+    "references/transitions.csv": "1a733d117c88625ec0c18379e1258fa78ee40137be71fc19ffa61e48f7359943",
+    "references/profiles.csv": "a9e33e2032406c7b798ddc87781186464c8c305acd7f620aca5a9ba583b4b301",
+    "references/sources.csv": "09811a2ec1ac98ccfcd27be2905c4d4bca11418311019d965f6e28a1329bf9e3",
+    "references/pb001-methodology-v1.15.md": "39e063a0e1fa92bd39200b877ef44f4a01934e14754bad23a2abe8445301a452"
+  },
+  "state_authority": "orchestrate-innovation-requests; no independent runtime state in this skill",
+  "run_modes": [
+    "full-methodology",
+    "chat-delegated-analysis"
+  ]
+}

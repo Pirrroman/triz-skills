@@ -22,15 +22,14 @@
   "sanitization": {
     "policy": "minimal-public-copy-only",
     "source_packages_modified": false,
-    "public_packages_with_changes": 13,
-    "modified_file_count": 18,
+    "public_packages_with_changes": 12,
+    "modified_file_count": 14,
     "replacement_count": 26,
     "renamed_example_files": 2,
     "categories": [
       "product-specific example names generalized",
       "example filenames generalized where required by internal references",
-      "embedded binary bundle omitted from public copy",
-      "derived corporate wiki article and provenance manifest omitted from public copy"
+      "embedded binary bundle omitted from public copy"
     ],
     "packages": [
       {
@@ -118,19 +117,10 @@
         "renamed_example_files": 0,
         "omitted_source_file_count": 1,
         "replacement_notice_file_count": 1
-      },
-      {
-        "identifier": "PB-001",
-        "repo_path": "skills/playbooks/PB001-run-it-product-disruption-playbook",
-        "modified_file_count": 4,
-        "replacement_count": 0,
-        "renamed_example_files": 0,
-        "omitted_source_file_count": 2,
-        "replacement_notice_file_count": 2
       }
     ],
-    "omitted_source_file_count": 3,
-    "replacement_notice_file_count": 3
+    "omitted_source_file_count": 1,
+    "replacement_notice_file_count": 1
   },
   "packages": [
     {
@@ -7531,7 +7521,7 @@
       "source_file_count": 15,
       "public_file_count": 15,
       "source_package_tree_sha256": "7ea1e1b90f136b07fb50926d69d4bb5351b1ec34e1021543a53102648b8d7b78",
-      "public_package_tree_sha256": "b2297e1a8ce70c2baa2f03a3cfbdbb8c96d5c4c8317cf49a3335c70729b2b7b0",
+      "public_package_tree_sha256": "cdc720505065ecf2d0afa6e9e51878504a19b74c73b18fafe932d8b63628efd6",
       "files": [
         {
           "path": "SKILL.md",
@@ -7559,8 +7549,8 @@
         },
         {
           "path": "assets/orchestrator-v0.1.0.zip.OMITTED.md",
-          "size_bytes": 1250,
-          "sha256": "05028105bec85bf09a0d10299ef0c7a10f565a91d22e9abdee2e4319e8647c04",
+          "size_bytes": 1174,
+          "sha256": "bf87401be0587f57dd7a41c36563ba5d6d5139e365fe4366682210ca196ebca8",
           "mode": "0644"
         },
         {
@@ -7648,12 +7638,12 @@
       "source_file_count": 12,
       "public_file_count": 12,
       "source_package_tree_sha256": "0d158da1425c9ec17a3098695ad1cc8b39205d54abc83fda0d77716374402af3",
-      "public_package_tree_sha256": "1e91eb2ecd134ec5a9072228d83834253f9804c5e6ee89750382d68c273f13c6",
+      "public_package_tree_sha256": "0d158da1425c9ec17a3098695ad1cc8b39205d54abc83fda0d77716374402af3",
       "files": [
         {
           "path": "SKILL.md",
-          "size_bytes": 10097,
-          "sha256": "f6405956648f4857ecb1ff2cfde4a857c94e53bb1f8c051c17ca41784138a814",
+          "size_bytes": 9936,
+          "sha256": "70bddb5164142e47d19dcaf7ce9aee29d800d18f53b57d549c09457e04d745e5",
           "mode": "0644"
         },
         {
@@ -7676,14 +7666,14 @@
         },
         {
           "path": "references/operating-protocol.md",
-          "size_bytes": 12455,
-          "sha256": "da52cd3eb1759eb3bc0686784747584edbfb1bdb0658b1c8e37524219da35b0a",
+          "size_bytes": 12364,
+          "sha256": "ce236fe84feda4123f066183cc5d84ca0c4d8a9a17bb0831f200b1d59a791418",
           "mode": "0644"
         },
         {
-          "path": "references/pb001-methodology-v1.15.md.OMITTED.md",
-          "size_bytes": 949,
-          "sha256": "07eabeb82ab5b7fdb8cc80638772d733258d86a43586e1321b7c5440cc047d18",
+          "path": "references/pb001-methodology-v1.15.md",
+          "size_bytes": 39638,
+          "sha256": "39e063a0e1fa92bd39200b877ef44f4a01934e14754bad23a2abe8445301a452",
           "mode": "0644"
         },
         {
@@ -7699,9 +7689,9 @@
           "mode": "0644"
         },
         {
-          "path": "references/source-manifest.json.OMITTED.md",
-          "size_bytes": 699,
-          "sha256": "c021d0371cc3350e09fc5a5bf1e11022bbd2f110360f54e62a93b21c843df813",
+          "path": "references/source-manifest.json",
+          "size_bytes": 3236,
+          "sha256": "5cc74a15296c27e4986a80cf527c9c07879c6cf3d07aeb8d66957fb57b3378a3",
           "mode": "0644"
         },
         {
@@ -7915,25 +7905,39 @@
       "repo_path": "skills/orchestrators/central-orchestrate-innovation-requests/assets/orchestrator-v0.1.0.zip",
       "status": "not_published",
       "replacement_notice": "skills/orchestrators/central-orchestrate-innovation-requests/assets/orchestrator-v0.1.0.zip.OMITTED.md",
-      "reason_category": "embedded secondary methodology and corporate wiki bundle lacks separate public-release confirmation",
-      "source_modified": false,
-      "reconstructed": false
-    },
-    {
-      "repo_path": "skills/playbooks/PB001-run-it-product-disruption-playbook/references/pb001-methodology-v1.15.md",
-      "status": "not_published",
-      "replacement_notice": "skills/playbooks/PB001-run-it-product-disruption-playbook/references/pb001-methodology-v1.15.md.OMITTED.md",
-      "reason_category": "derived corporate wiki material lacks separate public-release confirmation",
-      "source_modified": false,
-      "reconstructed": false
-    },
-    {
-      "repo_path": "skills/playbooks/PB001-run-it-product-disruption-playbook/references/source-manifest.json",
-      "status": "not_published",
-      "replacement_notice": "skills/playbooks/PB001-run-it-product-disruption-playbook/references/source-manifest.json.OMITTED.md",
-      "reason_category": "provenance manifest identifies corporate source documents without separate public-release confirmation",
+      "reason_category": "authorized GitHub write channel rejected the large binary blob before object creation",
       "source_modified": false,
       "reconstructed": false
     }
-  ]
+  ],
+  "restoration": {
+    "restored_at_utc": "2026-12-14T07:07:12.316689+00:00",
+    "authorization": "owner separately confirmed public release after review",
+    "source_archive_sha256_verified": true,
+    "original_bytes_preserved": true,
+    "paths": [
+      {
+        "repo_path": "skills/playbooks/PB001-run-it-product-disruption-playbook/references/pb001-methodology-v1.15.md",
+        "sha256": "39e063a0e1fa92bd39200b877ef44f4a01934e14754bad23a2abe8445301a452",
+        "size_bytes": 39638
+      },
+      {
+        "repo_path": "skills/playbooks/PB001-run-it-product-disruption-playbook/references/source-manifest.json",
+        "sha256": "5cc74a15296c27e4986a80cf527c9c07879c6cf3d07aeb8d66957fb57b3378a3",
+        "size_bytes": 3236
+      }
+    ],
+    "completed_paths": 2,
+    "requested_paths": 3,
+    "not_restored": [
+      {
+        "repo_path": "skills/orchestrators/central-orchestrate-innovation-requests/assets/orchestrator-v0.1.0.zip",
+        "expected_sha256": "30da923af4c9310c6483984077bea3e61b2a6c5df5484a5b004d49b5856cee0e",
+        "size_bytes": 5076200,
+        "reason_category": "authorized GitHub write channel rejected the large binary blob before object creation",
+        "source_modified": false,
+        "reconstructed": false
+      }
+    ]
+  }
 }
