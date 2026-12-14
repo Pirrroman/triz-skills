@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0-public",
-  "generated_at_utc": "2026-12-14T06:12:26.739816+00:00",
+  "generated_at_utc": "2026-12-14T08:35:56+00:00",
   "source_export": {
     "archive_name": "TRIZ-skills-project-originals-2026-12-14.zip",
     "sha256": "4b9f5197ad40cd9a13e5c8665d70c62f40ee78bf44137822e10d6f0e5eeaa8bb",
@@ -10,14 +10,16 @@
   "scope": {
     "requested_atoms": 88,
     "exported_atoms": 87,
-    "missing_atoms": [
-      "076"
-    ],
+    "missing_atoms": [],
     "playbooks": 3,
     "central_orchestrators": 1,
-    "packages_total": 91,
-    "skill_md_count": 91,
-    "package_files_total": 867
+    "packages_total": 92,
+    "skill_md_count": 92,
+    "package_files_total": 874,
+    "missing_from_export": [
+      "076"
+    ],
+    "standalone_atoms": 88
   },
   "sanitization": {
     "policy": "minimal-public-copy-only",
@@ -6504,6 +6506,91 @@
           "mode": "0644"
         }
       ]
+    },
+    {
+      "kind": "atom",
+      "identifier": "076",
+      "skill_name": "facilitate-team-retrospective",
+      "installed_package_id": null,
+      "repo_path": "skills/atoms/076-facilitate-team-retrospective",
+      "versions": {
+        "package_version": "1.0.0",
+        "atom_method_version": "1.0",
+        "methodology_version": "1.15"
+      },
+      "dependencies": {
+        "runtime_dependency_status": "local_procedure_required_for_execution",
+        "dependency_files": [],
+        "declared_runtime_dependencies": [],
+        "referenced_atoms_not_asserted_as_runtime_dependencies": [
+          "073",
+          "074",
+          "075",
+          "077"
+        ],
+        "referenced_playbooks_not_asserted_as_runtime_dependencies": []
+      },
+      "source_file_count": 0,
+      "public_file_count": 7,
+      "source_package_tree_sha256": null,
+      "public_package_tree_sha256": "8d075d032c8875b88a0ec1fed62b3414605bee8aed3e200fbe725338303acd73",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "size_bytes": 7456,
+          "sha256": "e5c13ab1a8446aaa35e6c195fa290eee36108ee9b3437a265044dc8ec5894521",
+          "mode": "0644"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size_bytes": 489,
+          "sha256": "c033fc2a5d1f8a700a14231f79967ee8eef5711aed72b9a16967faa2d0b6506d",
+          "mode": "0644"
+        },
+        {
+          "path": "references/contracts.json",
+          "size_bytes": 214,
+          "sha256": "7bfab9fa5cd6addb3d6914f3850ea452233639cda422a0a6cdd6b5ed5a2aecd3",
+          "mode": "0644"
+        },
+        {
+          "path": "references/method.md",
+          "size_bytes": 6030,
+          "sha256": "fa0be65d0790e3c98011d5bfd29beccc11a6518f03c2e428a9e3c1122245a14d",
+          "mode": "0644"
+        },
+        {
+          "path": "references/route.md",
+          "size_bytes": 4584,
+          "sha256": "367bdf235075094c28880f74708aa4b1f1b629158b618d21c188156b2b82fc34",
+          "mode": "0644"
+        },
+        {
+          "path": "references/workshop.md",
+          "size_bytes": 6260,
+          "sha256": "6bfdbed07313fcb69cdee5cd5b7cd29d0c20da8f48be3e1ac0f5f692a475ef5c",
+          "mode": "0644"
+        },
+        {
+          "path": "scripts/check_route.py",
+          "size_bytes": 3616,
+          "sha256": "1ec7dd665acb04b62460f2f47037bb7697cb82cc8096f4b57d6fb8db92b3b528",
+          "mode": "0644"
+        }
+      ],
+      "provenance": {
+        "origin": "standalone_adaptation",
+        "in_original_export": false,
+        "membership": "corporate_extension",
+        "source_commit": "e6578a71f5edf1f3813ee5d66ab0938dfc46269a",
+        "source_archive": "skills/orchestrators/central-orchestrate-innovation-requests/assets/orchestrator-v0.1.0.zip",
+        "archive_sha256": "30da923af4c9310c6483984077bea3e61b2a6c5df5484a5b004d49b5856cee0e",
+        "archive_root": "orchestrator/skills/atoms/atom-076/",
+        "preserved_files": [
+          "references/method.md",
+          "references/contracts.json"
+        ]
+      }
     },
     {
       "kind": "atom",
