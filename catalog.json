@@ -1,6 +1,29 @@
 {
   "schema_version": "1.0-public",
-  "generated_at_utc": "2026-12-14T09:00:18+00:00",
+  "generated_at_utc": "2026-12-14T09:52:20+00:00",
+  "license": "CC-BY-NC-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "licensing": {
+    "legal_code_url": "https://creativecommons.org/licenses/by-nc/4.0/legalcode.en",
+    "attribution": {
+      "name": "Pirrroman",
+      "title": "ТРИЗ для ИИ-агентов",
+      "source_url": "https://github.com/Pirrroman/triz-skills"
+    },
+    "scope": "Собственные материалы проекта, включая программный код и содержимое архивов. Условия сторонних компонентов сохраняются.",
+    "files": [
+      {
+        "path": "LICENSE",
+        "size_bytes": 17649,
+        "sha256": "cc97a2c4ff7723a1f25179dc7c18f676fa84191bbb36ea7d0061acaf3c102559"
+      },
+      {
+        "path": "NOTICE",
+        "size_bytes": 2055,
+        "sha256": "329d3920cb447c2effe359b3746fb755a7c6ca5334d82bc0f5b6142453bb2768"
+      }
+    ]
+  },
   "source_export": {
     "archive_name": "TRIZ-skills-project-originals-2026-12-14.zip",
     "sha256": "4b9f5197ad40cd9a13e5c8665d70c62f40ee78bf44137822e10d6f0e5eeaa8bb",
@@ -121,6 +144,8 @@
       "skill_name": "register-incoming-request",
       "installed_package_id": "skill-6a8d1dc984c081919a9a53d231d3c60b",
       "repo_path": "skills/atoms/001-register-incoming-request",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -184,6 +209,8 @@
       "skill_name": "qualify-innovation-requests",
       "installed_package_id": "skill-6a8d35ff203c819194894acd67df7447",
       "repo_path": "skills/atoms/002-qualify-innovation-requests",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -257,6 +284,8 @@
       "skill_name": "check-internal-competencies",
       "installed_package_id": "skill-6a8d3b4ca92c8191a7d529c7b7c52894",
       "repo_path": "skills/atoms/003-check-internal-competencies",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.1",
@@ -325,6 +354,8 @@
       "skill_name": "record-routing-decisions",
       "installed_package_id": "skill-6a8d4e3737788191b4baedb8c3c5eb74",
       "repo_path": "skills/atoms/004-record-routing-decisions",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -394,6 +425,8 @@
       "skill_name": "prioritize-innovation-requests",
       "installed_package_id": "skill-6a8d594ebad88191947f76d6877da628",
       "repo_path": "skills/atoms/005-prioritize-innovation-requests",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -462,6 +495,8 @@
       "skill_name": "estimate-innovation-request-effort",
       "installed_package_id": "skill-6a8d6914ab448191af11da42ee231477",
       "repo_path": "skills/atoms/006-estimate-innovation-request-effort",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -535,6 +570,8 @@
       "skill_name": "record-task-lead-appointment",
       "installed_package_id": "skill-6a8d7d6a14508191ad9c8f879f2eecbf",
       "repo_path": "skills/atoms/007-record-task-lead-appointment",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -603,6 +640,8 @@
       "skill_name": "decompose-problems",
       "installed_package_id": "skill-6a8d87acc2ac819186b4b3177dd9206b",
       "repo_path": "skills/atoms/008-decompose-problems",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.1",
@@ -678,6 +717,8 @@
       "skill_name": "analyze-stakeholders",
       "installed_package_id": "skill-6a8d915ba36c81918106316e3525271e",
       "repo_path": "skills/atoms/009-analyze-stakeholders",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -755,6 +796,8 @@
       "skill_name": "reframe-problems",
       "installed_package_id": "skill-6a8d96306e008191aa02259cd2c1706c",
       "repo_path": "skills/atoms/010-reframe-problems",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -830,6 +873,8 @@
       "skill_name": "formulate-user-jobs",
       "installed_package_id": "skill-6a8e68929d98819181411833200765b9",
       "repo_path": "skills/atoms/011-formulate-user-jobs",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -905,6 +950,8 @@
       "skill_name": "define-task-conditions",
       "installed_package_id": "skill-6a8e730eb2c0819199c58a0276e7e67b",
       "repo_path": "skills/atoms/012-define-task-conditions",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -982,6 +1029,8 @@
       "skill_name": "define-success-metrics",
       "installed_package_id": "skill-6a8e81405a08819190b22159ae77e46a",
       "repo_path": "skills/atoms/013-define-success-metrics",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -1057,6 +1106,8 @@
       "skill_name": "analyze-external-context",
       "installed_package_id": "skill-6a8e8d30a7388191aa1cd2f673df8ee8",
       "repo_path": "skills/atoms/014-analyze-external-context",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.4",
@@ -1140,6 +1191,8 @@
       "skill_name": "form-initial-solution-hypotheses",
       "installed_package_id": "skill-6a8e99781d248191909b614620885c52",
       "repo_path": "skills/atoms/015-form-initial-solution-hypotheses",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -1227,6 +1280,8 @@
       "skill_name": "design-methodological-route",
       "installed_package_id": "skill-6a8ea3d55e988191a1e017dc557c1fdb",
       "repo_path": "skills/atoms/016-design-methodological-route",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "1.5",
@@ -1313,6 +1368,8 @@
       "skill_name": "conduct-desk-research",
       "installed_package_id": "skill-6a8eaa6f7f508191a409d65f0968ccec",
       "repo_path": "skills/atoms/017-conduct-desk-research",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.4",
@@ -1396,6 +1453,8 @@
       "skill_name": "conduct-qualitative-interviews",
       "installed_package_id": "skill-6a8eb1d9688c8191841e5d3e81fdd8c2",
       "repo_path": "skills/atoms/018-conduct-qualitative-interviews",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -1479,6 +1538,8 @@
       "skill_name": "conduct-field-observations",
       "installed_package_id": "skill-6a8ebb8f1af08191af0021879a99c5a2",
       "repo_path": "skills/atoms/019-conduct-field-observations",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -1560,6 +1621,8 @@
       "skill_name": "conduct-quantitative-surveys",
       "installed_package_id": "skill-6a8eca0923888191add25ad1a6b4fea7",
       "repo_path": "skills/atoms/020-conduct-quantitative-surveys",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -1656,6 +1719,8 @@
       "skill_name": "conduct-technology-scouting",
       "installed_package_id": "skill-6a8ed157c75881919527941edc653c9c",
       "repo_path": "skills/atoms/021-conduct-technology-scouting",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -1739,6 +1804,8 @@
       "skill_name": "conduct-patent-analysis",
       "installed_package_id": "skill-6a8ed8c4aa8881919ec4f9ffe73099ea",
       "repo_path": "skills/atoms/022-conduct-patent-analysis",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -1824,6 +1891,8 @@
       "skill_name": "analyze-technology-expectations",
       "installed_package_id": "skill-6a8ee284d2d08191b27b02979e9eb173",
       "repo_path": "skills/atoms/023-analyze-technology-expectations",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.4",
@@ -1906,6 +1975,8 @@
       "skill_name": "conduct-competitive-benchmarking",
       "installed_package_id": "skill-6a8ee93cf1348191b9c1e47787b951f6",
       "repo_path": "skills/atoms/024-conduct-competitive-benchmarking",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -1989,6 +2060,8 @@
       "skill_name": "analyze-industry-reports",
       "installed_package_id": "skill-6a8f0b3e822081918980acddc82c73de",
       "repo_path": "skills/atoms/025-analyze-industry-reports",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -2071,6 +2144,8 @@
       "skill_name": "conduct-delphi-panels",
       "installed_package_id": "skill-6a8d19a2631c8191b2f9f30f1b564c84",
       "repo_path": "skills/atoms/026-conduct-delphi-panels",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -2165,6 +2240,8 @@
       "skill_name": "integrate-ethnographic-context",
       "installed_package_id": "skill-6a8c8af609488191a203894e0c0587ed",
       "repo_path": "skills/atoms/027-integrate-ethnographic-context",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -2246,6 +2323,8 @@
       "skill_name": "prepare-internal-research-data",
       "installed_package_id": "skill-6a8c850ee7e8819184fea4566edb4a07",
       "repo_path": "skills/atoms/028-prepare-internal-research-data",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -2329,6 +2408,8 @@
       "skill_name": "model-domain-ontologies",
       "installed_package_id": "skill-6a8c7c3212e481919b3b76ecd8a01303",
       "repo_path": "skills/atoms/029-model-domain-ontologies",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -2402,6 +2483,8 @@
       "skill_name": "analyze-pairwise-correlations",
       "installed_package_id": "skill-6a8c756532a08191b307b05485dd20eb",
       "repo_path": "skills/atoms/030-analyze-pairwise-correlations",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -2497,6 +2580,8 @@
       "skill_name": "analyze-probabilistic-uncertainty",
       "installed_package_id": "skill-6a8c6a1987308191b280631c872cb917",
       "repo_path": "skills/atoms/031-analyze-probabilistic-uncertainty",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "1.2",
@@ -2591,6 +2676,8 @@
       "skill_name": "build-simulation-sandboxes",
       "installed_package_id": "skill-6a8840999a0081919865ca0863cdbc97",
       "repo_path": "skills/atoms/032-build-simulation-sandboxes",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -2675,6 +2762,8 @@
       "skill_name": "model-system-dynamics",
       "installed_package_id": "skill-6a883a6d43148191bf7da2d6d201482f",
       "repo_path": "skills/atoms/033-model-system-dynamics",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -2754,6 +2843,8 @@
       "skill_name": "model-causal-hypotheses",
       "installed_package_id": "skill-6a8831fe88f08191b3c768ac9cdac77f",
       "repo_path": "skills/atoms/034-model-causal-hypotheses",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -2833,6 +2924,8 @@
       "skill_name": "analyze-parametric-sensitivity",
       "installed_package_id": "skill-6a8828d463b4819183ae9319511a08bc",
       "repo_path": "skills/atoms/035-analyze-parametric-sensitivity",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -2912,6 +3005,8 @@
       "skill_name": "analyze-future-scenarios",
       "installed_package_id": "skill-6a882320f6a48191813c4ad8df4bbf72",
       "repo_path": "skills/atoms/036-analyze-future-scenarios",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -3002,6 +3097,8 @@
       "skill_name": "analyze-morphological-spaces",
       "installed_package_id": "skill-6a881b7bfac08191a7fe067dd2266f1f",
       "repo_path": "skills/atoms/037-analyze-morphological-spaces",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "1.1",
@@ -3095,6 +3192,8 @@
       "skill_name": "analyze-networks-and-flows",
       "installed_package_id": "skill-6a8810908a9c81919eddf9b2e0cd2718",
       "repo_path": "skills/atoms/038-analyze-networks-and-flows",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -3188,6 +3287,8 @@
       "skill_name": "discover-data-patterns",
       "installed_package_id": "skill-6a88080122608191bdc36500747b834d",
       "repo_path": "skills/atoms/039-discover-data-patterns",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -3267,6 +3368,8 @@
       "skill_name": "build-system-maps",
       "installed_package_id": "skill-6a8800fc647081919a2b14a5200bff32",
       "repo_path": "skills/atoms/040-build-system-maps",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -3351,6 +3454,8 @@
       "skill_name": "support-human-brainstorming",
       "installed_package_id": "skill-6a87f8c4593881918879fe6158213b4a",
       "repo_path": "skills/atoms/041-support-human-brainstorming",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -3440,6 +3545,8 @@
       "skill_name": "resolve-triz-contradictions",
       "installed_package_id": "skill-6a87d5ddeb1c8191a02603029698d4f4",
       "repo_path": "skills/atoms/042-resolve-triz-contradictions",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -3541,6 +3648,8 @@
       "skill_name": "formulate-ideal-final-result",
       "installed_package_id": "skill-6a86e5a3d7bc8191b2c976394626fb5f",
       "repo_path": "skills/atoms/043-formulate-ideal-final-result",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -3616,6 +3725,8 @@
       "skill_name": "run-ariz-problem-solving",
       "installed_package_id": "skill-6a8f23db22cc81918ee45699ddaaaab9",
       "repo_path": "skills/atoms/044-run-ariz-problem-solving",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -3707,6 +3818,8 @@
       "skill_name": "analyze-substance-field-models",
       "installed_package_id": "skill-6a8f319e73388191bafe2619789084ad",
       "repo_path": "skills/atoms/045-analyze-substance-field-models",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -3804,6 +3917,8 @@
       "skill_name": "analyze-technical-system-evolution",
       "installed_package_id": "skill-6a8fb91c06a88191b9133097f2e23653",
       "repo_path": "skills/atoms/046-analyze-technical-system-evolution",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -3901,6 +4016,8 @@
       "skill_name": "apply-triz-inventive-standards",
       "installed_package_id": "skill-6a8fbe6b01988191b6ddf655508cd77a",
       "repo_path": "skills/atoms/047-apply-triz-inventive-standards",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -3971,6 +4088,8 @@
       "skill_name": "apply-triz-separation-principles",
       "installed_package_id": "skill-6a8fc63d97908191a5296acfcc517203",
       "repo_path": "skills/atoms/048-apply-triz-separation-principles",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.1",
@@ -4060,6 +4179,8 @@
       "skill_name": "analyze-triz-resources",
       "installed_package_id": "skill-6a8fcebc23308191972e8f79a111a794",
       "repo_path": "skills/atoms/049-analyze-triz-resources",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.1",
@@ -4147,6 +4268,8 @@
       "skill_name": "apply-triz-size-time-cost-operator",
       "installed_package_id": "skill-6a8fddc05828819188c12a18528db1a7",
       "repo_path": "skills/atoms/050-apply-triz-size-time-cost-operator",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.1",
@@ -4234,6 +4357,8 @@
       "skill_name": "apply-triz-little-people-modeling",
       "installed_package_id": "skill-6a8fe99033a0819186ac22b048061a47",
       "repo_path": "skills/atoms/051-apply-triz-little-people-modeling",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -4321,6 +4446,8 @@
       "skill_name": "synthesize-morphological-concepts",
       "installed_package_id": "skill-6a8ff0e130d48191ae08eea1b9285480",
       "repo_path": "skills/atoms/052-synthesize-morphological-concepts",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.1",
@@ -4416,6 +4543,8 @@
       "skill_name": "design-solutions-by-analogy",
       "installed_package_id": "skill-6a8ffb10a09c8191844f2ebe233ce4b9",
       "repo_path": "skills/atoms/053-design-solutions-by-analogy",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -4503,6 +4632,8 @@
       "skill_name": "modify-existing-solutions-systematically",
       "installed_package_id": "skill-6a90043873d8819185ef6f05b09773a3",
       "repo_path": "skills/atoms/054-modify-existing-solutions-systematically",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -4582,6 +4713,8 @@
       "skill_name": "apply-six-thinking-hats",
       "installed_package_id": "skill-6a900d18892881918308ca412587eeb0",
       "repo_path": "skills/atoms/055-apply-six-thinking-hats",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -4663,6 +4796,8 @@
       "skill_name": "apply-synectics",
       "installed_package_id": "skill-6a9013f59c4c819186ea13ec801f2b28",
       "repo_path": "skills/atoms/056-apply-synectics",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -4742,6 +4877,8 @@
       "skill_name": "generate-solutions-through-prototyping",
       "installed_package_id": "skill-6a901d09499881919e71992a67a19e21",
       "repo_path": "skills/atoms/057-generate-solutions-through-prototyping",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -4829,6 +4966,8 @@
       "skill_name": "formulate-and-prioritize-test-hypotheses",
       "installed_package_id": "skill-6a90245b83d08191b0b32f2a61403a70",
       "repo_path": "skills/atoms/058-formulate-and-prioritize-test-hypotheses",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.1",
@@ -4918,6 +5057,8 @@
       "skill_name": "conduct-structured-expert-judgment",
       "installed_package_id": "skill-6a902acf38d8819198ae39bf80ee9f9e",
       "repo_path": "skills/atoms/059-conduct-structured-expert-judgment",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.1",
@@ -5011,6 +5152,8 @@
       "skill_name": "assess-solution-feasibility",
       "installed_package_id": "skill-6a9034ef56b08191a12a97eb0720147c",
       "repo_path": "skills/atoms/060-assess-solution-feasibility",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -5104,6 +5247,8 @@
       "skill_name": "build-investment-case",
       "installed_package_id": "skill-6a903c0863708191952a19529c68ea3a",
       "repo_path": "skills/atoms/061-build-investment-case",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.1",
@@ -5209,6 +5354,8 @@
       "skill_name": "assess-solution-risks",
       "installed_package_id": "skill-6a9050b680f88191af16606b3faca6d4",
       "repo_path": "skills/atoms/062-assess-solution-risks",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -5294,6 +5441,8 @@
       "skill_name": "conduct-randomized-comparative-tests",
       "installed_package_id": "skill-6a906059bdec81918d8bebec565398a2",
       "repo_path": "skills/atoms/063-conduct-randomized-comparative-tests",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -5393,6 +5542,8 @@
       "skill_name": "conduct-prototype-usability-tests",
       "installed_package_id": "skill-6a90f37ad9f48191bac8005a5f9d2c5d",
       "repo_path": "skills/atoms/064-conduct-prototype-usability-tests",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -5484,6 +5635,8 @@
       "skill_name": "conduct-pilot-implementations",
       "installed_package_id": "skill-6a90fd2710b48191ac5f49d8d31c3044",
       "repo_path": "skills/atoms/065-conduct-pilot-implementations",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -5569,6 +5722,8 @@
       "skill_name": "stress-test-solutions",
       "installed_package_id": "skill-6a9103183c488191bfb1a4632e39b5ff",
       "repo_path": "skills/atoms/066-stress-test-solutions",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.1",
@@ -5654,6 +5809,8 @@
       "skill_name": "compare-solutions-multicriteria",
       "installed_package_id": "skill-6a910a4e00f081918b2836eefd884227",
       "repo_path": "skills/atoms/067-compare-solutions-multicriteria",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -5745,6 +5902,8 @@
       "skill_name": "conduct-critical-opposition",
       "installed_package_id": "skill-6a9120c13830819194cadca93601c531",
       "repo_path": "skills/atoms/068-conduct-critical-opposition",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.4",
@@ -5828,6 +5987,8 @@
       "skill_name": "prepare-final-recommendation",
       "installed_package_id": "skill-6a91277852288191b7f047ddfcda7f22",
       "repo_path": "skills/atoms/069-prepare-final-recommendation",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.4",
@@ -5917,6 +6078,8 @@
       "skill_name": "specify-minimum-viable-product",
       "installed_package_id": "skill-6a912fbfa22081918976e71e70ab142f",
       "repo_path": "skills/atoms/070-specify-minimum-viable-product",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -6010,6 +6173,8 @@
       "skill_name": "make-atom-071-roadmap",
       "installed_package_id": "skill-6a914412aab88191a879a028bfea1d67",
       "repo_path": "skills/atoms/071-make-atom-071-roadmap",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.2",
@@ -6060,6 +6225,8 @@
       "skill_name": "atom-072-stakeholder-presentation",
       "installed_package_id": "skill-6a9160f76bb0819192ec903f22936797",
       "repo_path": "skills/atoms/072-atom-072-stakeholder-presentation",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -6229,6 +6396,8 @@
       "skill_name": "facilitate-solution-handover",
       "installed_package_id": "skill-6a916b971f04819180679b4a17c0c806",
       "repo_path": "skills/atoms/073-facilitate-solution-handover",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -6322,6 +6491,8 @@
       "skill_name": "manage-organizational-change",
       "installed_package_id": "skill-6a917b81729081919c4060210cb9af1b",
       "repo_path": "skills/atoms/074-manage-organizational-change",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -6421,6 +6592,8 @@
       "skill_name": "curate-reusable-knowledge",
       "installed_package_id": "skill-6a9181c652688191b7699e9355653366",
       "repo_path": "skills/atoms/075-curate-reusable-knowledge",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -6513,6 +6686,8 @@
       "skill_name": "facilitate-team-retrospective",
       "installed_package_id": null,
       "repo_path": "skills/atoms/076-facilitate-team-retrospective",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "1.0.0",
         "atom_method_version": "1.0",
@@ -6598,6 +6773,8 @@
       "skill_name": "atom-077-closeout-feedback",
       "installed_package_id": "skill-6a92fc859f0c8191a939e94b75d28cd1",
       "repo_path": "skills/atoms/077-atom-077-closeout-feedback",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -6681,6 +6858,8 @@
       "skill_name": "analyze-qualitative-materials",
       "installed_package_id": "skill-6a92fd4e7348819182b4786467098779",
       "repo_path": "skills/atoms/078-analyze-qualitative-materials",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.4",
@@ -6763,6 +6942,8 @@
       "skill_name": "explore-structured-data",
       "installed_package_id": "skill-6a92581266cc81919b485dbf204e2de7",
       "repo_path": "skills/atoms/079-explore-structured-data",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -6852,6 +7033,8 @@
       "skill_name": "synthesize-research-evidence",
       "installed_package_id": "skill-6a9261ee2c4c8191bc16628b356b6700",
       "repo_path": "skills/atoms/080-synthesize-research-evidence",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.5",
@@ -6943,6 +7126,8 @@
       "skill_name": "model-statistical-dependencies",
       "installed_package_id": "skill-6a92719d83f88191a5f236129a059fb4",
       "repo_path": "skills/atoms/081-model-statistical-dependencies",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -7032,6 +7217,8 @@
       "skill_name": "analyze-time-series",
       "installed_package_id": "skill-6a927c7a74b48191b6c5caf2f57cb20a",
       "repo_path": "skills/atoms/082-analyze-time-series",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -7122,6 +7309,8 @@
       "skill_name": "analyze-process-event-logs",
       "installed_package_id": "skill-6a9286f716008191824f3139bf932676",
       "repo_path": "skills/atoms/083-analyze-process-event-logs",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -7187,6 +7376,8 @@
       "skill_name": "analyze-text-corpora",
       "installed_package_id": "skill-6a92fede373c8191a9dd5ba8123209f1",
       "repo_path": "skills/atoms/084-analyze-text-corpora",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "0.3",
@@ -7276,6 +7467,8 @@
       "skill_name": "conduct-functional-acceptance-tests",
       "installed_package_id": "skill-6a92a24d4fb48191b590f7e8f31a0123",
       "repo_path": "skills/atoms/085-conduct-functional-acceptance-tests",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -7352,6 +7545,8 @@
       "skill_name": "build-controlled-ai-prototypes",
       "installed_package_id": "skill-6a92c89bcbb48191ae4fc090c9a23056",
       "repo_path": "skills/atoms/086-build-controlled-ai-prototypes",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -7413,6 +7608,8 @@
       "skill_name": "assess-technology-readiness",
       "installed_package_id": "skill-6a92d40cd0948191a8fbaee1e824a9e5",
       "repo_path": "skills/atoms/087-assess-technology-readiness",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -7480,6 +7677,8 @@
       "skill_name": "assess-capability-profile",
       "installed_package_id": "skill-6a93aeb672c48191af4e092b5ee7021a",
       "repo_path": "skills/atoms/088-assess-capability-profile",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -7579,6 +7778,8 @@
       "skill_name": "orchestrate-innovation-requests",
       "installed_package_id": "skill-6aa39620322c8191bc43dc5956332f24",
       "repo_path": "skills/orchestrators/central-orchestrate-innovation-requests",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "1.2.0",
         "atom_method_version": "unknown",
@@ -7725,6 +7926,8 @@
       "skill_name": "run-it-product-disruption-playbook",
       "installed_package_id": "skill-6a92f7db95c88191998ca84a68e0eee6",
       "repo_path": "skills/playbooks/PB001-run-it-product-disruption-playbook",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -7824,6 +8027,8 @@
       "skill_name": "run-quarterly-technology-trends-playbook",
       "installed_package_id": "skill-6a93a5c67fb08191ab56b5358a540e4e",
       "repo_path": "skills/playbooks/PB002-run-quarterly-technology-trends-playbook",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",
@@ -7913,6 +8118,8 @@
       "skill_name": "run-company-innovation-potential-playbook",
       "installed_package_id": "skill-6a93ac1e0920819189fceb185022b050",
       "repo_path": "skills/playbooks/PB003-run-company-innovation-potential-playbook",
+      "license": "CC-BY-NC-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
         "package_version": "unknown",
         "atom_method_version": "unknown",

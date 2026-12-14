@@ -1,0 +1,9 @@
+cff-version: "1.2.0"
+message: "При цитировании укажите Pirrroman, название библиотеки и ссылку на репозиторий. Для отдельного скилла можно добавить путь к пакету и коммит."
+title: "ТРИЗ для ИИ-агентов"
+type: software
+authors:
+  - name: "Pirrroman"
+    website: "https://github.com/Pirrroman"
+repository-code: "https://github.com/Pirrroman/triz-skills"
+license: "CC-BY-NC-4.0"
