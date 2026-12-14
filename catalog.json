@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0-public",
-  "generated_at_utc": "2026-12-14T08:35:56+00:00",
+  "generated_at_utc": "2026-12-14T09:00:18+00:00",
   "source_export": {
     "archive_name": "TRIZ-skills-project-originals-2026-12-14.zip",
     "sha256": "4b9f5197ad40cd9a13e5c8665d70c62f40ee78bf44137822e10d6f0e5eeaa8bb",
@@ -15,7 +15,7 @@
     "central_orchestrators": 1,
     "packages_total": 92,
     "skill_md_count": 92,
-    "package_files_total": 874,
+    "package_files_total": 877,
     "missing_from_export": [
       "076"
     ],
@@ -7580,7 +7580,7 @@
       "installed_package_id": "skill-6aa39620322c8191bc43dc5956332f24",
       "repo_path": "skills/orchestrators/central-orchestrate-innovation-requests",
       "versions": {
-        "package_version": "unknown",
+        "package_version": "1.2.0",
         "atom_method_version": "unknown",
         "methodology_version": "1.15"
       },
@@ -7596,14 +7596,14 @@
         ]
       },
       "source_file_count": 15,
-      "public_file_count": 15,
+      "public_file_count": 18,
       "source_package_tree_sha256": "7ea1e1b90f136b07fb50926d69d4bb5351b1ec34e1021543a53102648b8d7b78",
-      "public_package_tree_sha256": "7ea1e1b90f136b07fb50926d69d4bb5351b1ec34e1021543a53102648b8d7b78",
+      "public_package_tree_sha256": "cb8ec9f02f3cefc0b44d8f3569481d1406033477b66162b264136522bcd72a80",
       "files": [
         {
           "path": "SKILL.md",
-          "size_bytes": 18556,
-          "sha256": "1df050da9ccd35d78b4ba729f304f101fd99af3323e44bb3fe2637a383978e03",
+          "size_bytes": 19831,
+          "sha256": "ebba08ccd73645597fc7be448d658f9613960592fb770418d86885c79a89a4e3",
           "mode": "0644"
         },
         {
@@ -7656,14 +7656,20 @@
         },
         {
           "path": "references/commands.md",
-          "size_bytes": 9935,
-          "sha256": "b4ed63a0cf63f8a23ec644a08fb20db644caf3aa3c8c1bffdc6bb26a853e0a34",
+          "size_bytes": 10523,
+          "sha256": "6b7e74eb22163dd1afae3048781839bd2890adb7c85a2851e2e2b8b85402c003",
           "mode": "0644"
         },
         {
           "path": "references/delegated-analysis.md",
-          "size_bytes": 19830,
-          "sha256": "21ecb2a027b72aee62c847bf2097a919fb8560a7faf16397fb978bb26f2cae3a",
+          "size_bytes": 20327,
+          "sha256": "998e10c1a34231ac75293687e17f3e8e12b6a477a5862c5de76c2a5df3d40468",
+          "mode": "0644"
+        },
+        {
+          "path": "references/token-usage.md",
+          "size_bytes": 9448,
+          "sha256": "d6a98feb465f68b2062bb28ee6d8b237d1d3fede6f81fe0b7319108b89a289ef",
           "mode": "0644"
         },
         {
@@ -7679,18 +7685,39 @@
           "mode": "0644"
         },
         {
+          "path": "scripts/check_token_meter.py",
+          "size_bytes": 8701,
+          "sha256": "2ce2ab0532bf58eec6c6a4d261f2fbd65c37d51df28e2a9bb0fc41f6fab11d14",
+          "mode": "0644"
+        },
+        {
           "path": "scripts/delegated.py",
-          "size_bytes": 28580,
-          "sha256": "cd7c6eaf8d23d99f961945079fe8f22c99de8b3f57f013947fc188a370a57852",
+          "size_bytes": 28832,
+          "sha256": "3c4f653cc74a0eca5a657b060dc94fb2bdd31b9bf2a59e261ff57ed0db8a04a7",
           "mode": "0644"
         },
         {
           "path": "scripts/orchestrator.py",
-          "size_bytes": 15226,
-          "sha256": "677e43c18444d02b6d215ebbc40c2fa5dbf7839f259ec81de0a50b250df91402",
+          "size_bytes": 16855,
+          "sha256": "188627f5282916c29a85045cc1af588d1aad35616f6067204b3577d999623550",
+          "mode": "0644"
+        },
+        {
+          "path": "scripts/token_meter.py",
+          "size_bytes": 14431,
+          "sha256": "b261491fd9a98168f1f6917b49464280377fe8af4df52ee6d0b2372e7c8f05b2",
           "mode": "0644"
         }
-      ]
+      ],
+      "token_accounting": {
+        "schema_version": 1,
+        "script": "scripts/token_meter.py",
+        "available_for": [
+          "strict",
+          "delegated"
+        ],
+        "requires_reported_usage": true
+      }
     },
     {
       "kind": "playbook",

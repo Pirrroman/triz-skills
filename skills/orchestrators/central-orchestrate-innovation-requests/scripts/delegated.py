@@ -15,7 +15,7 @@ adapter = importlib.util.module_from_spec(_adapter_spec)
 _adapter_spec.loader.exec_module(adapter)
 
 MODE = "chat-delegated-analysis"
-VERSION = "1.1.1"
+VERSION = "1.2.0"
 # This patch changes participation handling, not serialized session/report shapes.
 # Keep existing event bindings and version-1.1.0 sessions readable unchanged.
 SCHEMA_VERSION = "1.1.0"
@@ -431,17 +431,20 @@ def invoke(root, request):
 
 
 def main():
+    if sys.argv[1:2] == ["usage"]:
+        return adapter.token_meter().main(sys.argv[2:])
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("command", choices=["call"])
     parser.add_argument("--input", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--ledger", type=Path, help="Record top-level usage_event or register a new route")
     args = parser.parse_args()
     require(not args.output.exists() and args.input.resolve() != args.output.resolve(), "Use a new output; preserve old history")
     with tempfile.TemporaryDirectory(prefix="innovation-delegated-") as tmp:
         root = Path(tmp)
         adapter.materialize(root)
         sys.path.insert(0, str(root))
-        result = invoke(root, adapter.load(args.input))
+        result = adapter.metered_invoke(invoke, root, adapter.load(args.input), args.ledger)
         adapter.atomic_json(args.output, result)
     print(json.dumps({"status": "OK", "output": str(args.output.resolve())}))
 
@@ -449,6 +452,6 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except (ValueError, KeyError, TypeError, OSError, AssertionError) as error:
+    except (ValueError, KeyError, TypeError, AttributeError, OSError, AssertionError) as error:
         print(json.dumps({"status": "ERROR", "message": str(error)}, ensure_ascii=False), file=sys.stderr)
         sys.exit(1)

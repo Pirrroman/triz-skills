@@ -266,13 +266,49 @@ def restore(archive: Path, folder: Path):
     return {"folder": str(folder.resolve()), "files": len(payload), "next": "Validate saved session using status before resuming"}
 
 
+def token_meter():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("triz_token_meter", Path(__file__).with_name("token_meter.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def metered_invoke(handler, root, request, ledger=None):
+    """Charge an observed inference even when the subsequent command rejects its result."""
+    event = request.get("usage_event")
+    if event is not None and ledger is None:
+        raise ValueError("usage_event requires --ledger")
+    if ledger is None:
+        return handler(root, request)
+    meter = token_meter()
+    args = request.get("arguments", {})
+    session = args.get("session")
+    if event is not None:
+        if not session or not isinstance(event, dict):
+            raise ValueError("An existing session and an object usage_event are required")
+        node = args.get("node_id") or (args.get("result") or {}).get("node_id")
+        if node:
+            if event.get("node", node) != node or "stage" in event:
+                raise ValueError("Usage event belongs to another node")
+            event = {**event, "node": node}
+        meter.record(ledger, session, event)
+    result = handler(root, request)
+    if request["operation"] in ("create_session", "delegated_create", "attach_replan"):
+        meter.bind(ledger, result)
+    return result
+
+
 def main():
+    if sys.argv[1:2] == ["usage"]:
+        return token_meter().main(sys.argv[2:])
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("verify")
     call = sub.add_parser("call")
     call.add_argument("--input", type=Path, required=True)
     call.add_argument("--output", type=Path, required=True)
+    call.add_argument("--ledger", type=Path, help="Record top-level usage_event or register a new route")
     pack = sub.add_parser("checkpoint")
     pack.add_argument("--folder", type=Path, required=True)
     pack.add_argument("--output", type=Path, required=True)
@@ -294,7 +330,7 @@ def main():
             root = Path(temp)
             materialize(root)
             sys.path.insert(0, str(root))
-            value = invoke(root, load(args.input))
+            value = metered_invoke(invoke, root, load(args.input), args.ledger)
             atomic_json(args.output, value)
         print(json.dumps({"status": "OK", "output": str(args.output.resolve())}, ensure_ascii=False))
 
@@ -302,6 +338,6 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except (ValueError, AssertionError, KeyError, TypeError, OSError, zipfile.BadZipFile) as error:
+    except (ValueError, AssertionError, KeyError, TypeError, AttributeError, OSError, zipfile.BadZipFile) as error:
         print(json.dumps({"status": "ERROR", "type": type(error).__name__, "message": str(error)}, ensure_ascii=False), file=sys.stderr)
         sys.exit(1)
