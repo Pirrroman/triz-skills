@@ -54,7 +54,7 @@ from urllib.request import urlopen
 repo = "Pirrroman/triz-skills"
 skill_id = "043"
 # Зафиксированная версия библиотеки. Для обновления укажите SHA нужного коммита.
-revision = "2cd71815c3dffcfdfb36e531766460c654696694"
+revision = "c15290f15d2e95331120b417139ec527537bfd68"
 base = f"https://raw.githubusercontent.com/{repo}/{revision}/"
 
 def read(path):
@@ -88,6 +88,18 @@ python skills/orchestrators/central-orchestrate-innovation-requests/scripts/orch
 ```
 
 При успехе команда возвращает `"status": "PASS"`. Она проверяет контрольную сумму ZIP и все файлы его внутреннего манифеста. Исследование при этом не запускается. Дальнейшие шаги описаны в [протоколе PB-001](skills/playbooks/PB001-run-it-product-disruption-playbook/references/operating-protocol.md) и [справочнике команд](skills/orchestrators/central-orchestrate-innovation-requests/references/commands.md).
+
+## Как посмотреть расход токенов
+
+Оркестратор 1.2.0 [ведёт учёт по шагам, атомам, этапам и плейбукам](skills/orchestrators/central-orchestrate-innovation-requests/references/token-usage.md). Он принимает показатели модели или счётчики из выбранного журнала Codex. Для каждого вызова нужен отдельный замер. Если показатель недоступен, он остаётся неизвестным. Повторные вызовы одного атома видны по отдельности.
+
+После регистрации измерений можно получить отчёт из корня репозитория.
+
+```bash
+python skills/orchestrators/central-orchestrate-innovation-requests/scripts/orchestrator.py usage report --ledger run/usage --output run/usage-report.json
+```
+
+В отчёте отдельно видны вход, кеш, выход, шаги с тестовыми данными, затраты вне узлов и пропуски в учёте. Данные не отправляются в сеть.
 
 ## Примеры связей между атомами
 
