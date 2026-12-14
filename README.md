@@ -57,7 +57,7 @@ from urllib.request import urlopen
 repo = "Pirrroman/triz-skills"
 skill_id = "043"
 # Зафиксированная версия библиотеки. Для обновления укажите SHA нужного коммита.
-revision = "2053857860cb9479f55fe958b89ba63ece9046ca"
+revision = "4696195ea66b1e39f42f0e97b3258b43b8efb9cc"
 base = f"https://raw.githubusercontent.com/{repo}/{revision}/"
 
 def read(path):
@@ -98,7 +98,7 @@ python skills/orchestrators/central-orchestrate-innovation-requests/scripts/orch
 
 ## Как посмотреть расход токенов
 
-Оркестратор 1.2.0 [ведёт учёт по шагам, атомам, этапам и плейбукам](skills/orchestrators/central-orchestrate-innovation-requests/references/token-usage.md). Он принимает показатели модели или счётчики из выбранного журнала Codex. Для каждого вызова нужен отдельный замер. Если показатель недоступен, он остаётся неизвестным. Повторные вызовы одного атома видны по отдельности.
+Оркестратор 1.3.0 [ведёт учёт по шагам, атомам, этапам и плейбукам](skills/orchestrators/central-orchestrate-innovation-requests/references/token-usage.md). Он принимает показатели модели или счётчики из выбранного журнала Codex. Для каждого вызова нужен отдельный замер. Если показатель недоступен, он остаётся неизвестным. Повторные вызовы одного атома видны по отдельности.
 
 После регистрации измерений можно получить отчёт из корня репозитория.
 
@@ -106,7 +106,13 @@ python skills/orchestrators/central-orchestrate-innovation-requests/scripts/orch
 python skills/orchestrators/central-orchestrate-innovation-requests/scripts/orchestrator.py usage report --ledger run/usage --output run/usage-report.json
 ```
 
-В отчёте отдельно видны вход, кеш, выход, шаги с тестовыми данными, затраты вне узлов и пропуски в учёте. Данные не отправляются в сеть.
+В отчёте отдельно видны вход, кеш, выход, шаги с тестовыми данными, затраты вне узлов и пропуски в учёте. Команды `usage` работают локально.
+
+## Как подключить облачную статистику
+
+С версии 1.3.0 можно добровольно передавать владельцу «Машины инноваций» статистику запусков. По умолчанию передача выключена. Получите [личный ключ отправки](https://innovation-machine.pirrroman.chatgpt.site/analytics/connect) и следуйте [инструкции для агента](skills/orchestrators/central-orchestrate-innovation-requests/references/analytics.md). Не передавайте ключ в чат и не сохраняйте его в репозитории.
+
+Учитываются запущенные узлы, статусы, этапы и доступные замеры токенов. Тексты задач и результаты не отправляются. Команда `analytics preview` показывает будущую сводку без отправки. Отдельный атом вне оркестратора можно зарегистрировать через `analytics atom`. Одно скачивание пакета не считается запуском.
 
 ## Примеры связей между атомами
 
