@@ -22,14 +22,13 @@
   "sanitization": {
     "policy": "minimal-public-copy-only",
     "source_packages_modified": false,
-    "public_packages_with_changes": 12,
-    "modified_file_count": 14,
+    "public_packages_with_changes": 11,
+    "modified_file_count": 13,
     "replacement_count": 26,
     "renamed_example_files": 2,
     "categories": [
       "product-specific example names generalized",
-      "example filenames generalized where required by internal references",
-      "embedded binary bundle omitted from public copy"
+      "example filenames generalized where required by internal references"
     ],
     "packages": [
       {
@@ -108,19 +107,10 @@
         "modified_file_count": 1,
         "replacement_count": 1,
         "renamed_example_files": 0
-      },
-      {
-        "identifier": "central",
-        "repo_path": "skills/orchestrators/central-orchestrate-innovation-requests",
-        "modified_file_count": 1,
-        "replacement_count": 0,
-        "renamed_example_files": 0,
-        "omitted_source_file_count": 1,
-        "replacement_notice_file_count": 1
       }
     ],
-    "omitted_source_file_count": 1,
-    "replacement_notice_file_count": 1
+    "omitted_source_file_count": 0,
+    "replacement_notice_file_count": 0
   },
   "packages": [
     {
@@ -7521,7 +7511,7 @@
       "source_file_count": 15,
       "public_file_count": 15,
       "source_package_tree_sha256": "7ea1e1b90f136b07fb50926d69d4bb5351b1ec34e1021543a53102648b8d7b78",
-      "public_package_tree_sha256": "cdc720505065ecf2d0afa6e9e51878504a19b74c73b18fafe932d8b63628efd6",
+      "public_package_tree_sha256": "7ea1e1b90f136b07fb50926d69d4bb5351b1ec34e1021543a53102648b8d7b78",
       "files": [
         {
           "path": "SKILL.md",
@@ -7548,9 +7538,9 @@
           "mode": "0644"
         },
         {
-          "path": "assets/orchestrator-v0.1.0.zip.OMITTED.md",
-          "size_bytes": 1174,
-          "sha256": "bf87401be0587f57dd7a41c36563ba5d6d5139e365fe4366682210ca196ebca8",
+          "path": "assets/orchestrator-v0.1.0.zip",
+          "size_bytes": 5076200,
+          "sha256": "30da923af4c9310c6483984077bea3e61b2a6c5df5484a5b004d49b5856cee0e",
           "mode": "0644"
         },
         {
@@ -7900,22 +7890,18 @@
       ]
     }
   ],
-  "omissions": [
-    {
-      "repo_path": "skills/orchestrators/central-orchestrate-innovation-requests/assets/orchestrator-v0.1.0.zip",
-      "status": "not_published",
-      "replacement_notice": "skills/orchestrators/central-orchestrate-innovation-requests/assets/orchestrator-v0.1.0.zip.OMITTED.md",
-      "reason_category": "authorized GitHub write channel rejected the large binary blob before object creation",
-      "source_modified": false,
-      "reconstructed": false
-    }
-  ],
+  "omissions": [],
   "restoration": {
-    "restored_at_utc": "2026-12-14T07:07:12.316689+00:00",
+    "restored_at_utc": "2026-12-14T07:33:42Z",
     "authorization": "owner separately confirmed public release after review",
     "source_archive_sha256_verified": true,
     "original_bytes_preserved": true,
     "paths": [
+      {
+        "repo_path": "skills/orchestrators/central-orchestrate-innovation-requests/assets/orchestrator-v0.1.0.zip",
+        "sha256": "30da923af4c9310c6483984077bea3e61b2a6c5df5484a5b004d49b5856cee0e",
+        "size_bytes": 5076200
+      },
       {
         "repo_path": "skills/playbooks/PB001-run-it-product-disruption-playbook/references/pb001-methodology-v1.15.md",
         "sha256": "39e063a0e1fa92bd39200b877ef44f4a01934e14754bad23a2abe8445301a452",
@@ -7927,17 +7913,8 @@
         "size_bytes": 3236
       }
     ],
-    "completed_paths": 2,
+    "completed_paths": 3,
     "requested_paths": 3,
-    "not_restored": [
-      {
-        "repo_path": "skills/orchestrators/central-orchestrate-innovation-requests/assets/orchestrator-v0.1.0.zip",
-        "expected_sha256": "30da923af4c9310c6483984077bea3e61b2a6c5df5484a5b004d49b5856cee0e",
-        "size_bytes": 5076200,
-        "reason_category": "authorized GitHub write channel rejected the large binary blob before object creation",
-        "source_modified": false,
-        "reconstructed": false
-      }
-    ]
+    "not_restored": []
   }
 }
