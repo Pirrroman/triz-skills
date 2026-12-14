@@ -1,0 +1,14 @@
+interface:
+  display_name: Формулировка работы пользователя
+  short_description: Работы, контексты и желаемые результаты
+  default_prompt: Используй $formulate-user-jobs, чтобы выделить решение-независимые
+    работы пользователей, желаемые результаты и маршруты проверки.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

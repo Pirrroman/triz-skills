@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ‑063: Рандомизированный эксперимент'
+  short_description: Причинное сравнение вариантов и диагностика
+  default_prompt: Используй $conduct-randomized-comparative-tests, чтобы спроектировать,
+    провести и проанализировать рандомизированный сравнительный эксперимент.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

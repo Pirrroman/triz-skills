@@ -1,0 +1,14 @@
+interface:
+  display_name: Системная динамика АТОМ-033
+  short_description: Строит и проверяет динамические модели
+  default_prompt: Используй $model-system-dynamics, чтобы построить и проверить системно-динамическую
+    модель моей ситуации.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

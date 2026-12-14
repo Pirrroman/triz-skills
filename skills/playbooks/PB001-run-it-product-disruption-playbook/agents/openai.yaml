@@ -1,0 +1,15 @@
+interface:
+  display_name: PB-001 — Дизрапт IT-продукта
+  short_description: PB-001 по методологии 1.15 с управлением автономностью
+  default_prompt: Используй $run-it-product-disruption-playbook для анализа моей идеи
+    по методологии 1.15 через центральный оркестратор; согласуй границы автономности
+    и сохрани реальные человеческие этапы.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

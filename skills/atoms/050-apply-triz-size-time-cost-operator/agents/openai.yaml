@@ -1,0 +1,14 @@
+interface:
+  display_name: Оператор РВС ТРИЗ
+  short_description: Применяет крайности размера, времени и стоимости
+  default_prompt: Используй $apply-triz-size-time-cost-operator, чтобы пройти шесть
+    крайностей РВС и превратить их в реальные механизмы решения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

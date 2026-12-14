@@ -1,0 +1,14 @@
+interface:
+  display_name: Критерии успеха и метрики
+  short_description: Измерительный контракт успеха по АТОМУ-013
+  default_prompt: Используй $define-success-metrics, чтобы определить критерии успеха,
+    метрики, цели и защитные показатели для моей задачи.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

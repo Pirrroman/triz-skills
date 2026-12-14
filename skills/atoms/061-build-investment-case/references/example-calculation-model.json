@@ -1,0 +1,152 @@
+{
+  "model_id": "IC-FIXTURE-001-model-v1",
+  "currency": "RUB",
+  "period_unit": "year",
+  "contract_approved": true,
+  "data_confirmed": true,
+  "discounting": {
+    "method": "constant_rate",
+    "rate": 0.1,
+    "source_ref": "fixture:human-approved-discount-policy",
+    "approved": true
+  },
+  "cash_flows": [
+    {
+      "row_id": "CF-001",
+      "period": 0,
+      "category": "capital_expenditure",
+      "baseline": 0,
+      "solution": -1000,
+      "cash_or_accounting": "cash",
+      "include_in_cash_model": true,
+      "sunk_cost": false,
+      "source_ref": "fixture:approved-investment-budget",
+      "epistemic_status": "confirmed_contractual_data",
+      "driver_id": "initial_investment"
+    },
+    {
+      "row_id": "CF-002",
+      "period": 1,
+      "category": "incremental_benefit",
+      "baseline": 0,
+      "solution": 450,
+      "cash_or_accounting": "cash",
+      "include_in_cash_model": true,
+      "sunk_cost": false,
+      "source_ref": "fixture:approved-benefit-model",
+      "epistemic_status": "forecast",
+      "driver_id": "adoption"
+    },
+    {
+      "row_id": "CF-003",
+      "period": 1,
+      "category": "incremental_operating_cost",
+      "baseline": 0,
+      "solution": -100,
+      "cash_or_accounting": "cash",
+      "include_in_cash_model": true,
+      "sunk_cost": false,
+      "source_ref": "fixture:approved-operating-model",
+      "epistemic_status": "calculated_model",
+      "driver_id": "operating_cost"
+    },
+    {
+      "row_id": "CF-004",
+      "period": 2,
+      "category": "incremental_benefit",
+      "baseline": 0,
+      "solution": 550,
+      "cash_or_accounting": "cash",
+      "include_in_cash_model": true,
+      "sunk_cost": false,
+      "source_ref": "fixture:approved-benefit-model",
+      "epistemic_status": "forecast",
+      "driver_id": "adoption"
+    },
+    {
+      "row_id": "CF-005",
+      "period": 2,
+      "category": "incremental_operating_cost",
+      "baseline": 0,
+      "solution": -100,
+      "cash_or_accounting": "cash",
+      "include_in_cash_model": true,
+      "sunk_cost": false,
+      "source_ref": "fixture:approved-operating-model",
+      "epistemic_status": "calculated_model",
+      "driver_id": "operating_cost"
+    },
+    {
+      "row_id": "CF-006",
+      "period": 3,
+      "category": "incremental_benefit",
+      "baseline": 0,
+      "solution": 650,
+      "cash_or_accounting": "cash",
+      "include_in_cash_model": true,
+      "sunk_cost": false,
+      "source_ref": "fixture:approved-benefit-model",
+      "epistemic_status": "forecast",
+      "driver_id": "adoption"
+    },
+    {
+      "row_id": "CF-007",
+      "period": 3,
+      "category": "incremental_operating_cost",
+      "baseline": 0,
+      "solution": -100,
+      "cash_or_accounting": "cash",
+      "include_in_cash_model": true,
+      "sunk_cost": false,
+      "source_ref": "fixture:approved-operating-model",
+      "epistemic_status": "calculated_model",
+      "driver_id": "operating_cost"
+    },
+    {
+      "row_id": "CF-008",
+      "period": 3,
+      "category": "terminal_value",
+      "baseline": 0,
+      "solution": 50,
+      "cash_or_accounting": "cash",
+      "include_in_cash_model": true,
+      "sunk_cost": false,
+      "source_ref": "fixture:approved-terminal-value",
+      "epistemic_status": "forecast",
+      "driver_id": "terminal_value"
+    }
+  ],
+  "roi_policy": {
+    "definition": "Чистый недисконтированный денежный эффект за горизонт / начальные инвестиции",
+    "numerator": 400,
+    "denominator": 1000,
+    "horizon": "0–3 года",
+    "source_ref": "fixture:human-approved-roi-policy",
+    "approved": true
+  },
+  "calculate_irr": true,
+  "sensitivity": [
+    {
+      "driver_id": "adoption",
+      "multipliers": [0.8, 1.0, 1.2]
+    }
+  ],
+  "break_even": [
+    {
+      "driver_id": "adoption",
+      "target_npv": 0,
+      "min_multiplier": 0,
+      "max_multiplier": 2
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario_id": "downside",
+      "overrides": {
+        "CF-002": {"solution": 350},
+        "CF-004": {"solution": 400},
+        "CF-006": {"solution": 450}
+      }
+    }
+  ]
+}

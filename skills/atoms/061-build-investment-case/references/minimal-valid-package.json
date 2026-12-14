@@ -1,0 +1,94 @@
+{
+  "atom_id": "061",
+  "atom_version": "0.1",
+  "execution_context": "ad_hoc",
+  "execution_mode": "ai-led-financial-analytical-human-gated",
+  "execution_status": "awaiting_specification_gate",
+  "task_context": {
+    "context_id": "example-061-draft",
+    "decision_informed": "Определить финансово-экономический смысл конкретной версии решения относительно базового сценария",
+    "decision_owner_role": "Владелец инвестиционного решения",
+    "solution_ref": "solution:example",
+    "solution_version": "0.1",
+    "base_scenario_ref": "baseline:current-state",
+    "perspective": "Организация",
+    "input_refs": [
+      "user-provided-concept"
+    ]
+  },
+  "human_gates": {
+    "specification_approval": {
+      "status": "pending",
+      "approver_role": "Владелец инвестиционного решения",
+      "decision_source": null
+    },
+    "data_confirmation": {
+      "status": "pending",
+      "approver_role": "Владелец финансовых данных",
+      "decision_source": null
+    },
+    "final_review": {
+      "status": "pending",
+      "approver_role": "Владелец инвестиционного решения",
+      "decision_source": null
+    }
+  },
+  "art_189": {
+    "artifact_id": "ART-189",
+    "schema_version": "0.1",
+    "case_id": "IC-EXAMPLE-001",
+    "solution_ref": "solution:example",
+    "solution_version": "0.1",
+    "decision_owner_role": "Владелец инвестиционного решения",
+    "base_scenario_ref": "baseline:current-state",
+    "perspective": "Организация",
+    "horizon": "Утверждается человеком",
+    "period_unit": "Утверждается человеком",
+    "currency": "Утверждается человеком",
+    "price_basis": "Утверждается человеком",
+    "inflation_regime": "nominal",
+    "tax_regime": "pre_tax",
+    "discount_policy": {
+      "method": "constant_rate",
+      "rate": null,
+      "source_ref": "awaiting-human-approved-source",
+      "human_approved": false
+    },
+    "metric_policies": [
+      {
+        "metric": "npv",
+        "definition": "Сумма дисконтированных инкрементальных денежных потоков",
+        "decision_rule": "Порог утверждается человеком",
+        "rule_source": "Владелец инвестиционного решения"
+      },
+      {
+        "metric": "roi",
+        "definition": "Рентабельность инвестиций по утверждаемой формуле",
+        "numerator_definition": "Утверждается человеком",
+        "denominator_definition": "Утверждается человеком",
+        "horizon": "Утверждается человеком",
+        "decision_rule": "Порог утверждается человеком",
+        "rule_source": "Владелец инвестиционного решения"
+      }
+    ],
+    "cash_flow_policies": {
+      "sunk_costs": "exclude_from_decision",
+      "opportunity_costs": "include_when_supported",
+      "cannibalization": "include_when_supported",
+      "working_capital": "include_when_applicable",
+      "terminal_flows": "include_when_applicable",
+      "accounting_items": "include_only_through_confirmed_cash_mechanism"
+    },
+    "sensitivity_plan": [],
+    "deterministic_scenarios": [],
+    "nonmonetized_effects_policy": "Хранить отдельно; не монетизировать без измерительной и причинной модели"
+  },
+  "art_190": null,
+  "art_191": null,
+  "art_192": null,
+  "planned_routes": [],
+  "limitations": [
+    "Финансовый контракт ещё не утверждён; расчёт не начат"
+  ],
+  "telemetry": {}
+}

@@ -1,0 +1,14 @@
+interface:
+  display_name: Морфологический синтез
+  short_description: Собирает цельные концепции из альтернатив
+  default_prompt: Используй $synthesize-morphological-concepts, чтобы построить и
+    проверить морфологическое пространство решений и получить цельные концепции.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

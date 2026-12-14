@@ -1,0 +1,16 @@
+interface:
+  display_name: АТОМ-088 · Профиль способностей
+  short_description: Диагностика развитости и доказательности
+  brand_color: '#315C4C'
+  default_prompt: Используй $assess-capability-profile, чтобы построить доказательный
+    профиль одного объекта по утверждённым критериям и определить адресные пробелы
+    данных.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

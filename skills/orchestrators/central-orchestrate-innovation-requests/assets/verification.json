@@ -1,0 +1,18 @@
+{
+  "skill_version": "1.0.0",
+  "checked_at": "2026-09-11T05:45:13.756393+00:00",
+  "upstream_tests": 71,
+  "adapter_tests": 18,
+  "failures": 0,
+  "errors": 0,
+  "upstream_build_adapter": "Explicit CRLF and case-insensitive path ordering in disposable generator",
+  "forward_scenario": {
+    "request": "Выбрать плейбук оценки инновационного потенциала по публичным данным без запуска исследования",
+    "actual": "FIT / USE_PLAYBOOK / PB-003 / public_sources",
+    "method_execution_started": false
+  },
+  "limits": [
+    "Не проводилась оценка качества на полном корпусе запросов",
+    "Не проверена интеграция с сайтом или внешним сервисом модели"
+  ]
+}

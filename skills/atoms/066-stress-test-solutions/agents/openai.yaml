@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ-066: Стресс-тестирование решений'
+  short_description: Проверка решений в экстремальных условиях
+  default_prompt: Используй $stress-test-solutions, чтобы спроектировать и провести
+    стресс-проверку конкретной версии решения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

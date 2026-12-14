@@ -1,0 +1,466 @@
+{
+  "package_meta": {
+    "atom_id": "072",
+    "skill_version": "1.0.0",
+    "source_system_version": "1.14",
+    "atom_card_version": "0.2",
+    "state": "awaiting-human-approval",
+    "date_cutoff": "2026-08-28",
+    "created_at": "2026-08-28T12:00:00+02:00",
+    "note": "Демонстрационные данные; не являются фактическим доказательным пакетом."
+  },
+  "inputs": {
+    "ART-257": {
+      "artifact_id": "АРТ-257",
+      "version": "demo-1.0",
+      "date_cutoff": "2026-08-28",
+      "title": "Демонстрационная утверждённая рекомендация",
+      "uri": null,
+      "human_approved": true
+    },
+    "ART-254": {
+      "artifact_id": "АРТ-254",
+      "version": "demo-1.0",
+      "date_cutoff": "2026-08-28",
+      "title": "Демонстрационная карта тезисов",
+      "uri": null,
+      "human_approved": true
+    },
+    "conditional_artifacts": [],
+    "human_context": {
+      "format": "удалённая презентация с обсуждением",
+      "channel": "корпоративная видеосвязь",
+      "duration_minutes": 10,
+      "questions_minutes": 5,
+      "language": "русский",
+      "brand_template": null,
+      "slide_cap": 3,
+      "confidentiality": "только для внутренней аудитории; демонстрационные данные",
+      "mandatory_topics": [
+        "рекомендация",
+        "условия применимости",
+        "ключевой риск"
+      ],
+      "approver": "владелец решения",
+      "presentation_owner": "руководитель проекта"
+    }
+  },
+  "source_claims": [
+    {
+      "claim_id": "CLM-DEMO-001",
+      "source_artifact": "АРТ-254",
+      "source_version": "demo-1.0",
+      "statement": "Рекомендуется перейти к ограниченному следующему этапу при выполнении условия U1.",
+      "epistemic_status": "условная рекомендация",
+      "evidence_refs": [
+        "EVD-DEMO-001"
+      ],
+      "counterevidence_refs": [],
+      "material_caveat_ids": [
+        "CAV-DEMO-001"
+      ],
+      "numeric_context": null,
+      "disclosure": "внутреннее использование"
+    },
+    {
+      "claim_id": "CLM-DEMO-002",
+      "source_artifact": "АРТ-254",
+      "source_version": "demo-1.0",
+      "statement": "Главный остаточный риск связан с непроверенным условием U2.",
+      "epistemic_status": "квалифицированный риск",
+      "evidence_refs": [
+        "EVD-DEMO-002"
+      ],
+      "counterevidence_refs": [],
+      "material_caveat_ids": [
+        "CAV-DEMO-002"
+      ],
+      "numeric_context": null,
+      "disclosure": "внутреннее использование"
+    }
+  ],
+  "ART-269": {
+    "artifact_id": "АРТ-269",
+    "version": "demo-1.0",
+    "communication_goal": "Получить решение о переходе к ограниченному следующему этапу.",
+    "adaptation_rule": "Менять форму, порядок и глубину, но не факты, условия и силу вывода.",
+    "materiality_rule": "Оговорка материальна, если способна изменить решение аудитории.",
+    "visual_accessibility_requirements": [
+      "одна доминирующая функция на слайд",
+      "условия видимы на том же слайде"
+    ],
+    "audiences": [
+      {
+        "audience_id": "AUD-DEMO-EXEC",
+        "name": "Демонстрационная управленческая аудитория",
+        "aggregation_level": "одна решенческая группа",
+        "source": "прямой человеческий ввод",
+        "decision_role": "принимает решение о следующем этапе",
+        "expected_action": "разрешить ограниченный следующий этап с условиями",
+        "confirmed_powers": "право утвердить следующий этап",
+        "known_context": "знает исходную проблему, но не детали доказательной карты",
+        "unknown_context": "не следует предполагать знание методики проверок",
+        "confirmed_questions": [
+          "что предлагается",
+          "на чём основано",
+          "какой риск остаётся"
+        ],
+        "disclosure_rules": "только внутренний вариант без персональных данных",
+        "mandatory_topics": [
+          "решение",
+          "условие U1",
+          "риск U2"
+        ],
+        "presentation_owner": "руководитель проекта",
+        "variant_approver": "владелец решения",
+        "human_confirmed": true
+      }
+    ],
+    "human_approver": "владелец решения",
+    "status": "подтверждено для проектирования"
+  },
+  "ART-270": {
+    "artifact_id": "АРТ-270",
+    "version": "demo-1.0",
+    "rows": [
+      {
+        "row_id": "R-DEMO-001",
+        "audience_id": "AUD-DEMO-EXEC",
+        "audience_source": "прямой человеческий ввод",
+        "decision_question": "Следует ли переходить к следующему этапу?",
+        "expected_action": "разрешить ограниченный этап",
+        "source_claim_id": "CLM-DEMO-001",
+        "source_statement": "Рекомендуется перейти к ограниченному следующему этапу при выполнении условия U1.",
+        "audience_statement": "Переход к следующему этапу допустим только после выполнения U1.",
+        "source_epistemic_status": "условная рекомендация",
+        "presentation_epistemic_status": "условная рекомендация",
+        "evidence_refs": [
+          "EVD-DEMO-001"
+        ],
+        "counterevidence_refs": [],
+        "material_caveat_ids": [
+          "CAV-DEMO-001"
+        ],
+        "audience_relevance": "определяет допустимость решения",
+        "detail_level": "ориентация",
+        "representation_type": "схема",
+        "numeric_context": null,
+        "disclosure_restriction": "внутреннее использование",
+        "anticipated_question": "Кто и как закроет U1?",
+        "reserve_material": "APP-DEMO-001",
+        "human_review_status": "проверено по исходной карте",
+        "included_in_main_variant": true,
+        "exclusion_reason": null
+      },
+      {
+        "row_id": "R-DEMO-002",
+        "audience_id": "AUD-DEMO-EXEC",
+        "audience_source": "прямой человеческий ввод",
+        "decision_question": "Что может сделать переход неприемлемым?",
+        "expected_action": "утвердить условие контроля риска",
+        "source_claim_id": "CLM-DEMO-002",
+        "source_statement": "Главный остаточный риск связан с непроверенным условием U2.",
+        "audience_statement": "Без проверки U2 сохраняется блокирующая неопределённость.",
+        "source_epistemic_status": "квалифицированный риск",
+        "presentation_epistemic_status": "квалифицированный риск",
+        "evidence_refs": [
+          "EVD-DEMO-002"
+        ],
+        "counterevidence_refs": [],
+        "material_caveat_ids": [
+          "CAV-DEMO-002"
+        ],
+        "audience_relevance": "может изменить решение",
+        "detail_level": "ориентация",
+        "representation_type": "текст",
+        "numeric_context": null,
+        "disclosure_restriction": "внутреннее использование",
+        "anticipated_question": "Какой результат проверки U2 остановит работу?",
+        "reserve_material": "APP-DEMO-002",
+        "human_review_status": "проверено по исходной карте",
+        "included_in_main_variant": true,
+        "exclusion_reason": null
+      }
+    ],
+    "excluded_material": [
+      {
+        "claim_id": "CLM-DEMO-DETAIL",
+        "audience_id": "AUD-DEMO-EXEC",
+        "reason": "не влияет на решение; оставлен в исходном отчёте"
+      }
+    ],
+    "status": "готово к сценарированию"
+  },
+  "ART-271": {
+    "artifact_id": "АРТ-271",
+    "version": "demo-1.0",
+    "source_art269_version": "demo-1.0",
+    "source_art270_version": "demo-1.0",
+    "variants": [
+      {
+        "variant_id": "VAR-DEMO-EXEC",
+        "audience_id": "AUD-DEMO-EXEC",
+        "expected_decision": "разрешить ограниченный следующий этап с условиями",
+        "time_budget_minutes": 10,
+        "main_request": "Утвердить переход после закрытия U1 и контроль U2.",
+        "slides": [
+          {
+            "slide_id": "SL-DEMO-001",
+            "kind": "основной",
+            "purpose": "сразу сформулировать требуемое решение",
+            "assertion_title": "Переход к следующему этапу допустим только после выполнения U1",
+            "art270_row_ids": [
+              "R-DEMO-001"
+            ],
+            "supporting_evidence_refs": [
+              "EVD-DEMO-001"
+            ],
+            "representation_type": "схема",
+            "material_caveat_ids": [
+              "CAV-DEMO-001"
+            ],
+            "anticipated_question": "Кто отвечает за U1?",
+            "reserve_slide_id": "SL-DEMO-APP-001",
+            "transition": "После условия допустимости показать остаточный риск.",
+            "speaker_notes": "Не называть рекомендацию безусловной.",
+            "estimated_minutes": 4,
+            "disclosure": "внутреннее использование"
+          },
+          {
+            "slide_id": "SL-DEMO-002",
+            "kind": "основной",
+            "purpose": "показать блокирующую неопределённость",
+            "assertion_title": "Непроверенное U2 остаётся главным риском решения",
+            "art270_row_ids": [
+              "R-DEMO-002"
+            ],
+            "supporting_evidence_refs": [
+              "EVD-DEMO-002"
+            ],
+            "representation_type": "текст",
+            "material_caveat_ids": [
+              "CAV-DEMO-002"
+            ],
+            "anticipated_question": "Как контролировать U2?",
+            "reserve_slide_id": "SL-DEMO-APP-002",
+            "transition": "Завершить конкретным условным запросом.",
+            "speaker_notes": "Не выдавать риск за уже произошедший отказ.",
+            "estimated_minutes": 4,
+            "disclosure": "внутреннее использование"
+          },
+          {
+            "slide_id": "SL-DEMO-APP-001",
+            "kind": "приложение",
+            "purpose": "раскрыть основание условия U1",
+            "assertion_title": "Условие U1 следует из доказательства EVD-DEMO-001",
+            "art270_row_ids": [
+              "R-DEMO-001"
+            ],
+            "supporting_evidence_refs": [
+              "EVD-DEMO-001"
+            ],
+            "representation_type": "текст",
+            "material_caveat_ids": [
+              "CAV-DEMO-001"
+            ],
+            "anticipated_question": "Какие детали подтверждают U1?",
+            "reserve_slide_id": null,
+            "transition": "Вернуться к решенческому запросу.",
+            "speaker_notes": "Показывать только по вопросу.",
+            "estimated_minutes": 2,
+            "disclosure": "внутреннее использование"
+          },
+          {
+            "slide_id": "SL-DEMO-APP-002",
+            "kind": "приложение",
+            "purpose": "раскрыть основание риска U2",
+            "assertion_title": "Риск U2 сохраняется в пределах текущей доказательной базы",
+            "art270_row_ids": [
+              "R-DEMO-002"
+            ],
+            "supporting_evidence_refs": [
+              "EVD-DEMO-002"
+            ],
+            "representation_type": "текст",
+            "material_caveat_ids": [
+              "CAV-DEMO-002"
+            ],
+            "anticipated_question": "Что изменит статус риска?",
+            "reserve_slide_id": null,
+            "transition": "Вернуться к решенческому запросу.",
+            "speaker_notes": "Показывать только по вопросу.",
+            "estimated_minutes": 2,
+            "disclosure": "внутреннее использование"
+          }
+        ],
+        "qa_plan": [
+          "вопросы по U1",
+          "условие остановки по U2"
+        ],
+        "human_review_status": "ожидает утверждения"
+      }
+    ],
+    "status": "готово к техническому заданию"
+  },
+  "ART-272": {
+    "artifact_id": "АРТ-272",
+    "version": "demo-1.0",
+    "source_art269_version": "demo-1.0",
+    "source_art270_version": "demo-1.0",
+    "source_art271_version": "demo-1.0",
+    "variants": [
+      {
+        "variant_id": "VAR-DEMO-EXEC",
+        "audience_id": "AUD-DEMO-EXEC",
+        "file_format": "редактируемая презентация",
+        "aspect_ratio": "16:9",
+        "time_budget_minutes": 10,
+        "target_slide_count": 2,
+        "brand_template": null,
+        "accessibility_requirements": [
+          "крупный текст",
+          "видимые оговорки",
+          "контрастные подписи"
+        ],
+        "general_source_rules": [
+          "каждый тезис связан с ART-270",
+          "источник указан в заметках и на слайде по применимости"
+        ],
+        "confidentiality_rules": [
+          "только внутренний канал"
+        ],
+        "forbidden_materials": [
+          "персональные данные",
+          "неподтверждённые числа"
+        ],
+        "prototype_acceptance_criteria": [
+          "нет переполнения",
+          "условия U1/U2 видимы",
+          "ссылки воспроизводимы"
+        ],
+        "human_approver": "владелец решения",
+        "slide_specs": [
+          {
+            "slide_id": "SL-DEMO-001",
+            "purpose": "сразу сформулировать требуемое решение",
+            "assertion_title": "Переход к следующему этапу допустим только после выполнения U1",
+            "required_content": [
+              "условие U1",
+              "запрос на условное разрешение"
+            ],
+            "art270_row_ids": [
+              "R-DEMO-001"
+            ],
+            "source_refs": [
+              "АРТ-254:CLM-DEMO-001",
+              "EVD-DEMO-001"
+            ],
+            "visual_specification": "Простая схема «условие U1 → ограниченный следующий этап» без новых данных.",
+            "labels_units_periods_sources": [
+              "источник: EVD-DEMO-001",
+              "статус: условная рекомендация"
+            ],
+            "material_caveat_ids": [
+              "CAV-DEMO-001"
+            ],
+            "speaker_notes": "Не называть рекомендацию безусловной.",
+            "disclosure": "внутреннее использование",
+            "reserve_or_appendix": "SL-DEMO-APP-001",
+            "readiness_criterion": "Условие U1 видно на слайде и связано с источником."
+          },
+          {
+            "slide_id": "SL-DEMO-002",
+            "purpose": "показать блокирующую неопределённость",
+            "assertion_title": "Непроверенное U2 остаётся главным риском решения",
+            "required_content": [
+              "риск U2",
+              "условие контроля"
+            ],
+            "art270_row_ids": [
+              "R-DEMO-002"
+            ],
+            "source_refs": [
+              "АРТ-254:CLM-DEMO-002",
+              "EVD-DEMO-002"
+            ],
+            "visual_specification": "Краткий текстовый слайд; не изображать вероятность без основания.",
+            "labels_units_periods_sources": [
+              "источник: EVD-DEMO-002",
+              "статус: квалифицированный риск"
+            ],
+            "material_caveat_ids": [
+              "CAV-DEMO-002"
+            ],
+            "speaker_notes": "Не выдавать риск за уже произошедший отказ.",
+            "disclosure": "внутреннее использование",
+            "reserve_or_appendix": "SL-DEMO-APP-002",
+            "readiness_criterion": "Риск и его неопределённость явно разделены."
+          },
+          {
+            "slide_id": "SL-DEMO-APP-001",
+            "purpose": "раскрыть основание условия U1",
+            "assertion_title": "Условие U1 следует из доказательства EVD-DEMO-001",
+            "required_content": [
+              "трассировка U1"
+            ],
+            "art270_row_ids": [
+              "R-DEMO-001"
+            ],
+            "source_refs": [
+              "АРТ-254:CLM-DEMO-001",
+              "EVD-DEMO-001"
+            ],
+            "visual_specification": "Текстовый резервный слайд.",
+            "labels_units_periods_sources": [
+              "источник: EVD-DEMO-001"
+            ],
+            "material_caveat_ids": [
+              "CAV-DEMO-001"
+            ],
+            "speaker_notes": "Показывать по вопросу.",
+            "disclosure": "внутреннее использование",
+            "reserve_or_appendix": null,
+            "readiness_criterion": "Трассировка проверяема."
+          },
+          {
+            "slide_id": "SL-DEMO-APP-002",
+            "purpose": "раскрыть основание риска U2",
+            "assertion_title": "Риск U2 сохраняется в пределах текущей доказательной базы",
+            "required_content": [
+              "трассировка U2"
+            ],
+            "art270_row_ids": [
+              "R-DEMO-002"
+            ],
+            "source_refs": [
+              "АРТ-254:CLM-DEMO-002",
+              "EVD-DEMO-002"
+            ],
+            "visual_specification": "Текстовый резервный слайд.",
+            "labels_units_periods_sources": [
+              "источник: EVD-DEMO-002"
+            ],
+            "material_caveat_ids": [
+              "CAV-DEMO-002"
+            ],
+            "speaker_notes": "Показывать по вопросу.",
+            "disclosure": "внутреннее использование",
+            "reserve_or_appendix": null,
+            "readiness_criterion": "Трассировка проверяема."
+          }
+        ]
+      }
+    ],
+    "status": "готово к генерации или человеческой сборке"
+  },
+  "ART-273": null,
+  "human_approval": null,
+  "ART-274": null,
+  "routing": [
+    {
+      "target_atom": "073",
+      "reason": "После человеческого разрешения провести фактическую коммуникацию",
+      "status": "ожидает утверждения"
+    }
+  ]
+}

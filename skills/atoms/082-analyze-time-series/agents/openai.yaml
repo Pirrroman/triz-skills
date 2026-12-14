@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ-082: анализ временных рядов'
+  short_description: Анализирует временные ряды и проверяет прогнозы
+  default_prompt: Используй $analyze-time-series, чтобы исследовать временную структуру
+    данных, честно проверить прогноз и собрать пакет АТОМ-082.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

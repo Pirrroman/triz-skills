@@ -1,0 +1,126 @@
+{
+  "atom_id": "057",
+  "atom_version": "0.2",
+  "execution_context": "ad_hoc",
+  "execution_mode": "AI-led",
+  "execution_status": "complete_candidate",
+  "task_context": {
+    "context_id": "TASK-057-1",
+    "desired_result_or_function": "Породить новый механизм через исполненный цифровой прототип",
+    "boundary": "Один машинно наблюдаемый синтетический сценарий",
+    "constraints": ["Не делать выводов о пользователях"],
+    "safety_constraints": ["Не использовать реальные данные"],
+    "input_refs": ["ad_hoc:idea-1"]
+  },
+  "art_176": {
+    "artifact_id": "ART-176",
+    "schema_version": "0.2",
+    "pass_id": "PROT-057-1",
+    "execution_context": "ad_hoc",
+    "execution_mode": "AI-led",
+    "execution_status": "complete_candidate",
+    "prototypes": [
+      {
+        "prototype_id": "P-1",
+        "version_id": "1",
+        "parent_prototype_id": null,
+        "source_idea_refs": ["ad_hoc:idea-1"],
+        "generative_question": "Что ещё становится возможным после фактического исполнения?",
+        "prototype_mode": "digital",
+        "observation_class": "machine-observable",
+        "focus": "Последовательность состояний",
+        "omissions": ["Визуальный стиль", "Реальные данные"],
+        "material_or_environment": "Локальный исполняемый макет",
+        "detail_or_scale": "Один сценарий и один переход",
+        "simulations": ["Синтетический вход"],
+        "limit": {"time_minutes": 30, "cost": 0},
+        "actual_resources": {"time_minutes": 15, "cost": 0},
+        "instructions": "Запустить сценарий и сохранить трассу",
+        "artifact_ref": "local:prototype-p1",
+        "status": "executed",
+        "created_by": "AI/tool",
+        "observer_type": "tool",
+        "execution_evidence": ["local:prototype-p1-log"],
+        "expectation": "Исполнение проявит зависимость между состояниями",
+        "raw_observations": [
+          {
+            "observation_id": "OBS-1",
+            "text": "Переход выполнился только после появления обязательной связи",
+            "observation_type": "machine",
+            "observer_ref": "tool:runner",
+            "evidence_ref": "local:prototype-p1-log#step-2"
+          }
+        ],
+        "interpretations": ["Связь может стать частью целевого механизма"],
+        "surprises_or_constraints": ["Нужен явный объект происхождения"],
+        "branch_comparison": [],
+        "generative_transformations": ["Превратить связь из справки в условие перехода"],
+        "new_mechanism_refs": ["IDEA-1"],
+        "next_branch_ref": null,
+        "discard_reason": null,
+        "downstream_questions": ["Сохраняется ли эффект в реальном контексте?"],
+        "safety_and_access": {"status": "allowed", "notes": "Синтетические данные"},
+        "human_gate_required": false,
+        "human_gate_reason": null,
+        "human_gate_ref": null
+      }
+    ],
+    "human_gates": [],
+    "stop_reason": "Открытый вопрос стал проверяемым утверждением"
+  },
+  "art_137_updates": [
+    {
+      "idea_id": "IDEA-1",
+      "idea_version": "1",
+      "origin_atom": "057",
+      "origin_pass_id": "PROT-057-1",
+      "origin_art_176_prototype_id": "P-1",
+      "origin_observation_id": "OBS-1",
+      "target_problem_or_job": "Сделать происхождение действия наблюдаемым",
+      "generative_transformation": "Превратить связь в условие перехода",
+      "proposed_mechanism": "Действие становится доступно после появления прослеживаемой связи",
+      "assumptions": ["Связь можно представить в целевой системе"],
+      "constraints_or_conflicts": [],
+      "questions": ["Какую детализацию связи сохранять?"],
+      "provenance": "P-1/OBS-1",
+      "status": "needs_validation"
+    }
+  ],
+  "art_177": {
+    "artifact_id": "ART-177",
+    "schema_version": "0.2",
+    "pass_id": "PROT-057-1",
+    "summary": "Исполнен цифровой поисковый прототип и получен новый механизм",
+    "prototype_refs": ["P-1"],
+    "executed_prototype_refs": ["P-1"],
+    "not_built_prototype_refs": [],
+    "new_mechanism_refs": ["IDEA-1"],
+    "useful_dead_ends": [],
+    "machine_observations": ["OBS-1"],
+    "human_experiential_observations": [],
+    "human_gate_summary": [],
+    "verification_questions": ["Сохраняется ли эффект в реальном контексте?"],
+    "factual_gaps": [],
+    "routes": [
+      {
+        "target_atom": "058",
+        "prototype_or_mechanism_ref": "IDEA-1",
+        "reason": "Сформирован проверяемый механизм",
+        "question": "Как сформулировать и приоритизировать гипотезу проверки?"
+      }
+    ],
+    "limitations": ["Нет пользовательских наблюдений"],
+    "stop_reason": "Вопрос перешёл из генерации в проверку",
+    "no_new_mechanism_reason": "",
+    "epistemic_disclaimer": "АТОМ-057 не доказывает осуществимость, удобство, ценность или безопасность решения."
+  },
+  "routes": [
+    {
+      "target_atom": "058",
+      "prototype_or_mechanism_ref": "IDEA-1",
+      "reason": "Сформирован проверяемый механизм",
+      "question": "Как сформулировать и приоритизировать гипотезу проверки?"
+    }
+  ],
+  "limitations": ["Прототип относится только к одному синтетическому сценарию"]
+}

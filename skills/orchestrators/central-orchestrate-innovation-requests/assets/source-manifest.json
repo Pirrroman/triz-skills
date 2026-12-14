@@ -1,0 +1,17 @@
+{
+  "skill_version": "1.1.1",
+  "source_release": "1.15",
+  "upstream_version": "0.1.0",
+  "archive": "assets/orchestrator-v0.1.0.zip",
+  "sha256": "30da923af4c9310c6483984077bea3e61b2a6c5df5484a5b004d49b5856cee0e",
+  "mode": "chat-supervised",
+  "production_service": false,
+  "archive_bytes": 5076200,
+  "supported_modes": [
+    "chat-supervised",
+    "chat-delegated-analysis"
+  ],
+  "delegated_entrypoint": "scripts/delegated.py",
+  "delegated_normative_completion": false,
+  "delegated_schema_version": "1.1.0"
+}

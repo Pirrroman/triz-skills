@@ -1,0 +1,14 @@
+interface:
+  display_name: Технологический скаутинг
+  short_description: Поиск технологий и стартапов по АТОМУ-021
+  default_prompt: Используй $conduct-technology-scouting, чтобы провести доказательный
+    поиск технологий и стартапов и выпустить АРТ-004–007.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

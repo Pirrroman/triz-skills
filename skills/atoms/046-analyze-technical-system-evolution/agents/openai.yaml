@@ -1,0 +1,15 @@
+interface:
+  display_name: Эволюционные линии ТРИЗ
+  short_description: Строит направления развития технической системы
+  default_prompt: Используй $analyze-technical-system-evolution, чтобы сопоставить
+    историю технической системы с линиями ТРИЗ и получить прослеживаемые направления
+    развития.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

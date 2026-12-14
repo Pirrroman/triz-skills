@@ -1,0 +1,14 @@
+interface:
+  display_name: PB-002 — Квартальный отчёт о трендах
+  short_description: Оркестрация квартального мониторинга трендов
+  default_prompt: Используй $run-quarterly-technology-trends-playbook, чтобы построить
+    и провести квартальный цикл мониторинга технологических и сопутствующих трендов.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

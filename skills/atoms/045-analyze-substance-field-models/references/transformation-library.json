@@ -1,0 +1,87 @@
+{
+  "schema_version": "0.1",
+  "library_id": "atom-045-general-transformations",
+  "version": "atom-045-v0.1",
+  "scope": "Общие структурные преобразования вепольных моделей АТОМА-045; не является системой 76 стандартов.",
+  "canonical_standard_numbers_included": false,
+  "transformations": [
+    {
+      "id": "add-missing-element",
+      "class": "add_missing_element",
+      "applies_when": ["incomplete", "absent"],
+      "structural_change": "Достроить отсутствующее В1, В2 или поле, начиная с подтвержденного существующего ресурса.",
+      "required_checks": ["Не путать missing и unknown", "Не придумывать доступность ресурса", "Проверить новые вредные взаимодействия"],
+      "routes": ["049 при необходимости систематического поиска ресурса", "исследование или эксперт при неизвестной физике"]
+    },
+    {
+      "id": "modify-substance-1",
+      "class": "modify_substance_1",
+      "applies_when": ["useful_insufficient", "useful_excessive", "harmful", "uncontrollable_or_unstable"],
+      "structural_change": "Изменить состояние, структуру, форму, свойства или роль В1 без объявления неподтвержденного свойства фактом.",
+      "required_checks": ["Сохранить полезную функцию", "Проверить ограничения В1", "Маршрутизировать неизвестные свойства"]
+    },
+    {
+      "id": "modify-substance-2",
+      "class": "modify_substance_2",
+      "applies_when": ["useful_insufficient", "useful_excessive", "harmful", "uncontrollable_or_unstable"],
+      "structural_change": "Изменить состояние, структуру, форму, свойства или роль воздействующего В2.",
+      "required_checks": ["Проверить изменение полезного и вредного действия", "Не вводить новое свойство без опоры"]
+    },
+    {
+      "id": "modify-or-replace-field",
+      "class": "modify_or_replace_field",
+      "applies_when": ["useful_insufficient", "useful_excessive", "harmful", "uncontrollable_or_unstable", "absent"],
+      "structural_change": "Изменить, заменить, усилить, ослабить, локализовать или сделать управляемым физическое поле.",
+      "required_checks": ["Сохранить физический неметафорический смысл", "Зафиксировать параметры как гипотезы при отсутствии расчета", "Проверить безопасность и новые вреды"]
+    },
+    {
+      "id": "add-intermediary-or-substance",
+      "class": "add_intermediary_or_substance",
+      "applies_when": ["useful_insufficient", "useful_excessive", "harmful", "uncontrollable_or_unstable", "incomplete"],
+      "structural_change": "Ввести посредник, добавку или использовать существующий объект как дополнительное вещество.",
+      "required_checks": ["Предпочесть существующий ресурс", "Зафиксировать стоимость и доступность как неизвестности вне 045", "Проверить новый вред"]
+    },
+    {
+      "id": "add-additional-field",
+      "class": "add_additional_field",
+      "applies_when": ["useful_insufficient", "harmful", "uncontrollable_or_unstable"],
+      "structural_change": "Ввести дополнительное физическое поле или связать два вида воздействия для управления взаимодействием.",
+      "required_checks": ["Не придумывать физический эффект", "Указать источник энергии и направление", "Проверить взаимодействие полей"]
+    },
+    {
+      "id": "split-link-or-restructure-models",
+      "class": "split_link_or_restructure_local_models",
+      "applies_when": ["linked_set", "harmful", "useful_excessive", "uncontrollable_or_unstable", "ambiguous"],
+      "structural_change": "Разделить перегруженный акт на несколько локальных взаимодействий, связать модели или изменить последовательность/топологию.",
+      "required_checks": ["Сохранить связи и общий эффект", "Проверить перенос вреда на соседнюю модель", "Не терять промежуточные объекты"]
+    },
+    {
+      "id": "attenuate-shield-redirect-compensate-harm",
+      "class": "attenuate_shield_redirect_or_compensate_harm",
+      "applies_when": ["harmful", "useful_excessive"],
+      "structural_change": "Устранить, ослабить, экранировать, перенаправить или компенсировать вредное воздействие.",
+      "required_checks": ["Не уничтожить полезную функцию", "Проверить остаточный вред", "Проверить перенос вреда во времени, пространстве или на другую модель"]
+    },
+    {
+      "id": "strengthen-or-control-useful-action",
+      "class": "strengthen_or_control_useful_action",
+      "applies_when": ["useful_insufficient", "useful_excessive", "uncontrollable_or_unstable", "absent"],
+      "structural_change": "Усилить, ограничить, стабилизировать, наблюдать или управлять полезным воздействием через вещество, поле или структуру.",
+      "required_checks": ["Различать усиление и управляемость", "Проверить измеримость и маршрут проверки", "Не задавать численные параметры без данных"]
+    },
+    {
+      "id": "use-existing-resource",
+      "class": "use_existing_resource",
+      "applies_when": ["incomplete", "useful_insufficient", "harmful", "uncontrollable_or_unstable"],
+      "structural_change": "Перенести функцию на подтвержденный существующий объект, поток, поле или структуру либо изменить его роль.",
+      "required_checks": ["Подтвердить существование и доступность", "Не заявлять полноту ресурсного анализа", "Маршрутизировать широкий поиск в 049"]
+    },
+    {
+      "id": "other-explicit",
+      "class": "other_explicit",
+      "applies_when": ["Обоснованное структурное изменение не покрывается библиотекой"],
+      "structural_change": "Явно описать новое локальное структурное преобразование без канонической нумерации.",
+      "required_checks": ["Указать отличие от существующих классов", "Установить local_extension_pending_review", "Провести человеческую методическую проверку"]
+    }
+  ]
+}

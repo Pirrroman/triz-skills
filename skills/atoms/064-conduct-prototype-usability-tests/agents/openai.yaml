@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ‑064: Тестирование удобства'
+  short_description: Реальные сессии, проблемы и метрики
+  default_prompt: Используй $conduct-prototype-usability-tests, чтобы спроектировать
+    и провести тестирование удобства прототипа с реальными пользователями.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

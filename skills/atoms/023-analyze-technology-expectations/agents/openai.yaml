@@ -1,0 +1,14 @@
+interface:
+  display_name: Динамика технологических ожиданий
+  short_description: Проверяет фазовую гипотезу цикла ажиотажа
+  default_prompt: Используй $analyze-technology-expectations, чтобы проверить динамику
+    ожиданий и внедрения технологии без подмены её зрелостью.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

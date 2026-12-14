@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АРИЗ: решение изобретательских задач'
+  short_description: Проводит прослеживаемый проход АРИЗ-85В
+  default_prompt: Используй $run-ariz-problem-solving, чтобы провести АРИЗ-85В для
+    моей технической задачи и оформить прослеживаемый пакет результата.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

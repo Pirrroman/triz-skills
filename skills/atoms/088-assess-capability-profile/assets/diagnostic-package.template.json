@@ -1,0 +1,111 @@
+{
+  "schema_version": "atom-088/0.1",
+  "art_296": {
+    "assessment_id": "ASSESSMENT-ID",
+    "version": "0.1",
+    "mode": "DEFINE_RUBRIC",
+    "object_id": "OBJECT-ID",
+    "object_name": "Название объекта",
+    "perimeter": "Юридический или организационный периметр",
+    "analysis_level": "Уровень анализа",
+    "snapshot_date": "YYYY-MM-DD",
+    "purpose": "Для какого решения используется профиль",
+    "audience": "Владелец решения и аудитория",
+    "criteria_model_version": "MODEL-ID/VERSION",
+    "tailoring_summary": "Нет или описание адаптации",
+    "allowed_evidence_classes": ["qualified-research-package"],
+    "development_scale": "U/0-4",
+    "evidence_scale": "E0-E3",
+    "missing_rule": "U is not zero",
+    "aggregation_policy": null,
+    "human_approvals": [],
+    "stop_rule": "Условие достаточности или прекращения добора",
+    "update_triggers": []
+  },
+  "art_297": {
+    "version": "0.1",
+    "criteria": [
+      {
+        "criterion_id": "C1",
+        "dimension_id": "D1",
+        "name": "Название критерия",
+        "capability_definition": "Какая воспроизводимая способность измеряется",
+        "out_of_scope": "Что не входит",
+        "anchors": {
+          "0": "Доказанное отсутствие или чисто разовая практика",
+          "1": "Зарождается и проявляется эпизодически",
+          "2": "Повторяется локально, но не интегрировано",
+          "3": "Институционализировано и интегрировано",
+          "4": "Адаптивно, масштабируемо и улучшается по свидетельствам"
+        },
+        "allowed_evidence": [],
+        "proxy_warnings": [],
+        "na_rule": "Когда критерий неприменим",
+        "criticality": "medium",
+        "tailoring_status": "INCLUDED",
+        "human_approved": true
+      }
+    ]
+  },
+  "art_298": {
+    "version": "0.1",
+    "assessments": [
+      {
+        "criterion_id": "C1",
+        "development_level": "U",
+        "evidence_level": "E0",
+        "evidence_refs": [],
+        "counterevidence_refs": [],
+        "dependency_groups": [],
+        "rationale": "Недостаточно данных, чтобы отличить уровни 0-4",
+        "conflicts": [],
+        "alternative_interpretations": [],
+        "previous_level": null,
+        "change_reason": null,
+        "human_reviewed": false
+      }
+    ]
+  },
+  "art_299": {
+    "version": "0.1",
+    "gaps": [
+      {
+        "criterion_id": "C1",
+        "gap_type": "missing-evidence",
+        "decision_relevance": "high",
+        "change_condition": "Какое наблюдение способно изменить вывод",
+        "non_change_condition": "Какое наблюдение не изменит вывод",
+        "recommended_atom": "018",
+        "minimum_evidence": "Минимально достаточное свидетельство",
+        "constraints": [],
+        "stop_condition": "Когда прекратить добор",
+        "status": "open"
+      }
+    ]
+  },
+  "art_300": {
+    "version": "0.1",
+    "profile": [
+      {
+        "criterion_id": "C1",
+        "development_level": "U",
+        "evidence_level": "E0",
+        "summary": "Недостаточно данных",
+        "key_evidence_refs": [],
+        "key_counterevidence_refs": [],
+        "conflict_status": "none"
+      }
+    ],
+    "coverage_summary": {
+      "known": 0,
+      "unknown": 1,
+      "not_applicable": 0
+    },
+    "changes": [],
+    "limitations": [],
+    "human_decisions": [],
+    "aggregation": null,
+    "residual_gaps": ["C1"],
+    "next_update_triggers": []
+  }
+}

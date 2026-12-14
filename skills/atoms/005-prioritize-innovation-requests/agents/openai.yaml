@@ -1,0 +1,14 @@
+interface:
+  display_name: Приоритизация заявки
+  short_description: Фиксирует человеческий приоритет заявки
+  default_prompt: Используй $prioritize-innovation-requests, чтобы определить и зафиксировать
+    человеческий приоритет этой заявки.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

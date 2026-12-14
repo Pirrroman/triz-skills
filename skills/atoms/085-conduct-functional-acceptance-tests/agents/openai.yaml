@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ‑085: Приёмочные испытания'
+  short_description: Проверяет решение по требованиям и свидетельствам
+  default_prompt: Используй $conduct-functional-acceptance-tests, чтобы спроектировать
+    и провести функционально-приёмочное испытание этой версии решения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

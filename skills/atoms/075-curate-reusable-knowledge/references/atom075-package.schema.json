@@ -1,0 +1,318 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/schemas/atom075-package.schema.json",
+  "title": "АТОМ-075 — пакет повторно используемых знаний",
+  "type": "object",
+  "required": ["schema_version", "atom_id", "run", "artifacts"],
+  "properties": {
+    "schema_version": {"const": "0.1"},
+    "atom_id": {"const": "075"},
+    "run": {"$ref": "#/$defs/run"},
+    "artifacts": {
+      "type": "object",
+      "required": ["ART-281", "ART-282", "ART-283", "ART-284", "ART-285", "ART-286"],
+      "properties": {
+        "ART-281": {"$ref": "#/$defs/art281"},
+        "ART-282": {"$ref": "#/$defs/art282"},
+        "ART-283": {"$ref": "#/$defs/art283"},
+        "ART-284": {"$ref": "#/$defs/art284"},
+        "ART-285": {"$ref": "#/$defs/art285"},
+        "ART-286": {"$ref": "#/$defs/art286"}
+      },
+      "additionalProperties": false
+    },
+    "issues": {"type": "array", "items": {"type": "object"}},
+    "telemetry": {"type": "object"}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "nonEmptyString": {"type": "string", "minLength": 1},
+    "stringList": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true
+    },
+    "sourceRef": {
+      "type": "object",
+      "required": ["source_id", "version", "location"],
+      "properties": {
+        "source_id": {"$ref": "#/$defs/nonEmptyString"},
+        "version": {"$ref": "#/$defs/nonEmptyString"},
+        "location": {"$ref": "#/$defs/nonEmptyString"},
+        "date": {"type": ["string", "null"]},
+        "source_type": {"type": ["string", "null"]}
+      },
+      "additionalProperties": true
+    },
+    "humanApproval": {
+      "type": "object",
+      "required": ["person_or_role", "decision_date", "scope"],
+      "properties": {
+        "person_or_role": {"$ref": "#/$defs/nonEmptyString"},
+        "decision_date": {"$ref": "#/$defs/nonEmptyString"},
+        "scope": {"$ref": "#/$defs/nonEmptyString"},
+        "evidence_ref": {"type": ["string", "null"]}
+      },
+      "additionalProperties": true
+    },
+    "run": {
+      "type": "object",
+      "required": ["task_id", "mode", "cutoff_date", "sources"],
+      "properties": {
+        "task_id": {"$ref": "#/$defs/nonEmptyString"},
+        "mode": {"enum": ["PRIMARY", "DELTA_AFTER_077", "AUDIT"]},
+        "cutoff_date": {"$ref": "#/$defs/nonEmptyString"},
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/sourceRef"}
+        },
+        "base_package_version": {"type": ["string", "null"]},
+        "delta_sources": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/sourceRef"}
+        },
+        "full_review_reason": {"type": ["string", "null"]},
+        "access_constraints": {"$ref": "#/$defs/stringList"},
+        "approver_role": {"type": ["string", "null"]}
+      },
+      "additionalProperties": true
+    },
+    "candidate": {
+      "type": "object",
+      "required": [
+        "candidate_id", "summary", "candidate_type", "source_refs",
+        "future_user_or_scenario", "task_specific_part",
+        "potentially_transferable_part", "transfer_basis",
+        "epistemic_status", "dependencies", "confidentiality_and_rights",
+        "disposition", "disposition_reason"
+      ],
+      "properties": {
+        "candidate_id": {"$ref": "#/$defs/nonEmptyString"},
+        "summary": {"$ref": "#/$defs/nonEmptyString"},
+        "candidate_type": {
+          "enum": ["knowledge", "method", "template", "example", "negative_result", "boundary_case", "calibration", "route", "other"]
+        },
+        "source_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/sourceRef"}
+        },
+        "future_user_or_scenario": {"$ref": "#/$defs/nonEmptyString"},
+        "task_specific_part": {"$ref": "#/$defs/nonEmptyString"},
+        "potentially_transferable_part": {"$ref": "#/$defs/nonEmptyString"},
+        "transfer_basis": {"$ref": "#/$defs/nonEmptyString"},
+        "known_limitations_or_counterexamples": {"$ref": "#/$defs/stringList"},
+        "epistemic_status": {"$ref": "#/$defs/epistemicStatus"},
+        "dependencies": {
+          "type": "object",
+          "required": ["people", "tools", "data", "organization", "legal_or_regulatory"],
+          "properties": {
+            "people": {"$ref": "#/$defs/stringList"},
+            "tools": {"$ref": "#/$defs/stringList"},
+            "data": {"$ref": "#/$defs/stringList"},
+            "organization": {"$ref": "#/$defs/stringList"},
+            "legal_or_regulatory": {"$ref": "#/$defs/stringList"}
+          },
+          "additionalProperties": true
+        },
+        "confidentiality_and_rights": {"$ref": "#/$defs/nonEmptyString"},
+        "human_question": {"type": ["string", "null"]},
+        "disposition": {
+          "enum": ["knowledge_card", "template", "route_candidate", "calibration", "case_only", "archive_only", "reject"]
+        },
+        "disposition_reason": {"$ref": "#/$defs/nonEmptyString"}
+      },
+      "additionalProperties": true
+    },
+    "epistemicStatus": {
+      "enum": ["fact", "derived_conclusion", "human_interpretation", "hypothesis", "generalized_lesson", "negative_result"]
+    },
+    "knowledgeUnit": {
+      "type": "object",
+      "required": [
+        "knowledge_id", "candidate_id", "version", "title", "knowledge_type",
+        "statement", "epistemic_status", "source_refs", "source_context",
+        "applicability", "inapplicability", "counterexamples",
+        "verify_in_new_context", "generalization_level", "independent_case_count",
+        "causal_ambiguity", "confidence", "confidentiality_and_rights",
+        "allowed_audience", "owner", "review_trigger", "status"
+      ],
+      "properties": {
+        "knowledge_id": {"$ref": "#/$defs/nonEmptyString"},
+        "candidate_id": {"$ref": "#/$defs/nonEmptyString"},
+        "version": {"$ref": "#/$defs/nonEmptyString"},
+        "title": {"$ref": "#/$defs/nonEmptyString"},
+        "knowledge_type": {"$ref": "#/$defs/nonEmptyString"},
+        "statement": {"$ref": "#/$defs/nonEmptyString"},
+        "epistemic_status": {"$ref": "#/$defs/epistemicStatus"},
+        "source_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/sourceRef"}
+        },
+        "source_context": {"$ref": "#/$defs/nonEmptyString"},
+        "applicability": {"$ref": "#/$defs/stringList"},
+        "inapplicability": {"$ref": "#/$defs/stringList"},
+        "counterexamples": {"$ref": "#/$defs/stringList"},
+        "verify_in_new_context": {"$ref": "#/$defs/stringList"},
+        "generalization_level": {"enum": ["case_only", "reusable_with_conditions", "pattern_candidate"]},
+        "independent_case_count": {"type": "integer", "minimum": 0},
+        "causal_ambiguity": {"$ref": "#/$defs/nonEmptyString"},
+        "confidence": {"$ref": "#/$defs/nonEmptyString"},
+        "dependencies": {"type": "object"},
+        "confidentiality_and_rights": {"$ref": "#/$defs/nonEmptyString"},
+        "allowed_audience": {"$ref": "#/$defs/stringList"},
+        "owner": {"$ref": "#/$defs/nonEmptyString"},
+        "human_approval": {"oneOf": [{"$ref": "#/$defs/humanApproval"}, {"type": "null"}]},
+        "review_trigger": {"$ref": "#/$defs/nonEmptyString"},
+        "status": {"enum": ["draft", "approved", "approved_with_conditions", "internal_case_only", "obsolete", "withdrawn"]},
+        "replaces": {"$ref": "#/$defs/stringList"},
+        "contradicts": {"$ref": "#/$defs/stringList"}
+      },
+      "additionalProperties": true
+    },
+    "templateItem": {
+      "type": "object",
+      "required": [
+        "item_id", "candidate_id", "item_type", "purpose", "source_refs",
+        "removed_project_specifics", "parameters", "non_removable_constraints",
+        "usage_instructions", "minimum_prerequisites", "misuse_warning",
+        "confidentiality_and_rights", "status"
+      ],
+      "properties": {
+        "item_id": {"$ref": "#/$defs/nonEmptyString"},
+        "candidate_id": {"$ref": "#/$defs/nonEmptyString"},
+        "item_type": {"$ref": "#/$defs/nonEmptyString"},
+        "purpose": {"$ref": "#/$defs/nonEmptyString"},
+        "source_refs": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/sourceRef"}},
+        "removed_project_specifics": {"$ref": "#/$defs/stringList"},
+        "parameters": {"type": "array", "items": {"type": "object"}},
+        "non_removable_constraints": {"$ref": "#/$defs/stringList"},
+        "usage_instructions": {"$ref": "#/$defs/nonEmptyString"},
+        "minimum_prerequisites": {"$ref": "#/$defs/stringList"},
+        "correct_example": {},
+        "misuse_warning": {"$ref": "#/$defs/nonEmptyString"},
+        "confidentiality_and_rights": {"$ref": "#/$defs/nonEmptyString"},
+        "human_approval": {"oneOf": [{"$ref": "#/$defs/humanApproval"}, {"type": "null"}]},
+        "status": {"enum": ["draft", "approved", "approved_with_conditions", "internal_case_only", "obsolete", "withdrawn"]}
+      },
+      "additionalProperties": true
+    },
+    "routeCandidate": {
+      "type": "object",
+      "required": [
+        "route_candidate_id", "candidate_id", "task_class", "similarity_signals",
+        "source_cases", "required_nodes", "conditional_nodes", "human_gates",
+        "returns_and_parallelism", "skippable_steps", "inapplicability",
+        "unknowns_and_counterexamples", "maturity", "automatic_execution_prohibited"
+      ],
+      "properties": {
+        "route_candidate_id": {"$ref": "#/$defs/nonEmptyString"},
+        "candidate_id": {"$ref": "#/$defs/nonEmptyString"},
+        "task_class": {"$ref": "#/$defs/nonEmptyString"},
+        "similarity_signals": {"$ref": "#/$defs/stringList"},
+        "source_cases": {"type": "array", "minItems": 1, "items": {"type": "object"}},
+        "required_nodes": {"$ref": "#/$defs/stringList"},
+        "conditional_nodes": {"type": "array", "items": {"type": "object"}},
+        "human_gates": {"$ref": "#/$defs/stringList"},
+        "returns_and_parallelism": {"$ref": "#/$defs/stringList"},
+        "skippable_steps": {"type": "array", "items": {"type": "object"}},
+        "inapplicability": {"$ref": "#/$defs/stringList"},
+        "unknowns_and_counterexamples": {"$ref": "#/$defs/stringList"},
+        "maturity": {"enum": ["one_case", "candidate", "supported_by_multiple_cases", "approved_for_consideration"]},
+        "automatic_execution_prohibited": {"const": true},
+        "owner": {"type": ["string", "null"]},
+        "version": {"type": ["string", "null"]}
+      },
+      "additionalProperties": true
+    },
+    "art281": {
+      "type": "object",
+      "required": ["version", "candidates", "reviewed_scope"],
+      "properties": {
+        "version": {"$ref": "#/$defs/nonEmptyString"},
+        "reviewed_scope": {"$ref": "#/$defs/nonEmptyString"},
+        "candidates": {"type": "array", "items": {"$ref": "#/$defs/candidate"}}
+      },
+      "additionalProperties": true
+    },
+    "art282": {
+      "type": "object",
+      "required": ["version", "knowledge_units"],
+      "properties": {
+        "version": {"$ref": "#/$defs/nonEmptyString"},
+        "knowledge_units": {"type": "array", "items": {"$ref": "#/$defs/knowledgeUnit"}}
+      },
+      "additionalProperties": true
+    },
+    "art283": {
+      "type": "object",
+      "required": ["version", "items", "reviewed_scope"],
+      "properties": {
+        "version": {"$ref": "#/$defs/nonEmptyString"},
+        "reviewed_scope": {"$ref": "#/$defs/nonEmptyString"},
+        "absence_reason": {"type": ["string", "null"]},
+        "items": {"type": "array", "items": {"$ref": "#/$defs/templateItem"}}
+      },
+      "additionalProperties": true
+    },
+    "art284": {
+      "type": "object",
+      "required": ["version", "status", "route_candidates"],
+      "properties": {
+        "version": {"$ref": "#/$defs/nonEmptyString"},
+        "status": {"enum": ["no_candidate", "one_case", "candidate", "supported_by_multiple_cases", "approved_for_consideration"]},
+        "absence_reason": {"type": ["string", "null"]},
+        "route_candidates": {"type": "array", "items": {"$ref": "#/$defs/routeCandidate"}}
+      },
+      "additionalProperties": true
+    },
+    "art285": {
+      "type": "object",
+      "required": ["version", "status", "source_estimate_refs", "records", "comparability_limits"],
+      "properties": {
+        "version": {"$ref": "#/$defs/nonEmptyString"},
+        "status": {"enum": ["awaiting_fact", "partial", "closed"]},
+        "source_estimate_refs": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/sourceRef"}},
+        "fact_ref": {"oneOf": [{"$ref": "#/$defs/sourceRef"}, {"type": "null"}]},
+        "records": {"type": "array", "items": {"type": "object"}},
+        "comparability_limits": {"$ref": "#/$defs/stringList"},
+        "next_trigger": {"type": ["string", "null"]}
+      },
+      "additionalProperties": true
+    },
+    "art286": {
+      "type": "object",
+      "required": [
+        "version", "status", "artifact_versions", "approved_knowledge_ids",
+        "approved_template_ids", "route_status", "calibration_status",
+        "negative_results_and_warnings", "excluded_items", "access_rules",
+        "review_triggers", "reuse_instruction"
+      ],
+      "properties": {
+        "version": {"$ref": "#/$defs/nonEmptyString"},
+        "status": {"enum": ["draft", "blocked", "needs_revision", "internal_case_only", "approved_with_conditions", "approved", "obsolete"]},
+        "artifact_versions": {
+          "type": "object",
+          "required": ["ART-281", "ART-282", "ART-283", "ART-284", "ART-285"],
+          "additionalProperties": {"type": "string", "minLength": 1}
+        },
+        "approved_knowledge_ids": {"$ref": "#/$defs/stringList"},
+        "approved_template_ids": {"$ref": "#/$defs/stringList"},
+        "route_status": {"$ref": "#/$defs/nonEmptyString"},
+        "calibration_status": {"enum": ["awaiting_fact", "partial", "closed"]},
+        "negative_results_and_warnings": {"$ref": "#/$defs/stringList"},
+        "negative_results_assessment": {"enum": ["included", "none_found_after_review"]},
+        "excluded_items": {"type": "array", "items": {"type": "object"}},
+        "access_rules": {"$ref": "#/$defs/nonEmptyString"},
+        "human_approval": {"oneOf": [{"$ref": "#/$defs/humanApproval"}, {"type": "null"}]},
+        "review_triggers": {"$ref": "#/$defs/stringList"},
+        "reuse_instruction": {"$ref": "#/$defs/nonEmptyString"},
+        "replaces_package_version": {"type": ["string", "null"]},
+        "changed_items": {"$ref": "#/$defs/stringList"}
+      },
+      "additionalProperties": true
+    }
+  }
+}

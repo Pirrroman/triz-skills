@@ -1,0 +1,14 @@
+interface:
+  display_name: Систематическая модификация решений
+  short_description: Развивает решение через семь операторов
+  default_prompt: Используй $modify-existing-solutions-systematically, чтобы систематически
+    преобразовать эту версию решения и сохранить происхождение вариантов.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

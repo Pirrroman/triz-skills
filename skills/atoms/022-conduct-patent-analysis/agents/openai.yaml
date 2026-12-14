@@ -1,0 +1,14 @@
+interface:
+  display_name: Патентный анализ
+  short_description: Проводит патентный анализ по АТОМУ-022
+  default_prompt: Используй $conduct-patent-analysis, чтобы провести воспроизводимый
+    патентный анализ в подходящем режиме и подготовить АРТ-004/005/008–010.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

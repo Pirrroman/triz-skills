@@ -1,0 +1,14 @@
+interface:
+  display_name: Проверка внутренних компетенций
+  short_description: Проверяет внутреннюю экспертизу по задаче
+  default_prompt: Используй $check-internal-competencies, чтобы проверить наличие
+    внутренних компетенций для этой квалифицированной задачи.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

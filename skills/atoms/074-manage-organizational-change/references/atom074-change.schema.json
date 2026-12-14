@@ -1,0 +1,280 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.invalid/atom074-change.schema.json",
+  "title": "Локальный пакет АТОМ-074",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema_version",
+    "atom_id",
+    "package_id",
+    "mode",
+    "change_status",
+    "solution",
+    "corporate_profile",
+    "change_case",
+    "impacted_groups",
+    "barriers",
+    "governance",
+    "workstreams",
+    "metrics",
+    "privacy",
+    "routing",
+    "sustainment",
+    "human_confirmation"
+  ],
+  "properties": {
+    "schema_version": {"type": "string", "minLength": 1},
+    "atom_id": {"const": "074"},
+    "source_system_version": {"type": ["string", "null"]},
+    "package_id": {"type": "string", "minLength": 1},
+    "mode": {"enum": ["qualify", "design", "support", "audit", "sustain"]},
+    "change_status": {
+      "enum": [
+        "draft",
+        "blocked_profile",
+        "blocked_scope",
+        "blocked_sponsorship",
+        "ready_for_approval",
+        "approved_to_launch",
+        "in_progress",
+        "adoption_at_risk",
+        "sustainment_check",
+        "completed_with_conditions",
+        "completed",
+        "returned_for_revision",
+        "paused",
+        "stopped"
+      ]
+    },
+    "solution": {
+      "type": "object",
+      "required": ["id", "version", "title", "cutoff_at", "source_artifacts"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "version": {"type": "string", "minLength": 1},
+        "title": {"type": "string", "minLength": 1},
+        "cutoff_at": {"type": ["string", "null"]},
+        "source_artifacts": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "version", "approval_status"],
+            "properties": {
+              "id": {"type": "string", "minLength": 1},
+              "version": {"type": "string", "minLength": 1},
+              "approval_status": {"type": "string", "minLength": 1},
+              "source_ref": {"type": ["string", "null"]}
+            }
+          }
+        }
+      }
+    },
+    "corporate_profile": {
+      "type": "object",
+      "required": ["id", "version", "status", "local_namespace", "confirmation"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "version": {"type": "string", "minLength": 1},
+        "status": {"enum": ["draft", "confirmed", "retired"]},
+        "local_namespace": {"type": "string", "minLength": 1},
+        "authority_sources": {"type": "array", "items": {"type": "string"}},
+        "systems_of_record": {"type": "array", "items": {"type": "string"}},
+        "escalation_route": {"type": ["string", "null"]},
+        "confirmation": {"$ref": "#/$defs/humanEvidence"}
+      }
+    },
+    "change_case": {
+      "type": "object",
+      "required": ["current_state", "target_state", "required_behaviors", "expected_outcomes", "scope", "non_goals"],
+      "properties": {
+        "current_state": {"type": "string", "minLength": 1},
+        "target_state": {"type": "string", "minLength": 1},
+        "required_behaviors": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "expected_outcomes": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "scope": {"type": "string", "minLength": 1},
+        "non_goals": {"type": "array", "items": {"type": "string"}},
+        "assumptions": {"type": "array", "items": {"type": "string"}},
+        "unknowns": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "impacted_groups": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "segmentation_basis", "required_behaviors", "impacts", "evidence_refs", "confirmation_status"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "name": {"type": "string", "minLength": 1},
+          "segmentation_basis": {"type": "string", "minLength": 1},
+          "representative": {"type": ["string", "null"]},
+          "required_behaviors": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "impacts": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "evidence_refs": {"type": "array", "items": {"type": "string"}},
+          "confirmation_status": {"enum": ["hypothesis", "partial", "confirmed", "confirmed_with_conditions", "rejected"]},
+          "confirmation": {"$ref": "#/$defs/humanEvidence"}
+        }
+      }
+    },
+    "barriers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "group_id", "description", "barrier_type", "evidence_status", "criticality", "disposition"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "group_id": {"type": "string", "minLength": 1},
+          "description": {"type": "string", "minLength": 1},
+          "barrier_type": {
+            "enum": ["awareness", "desire", "knowledge", "ability", "reinforcement", "process", "authority", "resource", "workload", "incentive", "tool", "quality", "trust", "legal", "security", "ethics", "change_saturation", "other"]
+          },
+          "evidence_status": {"enum": ["hypothesis", "confirmed", "rejected"]},
+          "evidence_refs": {"type": "array", "items": {"type": "string"}},
+          "criticality": {"enum": ["critical", "material", "minor"]},
+          "disposition": {"enum": ["open", "action_planned", "in_progress", "resolved", "accepted_risk", "routed", "rejected"]},
+          "owner": {"type": ["string", "null"]},
+          "owner_status": {"enum": ["accepted", "proposed", "not_assigned", "not_applicable"]},
+          "checkpoint": {"type": ["string", "null"]},
+          "route_id": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "governance": {
+      "type": "object",
+      "required": ["primary_sponsor", "program_owner", "coalition", "launch_approval", "operational_owner"],
+      "properties": {
+        "primary_sponsor": {"$ref": "#/$defs/roleAssignment"},
+        "program_owner": {"$ref": "#/$defs/roleAssignment"},
+        "coalition": {"type": "array", "items": {"$ref": "#/$defs/roleAssignment"}},
+        "launch_approval": {"$ref": "#/$defs/humanEvidence"},
+        "operational_owner": {"$ref": "#/$defs/roleAssignment"}
+      }
+    },
+    "workstreams": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "outcome", "action", "status", "owner", "owner_confirmation"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "type": {"enum": ["sponsorship", "people_manager", "communication", "engagement", "feedback", "process_role", "access_tool", "training", "support", "short_term_win", "measurement", "reinforcement", "other"]},
+          "outcome": {"type": "string", "minLength": 1},
+          "action": {"type": "string", "minLength": 1},
+          "status": {"enum": ["draft_by_ai", "proposed", "confirmed", "binding", "in_progress", "done", "cancelled"]},
+          "owner": {"type": ["string", "null"]},
+          "owner_confirmation": {"$ref": "#/$defs/humanEvidence"},
+          "due_or_condition": {"type": ["string", "null"]},
+          "system_of_record_ref": {"type": ["string", "null"]},
+          "authority_ref": {"type": ["string", "null"]},
+          "evidence_refs": {"type": "array", "items": {"type": "string"}},
+          "checkpoint": {"type": ["string", "null"]}
+        }
+      }
+    },
+    "metrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "layer", "name", "definition", "group_id", "source_ref", "period", "owner", "baseline", "target", "target_source", "current_value", "evidence_ref"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "layer": {"enum": ["reach", "understanding", "participation", "knowledge", "ability", "usage", "process_adherence", "operational_outcome", "sustainment"]},
+          "name": {"type": "string", "minLength": 1},
+          "definition": {"type": "string", "minLength": 1},
+          "group_id": {"type": ["string", "null"]},
+          "source_ref": {"type": ["string", "null"]},
+          "period": {"type": ["string", "null"]},
+          "owner": {"type": ["string", "null"]},
+          "baseline": {},
+          "target": {},
+          "target_source": {"type": ["string", "null"]},
+          "current_value": {},
+          "evidence_ref": {"type": ["string", "null"]},
+          "limitations": {"type": "array", "items": {"type": "string"}},
+          "gaming_risks": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "privacy": {
+      "type": "object",
+      "required": ["data_level", "purpose", "allowed", "policy_ref", "forbidden_uses", "confirmation"],
+      "properties": {
+        "data_level": {"enum": ["aggregate", "group", "individual"]},
+        "purpose": {"type": "string", "minLength": 1},
+        "allowed": {"type": "boolean"},
+        "policy_ref": {"type": ["string", "null"]},
+        "aggregation_rules": {"type": ["string", "null"]},
+        "forbidden_uses": {"type": "array", "items": {"type": "string"}},
+        "confirmation": {"$ref": "#/$defs/humanEvidence"}
+      }
+    },
+    "routing": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "target", "reason", "program_impact", "human_confirmation"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "target": {"enum": ["069", "070", "071", "072", "073", "075", "076", "077", "evidence_check", "hr_legal", "security_privacy", "local_escalation"]},
+          "artifact_id": {"type": ["string", "null"]},
+          "current_version": {"type": ["string", "null"]},
+          "reason": {"type": "string", "minLength": 1},
+          "program_impact": {"enum": ["continue", "continue_unaffected_scope", "pause", "return", "stop"]},
+          "owner": {"type": ["string", "null"]},
+          "human_confirmation": {"$ref": "#/$defs/humanEvidence"}
+        }
+      }
+    },
+    "sustainment": {
+      "type": "object",
+      "required": ["status", "observed_period", "mechanisms", "evidence_refs", "operational_owner_accepted", "owner_confirmation"],
+      "properties": {
+        "status": {"enum": ["not_started", "planned", "checking", "confirmed", "confirmed_with_conditions", "failed"]},
+        "observed_period": {"type": ["string", "null"]},
+        "mechanisms": {"type": "array", "items": {"type": "string"}},
+        "evidence_refs": {"type": "array", "items": {"type": "string"}},
+        "operational_owner_accepted": {"type": "boolean"},
+        "owner_confirmation": {"$ref": "#/$defs/humanEvidence"},
+        "recheck_condition": {"type": ["string", "null"]},
+        "rollback_condition": {"type": ["string", "null"]}
+      }
+    },
+    "human_confirmation": {
+      "type": "object",
+      "required": ["status", "scope", "confirmed_at", "evidence_refs", "sponsor", "program_owner"],
+      "properties": {
+        "status": {"enum": ["not_requested", "pending", "approved_to_launch", "confirmed", "confirmed_with_conditions", "paused", "stopped", "rejected"]},
+        "scope": {"type": ["string", "null"]},
+        "confirmed_at": {"type": ["string", "null"]},
+        "evidence_refs": {"type": "array", "items": {"type": "string"}},
+        "sponsor": {"$ref": "#/$defs/humanEvidence"},
+        "program_owner": {"$ref": "#/$defs/humanEvidence"}
+      }
+    }
+  },
+  "$defs": {
+    "humanEvidence": {
+      "type": "object",
+      "required": ["mode", "confirmed_by", "confirmed_at", "evidence_ref", "scope"],
+      "properties": {
+        "mode": {"enum": ["human_explicit", "authorized_source", "none"]},
+        "confirmed_by": {"type": ["string", "null"]},
+        "confirmed_at": {"type": ["string", "null"]},
+        "evidence_ref": {"type": ["string", "null"]},
+        "scope": {"type": ["string", "null"]}
+      }
+    },
+    "roleAssignment": {
+      "type": "object",
+      "required": ["role", "person_or_unit", "status", "authority_ref", "confirmation"],
+      "properties": {
+        "role": {"type": "string", "minLength": 1},
+        "person_or_unit": {"type": ["string", "null"]},
+        "status": {"enum": ["proposed", "confirmed", "declined", "not_assigned"]},
+        "authority_ref": {"type": ["string", "null"]},
+        "confirmation": {"$ref": "#/$defs/humanEvidence"}
+      }
+    }
+  }
+}

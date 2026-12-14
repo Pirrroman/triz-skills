@@ -1,0 +1,14 @@
+interface:
+  display_name: Назначение ведущего
+  short_description: Фиксация человеческого назначения по АТОМУ‑007
+  default_prompt: Используй $record-task-lead-appointment, чтобы зафиксировать назначение
+    ведущего по задаче в АРТ‑252.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

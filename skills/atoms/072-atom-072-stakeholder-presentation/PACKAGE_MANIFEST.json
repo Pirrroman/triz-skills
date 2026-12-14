@@ -1,0 +1,106 @@
+{
+  "skill_name": "atom-072-stakeholder-presentation",
+  "display_name": "АТОМ-072 — Презентация для заинтересованных сторон",
+  "skill_version": "1.0.0",
+  "agent_skills_format": "SKILL.md + bundled resources",
+  "source_system_version": "1.14",
+  "atom_card_version": "0.2",
+  "file_count": 19,
+  "files": [
+    {
+      "path": "README.md",
+      "size_bytes": 3030,
+      "sha256": "637e0477d424fbd18e75fe5b1c7562b29905b5b4622fe89509cdfc9d55ddc74f"
+    },
+    {
+      "path": "SKILL.md",
+      "size_bytes": 25449,
+      "sha256": "dad9232dfcb31d91f6987aa016bd75b97814364f2dd4864246c9d2b9ad93cc8e"
+    },
+    {
+      "path": "assets/artifact-templates.md",
+      "size_bytes": 10459,
+      "sha256": "f32ea8215bfb8ba28e71440f227377e35704bca5d80a9390b7eecf006e2b6871"
+    },
+    {
+      "path": "assets/example-approved-package.json",
+      "size_bytes": 24695,
+      "sha256": "625f9568732eff28b4f43f945d0a8c71e010db5419709c9cb4244e819040869f"
+    },
+    {
+      "path": "assets/example-draft-package.json",
+      "size_bytes": 21020,
+      "sha256": "af2a19d123299180fe7da94cd80b80678b8a26a05d07a4e359815c2462c19f9d"
+    },
+    {
+      "path": "assets/human-gates.md",
+      "size_bytes": 2179,
+      "sha256": "1fbace3d6f1ee220deb6613cf6ea8aba3cb72b699687815a7c5257cc35760b5e"
+    },
+    {
+      "path": "evals/README.md",
+      "size_bytes": 906,
+      "sha256": "51fe1e51a43550004646ef2de9af51079602e47ea027ed7b888fdad9a953f07b"
+    },
+    {
+      "path": "evals/evals.json",
+      "size_bytes": 9892,
+      "sha256": "afa1fe6f6000613ddf08ec494474dded6b0944cac2f02a7fca70f285f80352d2"
+    },
+    {
+      "path": "references/README.md",
+      "size_bytes": 1306,
+      "sha256": "f8cdce7e5fc8660ad319421247c20bfcfd74950a95e38c2635b8c3e2bc9b48f5"
+    },
+    {
+      "path": "references/artifact-schemas.json",
+      "size_bytes": 18680,
+      "sha256": "17de4c495ee1abcec2b59b30a70afe8e485c16e4626b88fbeecf2601ebde30a0"
+    },
+    {
+      "path": "references/atom-072-method.md",
+      "size_bytes": 51231,
+      "sha256": "ceec4b0a6136be712dfe5e2a9e06d94ca40ae9467eb20e5fcfa5daa6325f13f7"
+    },
+    {
+      "path": "references/atom-level-1.json",
+      "size_bytes": 15701,
+      "sha256": "c3ffd0f950c4d84f6700adc361401cf39193eb09b90a83425d51d454f9129faf"
+    },
+    {
+      "path": "references/contracts.json",
+      "size_bytes": 16644,
+      "sha256": "b9660ff7f319e170a50366e9596dbbdfd06a17d7a3ef817d9ad539715102515a"
+    },
+    {
+      "path": "references/learning-sources.json",
+      "size_bytes": 14667,
+      "sha256": "3380846810c484c4295af664491fc387a0dbf70696cfb69e8e6074de2f1a1937"
+    },
+    {
+      "path": "references/playbook-interactions.json",
+      "size_bytes": 6547,
+      "sha256": "f7497190c88b7d38e7772a620fb48362892df1fae45df70c0495ac277d0e6239"
+    },
+    {
+      "path": "references/source-manifest.json",
+      "size_bytes": 981,
+      "sha256": "df637d76534f7570664a99e309478d85b9de9dd9dc5cc634c322fecdf2cf0221"
+    },
+    {
+      "path": "references/system-rules.md",
+      "size_bytes": 12897,
+      "sha256": "a7f2fe91064b407e1e4a10bdbb718f759b63f43b73f36af2cf39a17164856567"
+    },
+    {
+      "path": "schemas/atom072-package.schema.json",
+      "size_bytes": 20984,
+      "sha256": "73550b527c90566baa8683fd640cc41544879452cf30abb9d2340c7e181c6f82"
+    },
+    {
+      "path": "scripts/validate_artifacts.py",
+      "size_bytes": 30645,
+      "sha256": "ec5bcf9a6f917b48ce8a0f96d9ea0801b69daf668977f8aba11bbb67c34d6ed8"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+interface:
+  display_name: АТОМ-069 — Финальная рекомендация
+  short_description: Собирает доказательно трассируемую итоговую позицию
+  default_prompt: Используй $prepare-final-recommendation, чтобы подготовить финальную
+    рекомендацию и аналитический отчёт по этой задаче.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

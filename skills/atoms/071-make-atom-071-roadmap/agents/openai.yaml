@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ-071: Дорожная карта внедрения'
+  short_description: Создаёт проверяемую карту внедрения решения
+  default_prompt: Используй $make-atom-071-roadmap, чтобы превратить утверждённое
+    решение в дорожную карту внедрения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

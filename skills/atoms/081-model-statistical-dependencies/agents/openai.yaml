@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ-081: статистические зависимости'
+  short_description: Строит и проверяет интерпретируемые статистические модели
+  default_prompt: Используй $model-statistical-dependencies, чтобы оценить условные
+    зависимости в моих данных и собрать пакет АТОМ-081.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

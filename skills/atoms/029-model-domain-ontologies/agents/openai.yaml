@@ -1,0 +1,14 @@
+interface:
+  display_name: Онтологическое моделирование
+  short_description: Строит и проверяет онтологии предметной области
+  default_prompt: Используй $model-domain-ontologies, чтобы построить типизированную
+    онтологическую модель предметной области.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

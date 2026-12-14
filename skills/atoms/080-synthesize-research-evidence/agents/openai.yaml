@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ-080: синтез исследований'
+  short_description: Триангулирует результаты без потери противоречий
+  default_prompt: Используй $synthesize-research-evidence, чтобы сопоставить мои исследовательские
+    результаты и собрать пакет АТОМ-080.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

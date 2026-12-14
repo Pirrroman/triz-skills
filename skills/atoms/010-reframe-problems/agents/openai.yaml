@@ -1,0 +1,14 @@
+interface:
+  display_name: Рефрейминг задачи
+  short_description: Меняет рамку задачи без подмены решением
+  default_prompt: Используй $reframe-problems, чтобы диагностировать исходную постановку,
+    создать содержательно разные рамки и подготовить их человеческий выбор.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

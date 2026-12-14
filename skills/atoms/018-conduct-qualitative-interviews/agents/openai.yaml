@@ -1,0 +1,15 @@
+interface:
+  display_name: Качественные интервью
+  short_description: Проводит АТОМ-018 с человеческим интервью
+  default_prompt: Используй $conduct-qualitative-interviews, чтобы спроектировать
+    качественные интервью, подготовить человеческое проведение и обработать фактические
+    материалы.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ-060: оценка осуществимости'
+  short_description: Проверяет осуществимость решений по трём осям
+  default_prompt: Используй $assess-solution-feasibility, чтобы проверить техническую,
+    экономическую и организационную осуществимость конкретной версии решения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

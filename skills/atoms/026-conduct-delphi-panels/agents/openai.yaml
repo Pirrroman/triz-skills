@@ -1,0 +1,14 @@
+interface:
+  display_name: Экспертные панели Дельфи
+  short_description: Многотуровые экспертные панели по АТОМУ‑026
+  default_prompt: Используй $conduct-delphi-panels, чтобы спроектировать и провести
+    многотуровую экспертную панель Дельфи.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

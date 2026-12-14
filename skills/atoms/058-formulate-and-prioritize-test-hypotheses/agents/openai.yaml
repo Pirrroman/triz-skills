@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ-058: гипотезы проверки'
+  short_description: Формулирует и приоритизирует гипотезы
+  default_prompt: Используй $formulate-and-prioritize-test-hypotheses, чтобы сформулировать
+    и приоритизировать гипотезы для проверки решения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Количественное анкетирование
+  short_description: Анкетирование и выборочный вывод по АТОМУ-020
+  default_prompt: Используй $conduct-quantitative-surveys, чтобы спроектировать количественное
+    анкетирование и подготовить проверяемый пакет для человеческого полевого запуска.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Приём и регистрация заявки
+  short_description: Регистрирует заявку и готовит пакет для 002
+  default_prompt: Используй $register-incoming-request, чтобы принять новое обращение
+    и подготовить прослеживаемый пакет для первичной квалификации.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

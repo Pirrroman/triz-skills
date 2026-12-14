@@ -1,0 +1,14 @@
+interface:
+  display_name: Сценарный анализ
+  short_description: Строит и проверяет сценарии будущего
+  default_prompt: Используй $analyze-future-scenarios, чтобы построить и проверить
+    набор правдоподобных сценариев для моей задачи.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

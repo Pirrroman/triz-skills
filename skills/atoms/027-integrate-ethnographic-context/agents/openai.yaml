@@ -1,0 +1,14 @@
+interface:
+  display_name: Этнографическая интеграция практик
+  short_description: Связывает реальное поле, контекст и гипотезы
+  default_prompt: Используй $integrate-ethnographic-context, чтобы интегрировать реальные
+    интервью и наблюдения с контекстом по АТОМУ-027.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

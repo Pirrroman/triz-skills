@@ -1,0 +1,14 @@
+interface:
+  display_name: Интеллектуальный анализ данных
+  short_description: Поиск и проверка закономерностей по АТОМУ-039
+  default_prompt: Используй $discover-data-patterns, чтобы воспроизводимо найти и
+    проверить закономерности в моих данных.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Применение 76 стандартов ТРИЗ
+  short_description: Применяет 76 стандартов к вепольной модели
+  default_prompt: Используй $apply-triz-inventive-standards, чтобы применить 76 стандартов
+    ТРИЗ к этой подтверждённой вепольной модели.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

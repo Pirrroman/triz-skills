@@ -1,0 +1,103 @@
+{
+  "atom_id": "060",
+  "atom_version": "0.2",
+  "execution_context": "ad_hoc",
+  "execution_mode": "ai-led-analytical-human-gated",
+  "execution_status": "awaiting_specification_gate",
+  "task_context": {
+    "context_id": "example-060-draft",
+    "decision_informed": "Определить, можно ли продолжать доказательную проверку конкретной версии решения",
+    "decision_owner_role": "Владелец решения",
+    "solution_ref": "solution:example",
+    "solution_version": "0.1",
+    "input_refs": [
+      "user-provided-concept"
+    ],
+    "required_state": {
+      "function": "Выполнять заявленную функцию",
+      "environment": "Целевой контекст эксплуатации",
+      "scale": "Заданный масштаб",
+      "deadline": "Утверждаемый срок"
+    },
+    "constraints": []
+  },
+  "human_gates": {
+    "specification_approval": {
+      "status": "pending",
+      "approver_role": "Владелец решения",
+      "decision_source": null
+    },
+    "evidence_confirmation": {
+      "status": "pending",
+      "approver_role": "Предметный владелец",
+      "decision_source": null
+    },
+    "final_review": {
+      "status": "pending",
+      "approver_role": "Владелец решения",
+      "decision_source": null
+    }
+  },
+  "art_185": {
+    "artifact_id": "ART-185",
+    "schema_version": "0.1",
+    "assessment_id": "FA-EXAMPLE-001",
+    "solution_ref": "solution:example",
+    "solution_version": "0.1",
+    "axes": [
+      "technical",
+      "economic_resource",
+      "organizational"
+    ],
+    "criteria": [
+      {
+        "criterion_id": "T-001",
+        "axis": "technical",
+        "name": "Функциональная достижимость",
+        "requirement_threshold": "Утверждается владельцем до расчёта",
+        "obligatoriness": "hard_gate",
+        "threshold_source": "Владелец решения",
+        "evidence_class": "measurement_or_calculation",
+        "verification_method": "Подтверждаемая спецификация и детерминированный расчёт",
+        "units": "task_specific",
+        "owner_role": "Технический владелец"
+      },
+      {
+        "criterion_id": "E-001",
+        "axis": "economic_resource",
+        "name": "Ресурсно-стоимостная доступность",
+        "requirement_threshold": "Утверждаемый ресурсный коридор",
+        "obligatoriness": "hard_gate",
+        "threshold_source": "Владелец бюджета",
+        "evidence_class": "calculation",
+        "verification_method": "Воспроизводимая стоимостная модель",
+        "units": "task_specific",
+        "owner_role": "Владелец бюджета"
+      },
+      {
+        "criterion_id": "O-001",
+        "axis": "organizational",
+        "name": "Способность внедрить и поддерживать",
+        "requirement_threshold": "Утверждаемый набор процессов, ролей и ресурсов",
+        "obligatoriness": "hard_gate",
+        "threshold_source": "Организационный владелец",
+        "evidence_class": "documented_fact_and_human_confirmation",
+        "verification_method": "Проверка процессов, ролей, полномочий, компетенций и нагрузки",
+        "units": "qualitative_gate",
+        "owner_role": "Организационный владелец"
+      }
+    ],
+    "integration_rule": "gate_logic_no_compensation",
+    "unknown_policy": "preserve_insufficient_data",
+    "deterministic_calculation_plan": [],
+    "machine_countercheck_plan": []
+  },
+  "art_186": null,
+  "art_187": null,
+  "art_188": null,
+  "planned_routes": [],
+  "limitations": [
+    "Критерии и пороги ещё не утверждены человеком; расчётный проход не начат"
+  ],
+  "telemetry": {}
+}

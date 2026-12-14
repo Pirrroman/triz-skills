@@ -1,0 +1,14 @@
+interface:
+  display_name: АТОМ-075 — фиксация знаний
+  short_description: Курирует знания задачи для безопасного повторного использования
+  default_prompt: Используй $curate-reusable-knowledge, чтобы превратить историю этой
+    задачи в утверждённый пакет повторно используемых знаний.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

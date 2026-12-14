@@ -1,0 +1,14 @@
+interface:
+  display_name: Гипотеза минимального продукта и ТЗ
+  short_description: Формулирует гипотезу первой версии и проверяемое ТЗ
+  default_prompt: Используй $specify-minimum-viable-product, чтобы превратить утверждённую
+    рекомендацию в гипотезу минимального продукта и техническое задание.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

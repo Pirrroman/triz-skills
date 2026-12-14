@@ -1,0 +1,14 @@
+interface:
+  display_name: Построение системных карт
+  short_description: Системные карты сложных проблемных ситуаций
+  default_prompt: Используй $build-system-maps, чтобы построить системную карту этой
+    проблемной ситуации с явной границей, перспективами и маршрутами проверки.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

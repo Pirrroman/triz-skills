@@ -1,0 +1,14 @@
+interface:
+  display_name: Маршрутизация заявки
+  short_description: Фиксирует человеческий маршрут заявки
+  default_prompt: Используй $record-routing-decisions, чтобы зафиксировать человеческое
+    решение о маршруте этой заявки.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: Анализ ресурсов ТРИЗ
+  short_description: Находит и активирует доступные ресурсы ТРИЗ
+  default_prompt: Используй $analyze-triz-resources, чтобы найти доступные ресурсы
+    системы и превратить их в проверяемые механизмы решения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

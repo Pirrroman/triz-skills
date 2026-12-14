@@ -1,0 +1,14 @@
+interface:
+  display_name: Мозговой штурм
+  short_description: Готовит и обрабатывает человеческий мозговой штурм
+  default_prompt: Используй $support-human-brainstorming, чтобы подготовить человеческий
+    мозговой штурм по моей задаче.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

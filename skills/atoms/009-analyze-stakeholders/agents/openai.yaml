@@ -1,0 +1,14 @@
+interface:
+  display_name: Анализ заинтересованных сторон
+  short_description: Карта сторон, интересов, влияния и пробелов
+  default_prompt: Используй $analyze-stakeholders, чтобы построить проверяемую карту
+    заинтересованных сторон для этой проблемной ситуации.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

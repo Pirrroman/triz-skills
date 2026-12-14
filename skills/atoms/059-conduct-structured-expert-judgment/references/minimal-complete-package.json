@@ -1,0 +1,334 @@
+{
+  "atom_id": "059",
+  "atom_version": "0.1",
+  "execution_context": "ad_hoc",
+  "execution_mode": "human-led-field-ai-supported",
+  "execution_status": "complete_approved",
+  "task_context": {
+    "context_id": "TASK-059-FIXTURE-1",
+    "dependent_decision": "Решить, передавать ли конкретную версию механизма в профильную оценку осуществимости",
+    "decision_owner_role": "Владелец продуктового решения",
+    "human_coordinator_role": "Координатор экспертной оценки",
+    "input_refs": [
+      "fixture:hypothesis-1"
+    ],
+    "hypothesis_refs": [
+      "fixture:hypothesis-1"
+    ],
+    "confidentiality_constraints": [
+      "Пример не содержит прямых идентификаторов"
+    ],
+    "legal_ethics_constraints": [
+      "Схемная фикстура; не использовать как фактические ответы"
+    ]
+  },
+  "human_gates": {
+    "pre_field_approval": {
+      "status": "approved",
+      "approver_role": "Владелец продуктового решения",
+      "decision_source": "fixture:pre-field-approval"
+    },
+    "field_execution": {
+      "status": "completed",
+      "conducted_by_human": true,
+      "evidence_ref": "fixture:field-log"
+    },
+    "final_review": {
+      "status": "approved",
+      "approver_role": "Владелец продуктового решения",
+      "decision_source": "fixture:final-approval"
+    }
+  },
+  "art_181": {
+    "artifact_id": "ART-181",
+    "schema_version": "0.1",
+    "assessment_id": "ASSESS-059-FIXTURE-1",
+    "task_ref": "TASK-059-FIXTURE-1",
+    "dependent_decision": "Решить, передавать ли версию в профильную оценку осуществимости",
+    "evaluated_hypothesis_refs": [
+      "fixture:hypothesis-1"
+    ],
+    "purpose": "Схемно показать полный цикл без реальных экспертных данных",
+    "scope_boundary": "Фикстура не является доказательством и не заменяет АТОМ-060",
+    "expertise_requirements": [
+      {
+        "expertise_area_id": "EXP-1",
+        "area": "Практическая реализация сопоставимых систем",
+        "inclusion_criteria": [
+          "Документированный опыт сопоставимого проекта"
+        ],
+        "exclusion_criteria": [
+          "Нет релевантного опыта"
+        ],
+        "required_perspectives": [
+          "разработка",
+          "эксплуатация"
+        ]
+      }
+    ],
+    "panel_design": {
+      "candidate_pool_owner": "Человеческий координатор",
+      "selection_rule": "Покрытие компетенций и независимость",
+      "conflict_policy": "Раскрывать и учитывать",
+      "dependency_types": [
+        "общая организация",
+        "общий источник"
+      ],
+      "contact_key_storage": "human_coordinator_separate"
+    },
+    "procedure_mode": "independent_only",
+    "information_package": {
+      "facts": [
+        {
+          "statement": "Определена версия механизма",
+          "source_ref": "fixture:solution-version"
+        }
+      ],
+      "models_or_estimates": [],
+      "hypotheses": [
+        {
+          "statement": "Механизм технически правдоподобен",
+          "hypothesis_ref": "fixture:hypothesis-1"
+        }
+      ],
+      "desired_decision": "Передавать ли версию в 060",
+      "presentation_rule": "Одинаковый нейтральный материал"
+    },
+    "questions": [
+      {
+        "question_id": "Q-1",
+        "question_version": "1",
+        "hypothesis_refs": [
+          "fixture:hypothesis-1"
+        ],
+        "expertise_area_ids": [
+          "EXP-1"
+        ],
+        "wording": "Насколько технически правдоподобно достижение указанного поведения в заданных условиях?",
+        "response_type": "ordinal",
+        "unit_or_scale": "1 — крайне неправдоподобно; 5 — крайне правдоподобно",
+        "time_horizon": "Заявленный цикл реализации",
+        "allow_dont_know": true,
+        "uncertainty_collection": "Ключевая неизвестность текстом",
+        "rationale_required": true,
+        "randomization_or_order_rule": "Неприменимо"
+      }
+    ],
+    "aggregation_plan": [
+      {
+        "question_id": "Q-1",
+        "primary_method": "ordinal_distribution_with_median",
+        "weighting": "equal",
+        "calibration_ref": null,
+        "missing_policy": "Показывать отдельно",
+        "outlier_policy": "Не удалять автоматически",
+        "sensitivity_tests": [
+          "leave_one_expert_out",
+          "leave_one_dependency_cluster_out"
+        ]
+      }
+    ],
+    "change_control": "Версионировать после первого ответа",
+    "human_communication_script": "Одинаковый материал и независимая первая оценка",
+    "human_approval": {
+      "status": "approved",
+      "approver_role": "Владелец продуктового решения",
+      "decision_source": "fixture:pre-field-approval"
+    }
+  },
+  "art_182": {
+    "artifact_id": "ART-182",
+    "schema_version": "0.1",
+    "assessment_id": "ASSESS-059-FIXTURE-1",
+    "entries": [
+      {
+        "expert_pseudonym": "E-1",
+        "expertise_area_ids": [
+          "EXP-1"
+        ],
+        "dependency_cluster": "cluster-a",
+        "declared_conflict": "none_declared",
+        "question_id": "Q-1",
+        "question_version": "1",
+        "hypothesis_refs": [
+          "fixture:hypothesis-1"
+        ],
+        "stage": "first_independent",
+        "response_status": "answered",
+        "raw_response": 4,
+        "normalized_response": 4,
+        "unit_or_scale": "ordinal-1-5",
+        "uncertainty": "Зависит от интеграционной среды",
+        "rationale": "Сопоставимый механизм реализовывался при близких ограничениях",
+        "provided_sources": [],
+        "recorded_at": "2026-01-01T10:00:00Z",
+        "instrument_version": "1",
+        "transformations": [],
+        "quality_flags": [],
+        "origin": "human_expert",
+        "recorded_by_human": true
+      },
+      {
+        "expert_pseudonym": "E-2",
+        "expertise_area_ids": [
+          "EXP-1"
+        ],
+        "dependency_cluster": "cluster-b",
+        "declared_conflict": "none_declared",
+        "question_id": "Q-1",
+        "question_version": "1",
+        "hypothesis_refs": [
+          "fixture:hypothesis-1"
+        ],
+        "stage": "first_independent",
+        "response_status": "answered",
+        "raw_response": 2,
+        "normalized_response": 2,
+        "unit_or_scale": "ordinal-1-5",
+        "uncertainty": "Не подтверждена устойчивость компонентов",
+        "rationale": "В сопоставимом проекте возник блокирующий интеграционный разрыв",
+        "provided_sources": [],
+        "recorded_at": "2026-01-01T11:00:00Z",
+        "instrument_version": "1",
+        "transformations": [],
+        "quality_flags": [],
+        "origin": "human_expert",
+        "recorded_by_human": true
+      }
+    ]
+  },
+  "art_183": {
+    "artifact_id": "ART-183",
+    "schema_version": "0.1",
+    "assessment_id": "ASSESS-059-FIXTURE-1",
+    "expertise_coverage": [
+      {
+        "expertise_area_id": "EXP-1",
+        "status": "covered",
+        "responding_expert_count": 2,
+        "limitations": "Малая панель; схемная фикстура"
+      }
+    ],
+    "response_counts": {
+      "invited": 2,
+      "responded": 2,
+      "dependency_cluster_count": 2
+    },
+    "quality_flags": [],
+    "aggregation_results": [
+      {
+        "question_id": "Q-1",
+        "question_version": "1",
+        "primary_method": "ordinal_distribution_with_median",
+        "effective_n": 2,
+        "distribution": {
+          "2": 1,
+          "4": 1
+        },
+        "center": 3,
+        "spread": "range 2-4",
+        "dont_know_count": 0,
+        "excluded_count": 0
+      }
+    ],
+    "sensitivity_results": [
+      {
+        "question_id": "Q-1",
+        "test": "leave_one_expert_out",
+        "result": "Центр меняется от 2 до 4",
+        "decision_impact": "Вывод неустойчив к одному участнику"
+      },
+      {
+        "question_id": "Q-1",
+        "test": "leave_one_dependency_cluster_out",
+        "result": "Каждый кластер содержит одного участника",
+        "decision_impact": "Кластерная чувствительность совпадает с индивидуальной"
+      }
+    ],
+    "persistent_disagreements": [
+      {
+        "question_id": "Q-1",
+        "positions": [
+          "Технически правдоподобно при близких ограничениях",
+          "Есть возможный блокирующий интеграционный разрыв"
+        ],
+        "interpretation": "Разногласие связано с разным опытом и требует прямой проверки"
+      }
+    ],
+    "limitations": [
+      "Малая панель",
+      "Фикстура демонстрирует схему, а не фактический результат"
+    ],
+    "human_flag_review": {
+      "status": "approved",
+      "reviewer_role": "Владелец продуктового решения",
+      "decision_source": "fixture:final-approval"
+    }
+  },
+  "art_184": {
+    "artifact_id": "ART-184",
+    "schema_version": "0.1",
+    "assessment_id": "ASSESS-059-FIXTURE-1",
+    "dependent_decision": "Передавать ли версию в профильную оценку осуществимости",
+    "evaluated_hypothesis_refs": [
+      "fixture:hypothesis-1"
+    ],
+    "procedure_mode": "independent_only",
+    "invited_count": 2,
+    "responded_count": 2,
+    "artifact_refs": [
+      "ART-181:ASSESS-059-FIXTURE-1",
+      "ART-182:ASSESS-059-FIXTURE-1",
+      "ART-183:ASSESS-059-FIXTURE-1"
+    ],
+    "hypothesis_assessments": [
+      {
+        "hypothesis_ref": "fixture:hypothesis-1",
+        "status": "mixed",
+        "epistemic_label": "expert_judgment",
+        "summary": "Экспертные суждения расходятся; агрегат неустойчив",
+        "supporting_entry_refs": [
+          "E-1:Q-1:first_independent"
+        ],
+        "contradicting_entry_refs": [
+          "E-2:Q-1:first_independent"
+        ],
+        "limitations": [
+          "Требуется прямая техническая проверка"
+        ]
+      }
+    ],
+    "persistent_disagreements": [
+      "Разные оценки интеграционной правдоподобности сохранены"
+    ],
+    "fact_claims_for_verification": [],
+    "downstream_routes": [
+      {
+        "target_atom": "060",
+        "reason": "Нужна профильная оценка осуществимости",
+        "handoff_question": "Существует ли блокирующий интеграционный разрыв при заданных условиях?"
+      }
+    ],
+    "management_interpretation": "Продолжить только как переход к прямой оценке, не как подтверждение гипотезы",
+    "limitations": [
+      "Экспертное суждение не является фактом",
+      "Вывод неустойчив к исключению одного участника"
+    ],
+    "epistemic_warning": "Консенсус не равен истине; разногласие не является дефектом процедуры; пакет содержит экспертное суждение, а не доказанный факт.",
+    "human_approval": {
+      "status": "approved",
+      "approver_role": "Владелец продуктового решения",
+      "decision_source": "fixture:final-approval"
+    }
+  },
+  "planned_routes": [
+    {
+      "target_atom": "060",
+      "reason": "Нужна профильная оценка осуществимости",
+      "handoff_question": "Существует ли блокирующий интеграционный разрыв при заданных условиях?"
+    }
+  ],
+  "limitations": [
+    "Файл является схемной фикстурой и не содержит фактической экспертизы"
+  ]
+}

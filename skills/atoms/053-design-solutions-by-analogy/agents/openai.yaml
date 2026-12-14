@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ-053: Метод аналогий'
+  short_description: Переносит реальные механизмы между доменами
+  default_prompt: Используй $design-solutions-by-analogy, чтобы найти реальные междоменные
+    аналоги и перенести их механизмы в проверяемые концепции решения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

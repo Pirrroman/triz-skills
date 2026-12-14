@@ -1,0 +1,14 @@
+interface:
+  display_name: Предварительная оценка заявки
+  short_description: Оценивать трудоёмкость, срок и контрольные точки
+  default_prompt: Используй $estimate-innovation-request-effort, чтобы независимо
+    оценить трудоёмкость и срок этой заявки и подготовить материалы для согласования.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

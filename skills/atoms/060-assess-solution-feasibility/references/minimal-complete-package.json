@@ -1,0 +1,227 @@
+{
+  "atom_id": "060",
+  "atom_version": "0.2",
+  "execution_context": "ad_hoc",
+  "execution_mode": "ai-led-analytical-human-gated",
+  "execution_status": "complete_approved",
+  "task_context": {
+    "context_id": "example-060-complete",
+    "decision_informed": "Передать осуществимое решение в анализ рисков и при необходимости в инвестиционное обоснование",
+    "decision_owner_role": "Владелец решения",
+    "solution_ref": "solution:document-agent",
+    "solution_version": "1.0",
+    "input_refs": [
+      "approved-requirements-v1",
+      "architecture-v1",
+      "cost-model-v1",
+      "operating-model-v1"
+    ],
+    "required_state": {
+      "function": "Обрабатывать утверждённый класс документов",
+      "environment": "Контролируемая корпоративная среда",
+      "scale": "Утверждённая рабочая нагрузка",
+      "deadline": "Утверждённое окно внедрения"
+    },
+    "constraints": [
+      "Пример является схемной фикстурой, а не реальной оценкой"
+    ]
+  },
+  "human_gates": {
+    "specification_approval": {
+      "status": "approved",
+      "approver_role": "Владелец решения",
+      "decision_source": "decision:specification-approved"
+    },
+    "evidence_confirmation": {
+      "status": "approved",
+      "approver_role": "Предметный владелец",
+      "decision_source": "decision:evidence-confirmed"
+    },
+    "final_review": {
+      "status": "approved",
+      "approver_role": "Владелец решения",
+      "decision_source": "decision:final-approved"
+    }
+  },
+  "art_185": {
+    "artifact_id": "ART-185",
+    "schema_version": "0.1",
+    "assessment_id": "FA-EXAMPLE-002",
+    "solution_ref": "solution:document-agent",
+    "solution_version": "1.0",
+    "axes": [
+      "technical",
+      "economic_resource",
+      "organizational"
+    ],
+    "criteria": [
+      {
+        "criterion_id": "T-001",
+        "axis": "technical",
+        "name": "Достижение утверждённой производительности",
+        "requirement_threshold": "Порог из approved-requirements-v1",
+        "obligatoriness": "hard_gate",
+        "threshold_source": "approved-requirements-v1",
+        "evidence_class": "measurement_or_calculation",
+        "verification_method": "Детерминированная модель производительности",
+        "units": "documents_per_day",
+        "owner_role": "Технический владелец"
+      },
+      {
+        "criterion_id": "E-001",
+        "axis": "economic_resource",
+        "name": "Стоимость внутри утверждённого коридора",
+        "requirement_threshold": "Лимит из cost-model-v1",
+        "obligatoriness": "hard_gate",
+        "threshold_source": "cost-model-v1",
+        "evidence_class": "calculation",
+        "verification_method": "Детерминированная стоимостная модель",
+        "units": "currency_per_period",
+        "owner_role": "Владелец бюджета"
+      },
+      {
+        "criterion_id": "O-001",
+        "axis": "organizational",
+        "name": "Назначены эксплуатационные роли",
+        "requirement_threshold": "Все обязательные роли назначены и полномочия подтверждены",
+        "obligatoriness": "hard_gate",
+        "threshold_source": "operating-model-v1",
+        "evidence_class": "documented_fact_and_human_confirmation",
+        "verification_method": "Проверка утверждённой операционной модели",
+        "units": "qualitative_gate",
+        "owner_role": "Организационный владелец"
+      }
+    ],
+    "integration_rule": "gate_logic_no_compensation",
+    "unknown_policy": "preserve_insufficient_data",
+    "deterministic_calculation_plan": [
+      "performance-model-v1",
+      "cost-model-v1"
+    ],
+    "machine_countercheck_plan": [
+      "Проверить скрытые допущения, единицы, масштаб, срок и альтернативные пути"
+    ]
+  },
+  "art_186": {
+    "artifact_id": "ART-186",
+    "schema_version": "0.1",
+    "assessment_id": "FA-EXAMPLE-002",
+    "criteria_results": [
+      {
+        "criterion_id": "T-001",
+        "evidence_refs": [
+          "performance-model-v1"
+        ],
+        "epistemic_status": "calculated_model",
+        "method_ref": "performance-model-v1",
+        "units": "documents_per_day",
+        "result": "Порог удовлетворён в утверждённом диапазоне",
+        "assumptions": [],
+        "status": "feasible_current_basis",
+        "rationale": "Результат модели удовлетворяет утверждённому порогу",
+        "sensitivity": "Запас до порога сохранён в performance-model-v1",
+        "human_confirmed": true
+      },
+      {
+        "criterion_id": "E-001",
+        "evidence_refs": [
+          "cost-model-v1"
+        ],
+        "epistemic_status": "calculated_model",
+        "method_ref": "cost-model-v1",
+        "units": "currency_per_period",
+        "result": "Стоимость находится внутри утверждённого лимита",
+        "assumptions": [],
+        "status": "feasible_current_basis",
+        "rationale": "Стоимость сопоставлена с ресурсным коридором без инвестиционных показателей",
+        "sensitivity": "Пороговая чувствительность сохранена в cost-model-v1",
+        "human_confirmed": true
+      },
+      {
+        "criterion_id": "O-001",
+        "evidence_refs": [
+          "operating-model-v1",
+          "decision:evidence-confirmed"
+        ],
+        "epistemic_status": "documented_fact",
+        "method_ref": "operating-model-check-v1",
+        "units": "qualitative_gate",
+        "result": "Обязательные роли и полномочия подтверждены",
+        "assumptions": [],
+        "status": "feasible_current_basis",
+        "rationale": "Утверждённая операционная модель покрывает обязательные роли",
+        "sensitivity": "Потеря владельца эксплуатации меняет статус критерия",
+        "human_confirmed": true
+      }
+    ]
+  },
+  "art_187": {
+    "artifact_id": "ART-187",
+    "schema_version": "0.1",
+    "assessment_id": "FA-EXAMPLE-002",
+    "gaps": []
+  },
+  "art_188": {
+    "artifact_id": "ART-188",
+    "schema_version": "0.1",
+    "assessment_id": "FA-EXAMPLE-002",
+    "axis_statuses": {
+      "technical": "feasible_current_basis",
+      "economic_resource": "feasible_current_basis",
+      "organizational": "feasible_current_basis"
+    },
+    "overall_status": "feasible_current_basis",
+    "mandatory_blockers": [],
+    "mandatory_unknowns": [],
+    "calculation_refs": [
+      "performance-model-v1",
+      "cost-model-v1"
+    ],
+    "gap_refs": [],
+    "machine_countercheck": [
+      {
+        "issue_id": "MC-001",
+        "assertion": "Проверить, не скрыта ли зависимость от неназначенной роли поддержки",
+        "status": "refuted",
+        "basis_refs": [
+          "operating-model-v1",
+          "decision:evidence-confirmed"
+        ]
+      }
+    ],
+    "limitations": [
+      "Осуществимость не означает инвестиционную привлекательность, низкий риск или предпочтительность"
+    ],
+    "routes": [
+      {
+        "atom_id": "062",
+        "reason": "После базовой осуществимости требуется отдельный анализ рисков",
+        "source_gap_ids": []
+      }
+    ],
+    "human_approval": {
+      "status": "approved",
+      "decision_source": "decision:final-approved"
+    }
+  },
+  "planned_routes": [
+    {
+      "atom_id": "062",
+      "reason": "После базовой осуществимости требуется отдельный анализ рисков",
+      "source_gap_ids": []
+    }
+  ],
+  "limitations": [
+    "Схемная фикстура не содержит реальных технических, стоимостных или организационных фактов",
+    "Результат не является инвестиционным решением"
+  ],
+  "telemetry": {
+    "criteria_count_by_axis": {
+      "technical": 1,
+      "economic_resource": 1,
+      "organizational": 1
+    },
+    "human_status_changes": 0,
+    "machine_counterhypotheses": 1
+  }
+}

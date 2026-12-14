@@ -1,0 +1,14 @@
+interface:
+  display_name: Анализ внешнего контекста
+  short_description: PESTEL-контекст и сигналы по АТОМУ-014
+  default_prompt: Используй $analyze-external-context, чтобы провести контекстный
+    анализ внешней среды для моей задачи.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

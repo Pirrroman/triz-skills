@@ -1,0 +1,367 @@
+{
+  "atom_id": "061",
+  "atom_version": "0.1",
+  "execution_context": "ad_hoc",
+  "execution_mode": "ai-led-financial-analytical-human-gated",
+  "execution_status": "complete_approved",
+  "task_context": {
+    "context_id": "example-061-complete",
+    "decision_informed": "Передать условно положительное инвестиционное обоснование в анализ риска ключевого драйвера",
+    "decision_owner_role": "Владелец инвестиционного решения",
+    "solution_ref": "solution:fixture",
+    "solution_version": "1.0",
+    "base_scenario_ref": "baseline:fixture-current-state",
+    "perspective": "Организация",
+    "input_refs": [
+      "fixture:approved-investment-budget",
+      "fixture:approved-benefit-model",
+      "fixture:approved-operating-model",
+      "fixture:human-approved-discount-policy"
+    ]
+  },
+  "human_gates": {
+    "specification_approval": {
+      "status": "approved",
+      "approver_role": "Владелец инвестиционного решения",
+      "decision_source": "fixture:decision-specification-approved"
+    },
+    "data_confirmation": {
+      "status": "approved",
+      "approver_role": "Владелец финансовых данных",
+      "decision_source": "fixture:decision-data-confirmed"
+    },
+    "final_review": {
+      "status": "approved",
+      "approver_role": "Владелец инвестиционного решения",
+      "decision_source": "fixture:decision-final-approved"
+    }
+  },
+  "art_189": {
+    "artifact_id": "ART-189",
+    "schema_version": "0.1",
+    "case_id": "IC-FIXTURE-001",
+    "solution_ref": "solution:fixture",
+    "solution_version": "1.0",
+    "decision_owner_role": "Владелец инвестиционного решения",
+    "base_scenario_ref": "baseline:fixture-current-state",
+    "perspective": "Организация",
+    "horizon": "0–3 года",
+    "period_unit": "year",
+    "currency": "RUB",
+    "price_basis": "Фиксированная база цен схемного примера",
+    "inflation_regime": "nominal",
+    "tax_regime": "pre_tax",
+    "discount_policy": {
+      "method": "constant_rate",
+      "rate": 0.1,
+      "source_ref": "fixture:human-approved-discount-policy",
+      "human_approved": true
+    },
+    "metric_policies": [
+      {
+        "metric": "npv",
+        "definition": "Сумма дисконтированных инкрементальных денежных потоков",
+        "decision_rule": "Положительное значение — необходимый, но не достаточный сигнал",
+        "rule_source": "fixture:decision-specification-approved"
+      },
+      {
+        "metric": "roi",
+        "definition": "Чистый недисконтированный денежный эффект / начальные инвестиции",
+        "numerator_definition": "Суммарный инкрементальный денежный эффект за вычетом начальных инвестиций",
+        "denominator_definition": "Абсолютная величина начальных инвестиций",
+        "horizon": "0–3 года",
+        "decision_rule": "Использовать как дополнительный показатель",
+        "rule_source": "fixture:decision-specification-approved"
+      }
+    ],
+    "cash_flow_policies": {
+      "sunk_costs": "exclude_from_decision",
+      "opportunity_costs": "include_when_supported",
+      "cannibalization": "include_when_supported",
+      "working_capital": "include_when_applicable",
+      "terminal_flows": "include_when_applicable",
+      "accounting_items": "include_only_through_confirmed_cash_mechanism"
+    },
+    "sensitivity_plan": [
+      "Изменить драйвер adoption при множителях 0.8/1.0/1.2"
+    ],
+    "deterministic_scenarios": [
+      "downside"
+    ],
+    "nonmonetized_effects_policy": "Хранить отдельно; не монетизировать без измерительной и причинной модели"
+  },
+  "art_190": {
+    "artifact_id": "ART-190",
+    "schema_version": "0.1",
+    "case_id": "IC-FIXTURE-001",
+    "solution_ref": "solution:fixture",
+    "solution_version": "1.0",
+    "currency": "RUB",
+    "period_unit": "year",
+    "cash_flow_rows": [
+      {
+        "row_id": "CF-001",
+        "period": 0,
+        "category": "capital_expenditure",
+        "baseline": 0,
+        "solution": -1000,
+        "incremental_cash_flow": -1000,
+        "cash_or_accounting": "cash",
+        "include_in_cash_model": true,
+        "sunk_cost": false,
+        "source_ref": "fixture:approved-investment-budget",
+        "epistemic_status": "confirmed_contractual_data",
+        "units": "RUB",
+        "formula_or_driver": "Утверждённый начальный бюджет",
+        "discount_factor": 1,
+        "discounted_cash_flow": -1000
+      },
+      {
+        "row_id": "CF-002",
+        "period": 1,
+        "category": "incremental_benefit",
+        "baseline": 0,
+        "solution": 450,
+        "incremental_cash_flow": 450,
+        "cash_or_accounting": "cash",
+        "include_in_cash_model": true,
+        "sunk_cost": false,
+        "source_ref": "fixture:approved-benefit-model",
+        "epistemic_status": "forecast",
+        "units": "RUB",
+        "formula_or_driver": "Прогноз эффекта × adoption",
+        "discount_factor": 0.9090909090909091,
+        "discounted_cash_flow": 409.09090909090907
+      },
+      {
+        "row_id": "CF-003",
+        "period": 1,
+        "category": "incremental_operating_cost",
+        "baseline": 0,
+        "solution": -100,
+        "incremental_cash_flow": -100,
+        "cash_or_accounting": "cash",
+        "include_in_cash_model": true,
+        "sunk_cost": false,
+        "source_ref": "fixture:approved-operating-model",
+        "epistemic_status": "calculated_model",
+        "units": "RUB",
+        "formula_or_driver": "Подтверждённая стоимостная модель",
+        "discount_factor": 0.9090909090909091,
+        "discounted_cash_flow": -90.9090909090909
+      },
+      {
+        "row_id": "CF-004",
+        "period": 2,
+        "category": "incremental_benefit",
+        "baseline": 0,
+        "solution": 550,
+        "incremental_cash_flow": 550,
+        "cash_or_accounting": "cash",
+        "include_in_cash_model": true,
+        "sunk_cost": false,
+        "source_ref": "fixture:approved-benefit-model",
+        "epistemic_status": "forecast",
+        "units": "RUB",
+        "formula_or_driver": "Прогноз эффекта × adoption",
+        "discount_factor": 0.8264462809917354,
+        "discounted_cash_flow": 454.5454545454545
+      },
+      {
+        "row_id": "CF-005",
+        "period": 2,
+        "category": "incremental_operating_cost",
+        "baseline": 0,
+        "solution": -100,
+        "incremental_cash_flow": -100,
+        "cash_or_accounting": "cash",
+        "include_in_cash_model": true,
+        "sunk_cost": false,
+        "source_ref": "fixture:approved-operating-model",
+        "epistemic_status": "calculated_model",
+        "units": "RUB",
+        "formula_or_driver": "Подтверждённая стоимостная модель",
+        "discount_factor": 0.8264462809917354,
+        "discounted_cash_flow": -82.64462809917354
+      },
+      {
+        "row_id": "CF-006",
+        "period": 3,
+        "category": "incremental_benefit",
+        "baseline": 0,
+        "solution": 650,
+        "incremental_cash_flow": 650,
+        "cash_or_accounting": "cash",
+        "include_in_cash_model": true,
+        "sunk_cost": false,
+        "source_ref": "fixture:approved-benefit-model",
+        "epistemic_status": "forecast",
+        "units": "RUB",
+        "formula_or_driver": "Прогноз эффекта × adoption",
+        "discount_factor": 0.7513148009015775,
+        "discounted_cash_flow": 488.3546205860254
+      },
+      {
+        "row_id": "CF-007",
+        "period": 3,
+        "category": "incremental_operating_cost",
+        "baseline": 0,
+        "solution": -100,
+        "incremental_cash_flow": -100,
+        "cash_or_accounting": "cash",
+        "include_in_cash_model": true,
+        "sunk_cost": false,
+        "source_ref": "fixture:approved-operating-model",
+        "epistemic_status": "calculated_model",
+        "units": "RUB",
+        "formula_or_driver": "Подтверждённая стоимостная модель",
+        "discount_factor": 0.7513148009015775,
+        "discounted_cash_flow": -75.13148009015775
+      },
+      {
+        "row_id": "CF-008",
+        "period": 3,
+        "category": "terminal_value",
+        "baseline": 0,
+        "solution": 50,
+        "incremental_cash_flow": 50,
+        "cash_or_accounting": "cash",
+        "include_in_cash_model": true,
+        "sunk_cost": false,
+        "source_ref": "fixture:approved-terminal-value",
+        "epistemic_status": "forecast",
+        "units": "RUB",
+        "formula_or_driver": "Утверждённая завершающая стоимость",
+        "discount_factor": 0.7513148009015775,
+        "discounted_cash_flow": 37.565740045078876
+      }
+    ]
+  },
+  "art_191": {
+    "artifact_id": "ART-191",
+    "schema_version": "0.1",
+    "case_id": "IC-FIXTURE-001",
+    "metrics": [
+      {
+        "metric": "npv",
+        "definition": "Сумма дисконтированных инкрементальных денежных потоков",
+        "formula_or_algorithm": "sum(discounted_cash_flow)",
+        "value": 140.8715251690457,
+        "units": "RUB",
+        "decision_rule": "Положительное значение — необходимый, но не достаточный сигнал",
+        "rule_source": "fixture:decision-specification-approved"
+      },
+      {
+        "metric": "roi",
+        "definition": "Чистый недисконтированный денежный эффект / начальные инвестиции",
+        "formula_or_algorithm": "400 / 1000",
+        "value": 0.4,
+        "units": "ratio",
+        "numerator_definition": "Чистый недисконтированный эффект 400",
+        "denominator_definition": "Начальные инвестиции 1000",
+        "horizon": "0–3 года",
+        "decision_rule": "Дополнительный показатель",
+        "rule_source": "fixture:decision-specification-approved"
+      },
+      {
+        "metric": "payback",
+        "definition": "Первый устойчивый переход накопленного потока через ноль",
+        "formula_or_algorithm": "Линейная интерполяция между периодами 2 и 3",
+        "value": 2.3333333333333335,
+        "units": "year",
+        "decision_rule": "Справочный показатель",
+        "rule_source": "fixture:decision-specification-approved"
+      },
+      {
+        "metric": "discounted_payback",
+        "definition": "Первый устойчивый переход накопленного дисконтированного потока через ноль",
+        "formula_or_algorithm": "Линейная интерполяция между периодами 2 и 3",
+        "value": 2.6875,
+        "units": "year",
+        "decision_rule": "Справочный показатель",
+        "rule_source": "fixture:decision-specification-approved"
+      },
+      {
+        "metric": "irr",
+        "definition": "Ставка, при которой ЧПС равна нулю",
+        "formula_or_algorithm": "Все вещественные положительные корни полинома денежных потоков",
+        "value": 0.171408088183,
+        "units": "rate",
+        "roots": [0.171408088183],
+        "root_count": 1,
+        "decision_rule": "Дополнительный показатель после проверки числа корней",
+        "rule_source": "fixture:decision-specification-approved"
+      }
+    ],
+    "sensitivity": [
+      {"driver_id": "adoption", "multiplier": 0.8, "npv": -129.5266716754322},
+      {"driver_id": "adoption", "multiplier": 1.0, "npv": 140.8715251690457},
+      {"driver_id": "adoption", "multiplier": 1.2, "npv": 411.26972201352345}
+    ],
+    "break_even": [
+      {"driver_id": "adoption", "target_npv": 0, "multiplier": 0.8958043901084238}
+    ],
+    "deterministic_scenarios": [
+      {"scenario_id": "downside", "npv": -224.2674680691211}
+    ],
+    "metric_conflicts": [
+      "Базовый сценарий проходит положительный порог ЧПС, но downside-сценарий имеет отрицательную ЧПС"
+    ],
+    "machine_countercheck": [
+      {
+        "issue_id": "MC-001",
+        "assertion": "Вывод чувствителен к adoption",
+        "status": "confirmed",
+        "basis_refs": ["fixture:calculation-results"]
+      }
+    ]
+  },
+  "art_192": {
+    "artifact_id": "ART-192",
+    "schema_version": "0.1",
+    "case_id": "IC-FIXTURE-001",
+    "solution_ref": "solution:fixture",
+    "solution_version": "1.0",
+    "base_scenario_ref": "baseline:fixture-current-state",
+    "perspective": "Организация",
+    "investment_logic": "По утверждённой схемной модели решение имеет положительную ЧПС, но вывод чувствителен к adoption",
+    "artifact_refs": ["ART-189", "ART-190", "ART-191"],
+    "key_assumptions": [
+      "Денежные эффекты являются схемными прогнозами",
+      "Ставка 10% утверждена только внутри фикстуры"
+    ],
+    "limitations": [
+      "Фикстура не содержит реальных данных и не является инвестиционной рекомендацией"
+    ],
+    "nonmonetized_effects": [],
+    "metric_conflicts": [
+      "Downside-сценарий меняет знак ЧПС"
+    ],
+    "human_interpretation": "Передать ключевой драйвер adoption в отдельный вероятностный анализ; не считать положительную модель доказанным фактом",
+    "routes": [
+      {
+        "atom_id": "062",
+        "reason": "Требуется вероятностная оценка ключевого драйвера adoption"
+      }
+    ],
+    "human_approval": {
+      "status": "approved",
+      "decision_source": "fixture:decision-final-approved"
+    }
+  },
+  "planned_routes": [
+    {
+      "atom_id": "062",
+      "reason": "Требуется вероятностная оценка ключевого драйвера adoption"
+    }
+  ],
+  "limitations": [
+    "Схемный пример не содержит реальных цен, объёмов, налогов или человеческих решений"
+  ],
+  "telemetry": {
+    "cash_flow_rows": 8,
+    "critical_drivers": 1,
+    "machine_counterhypotheses": 1,
+    "human_contract_changes": 0
+  }
+}

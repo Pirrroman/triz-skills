@@ -1,0 +1,14 @@
+interface:
+  display_name: Морфологический анализ
+  short_description: Строит и проверяет конфигурационные пространства
+  default_prompt: Используй $analyze-morphological-spaces, чтобы построить и проверить
+    морфологическое пространство для моей задачи.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

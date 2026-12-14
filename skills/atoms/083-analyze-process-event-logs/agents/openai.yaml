@@ -1,0 +1,14 @@
+interface:
+  display_name: АТОМ‑083 — Анализ процессов по событиям
+  short_description: Восстанавливает процессы по журналам событий
+  default_prompt: Используй $analyze-process-event-logs, чтобы восстановить фактический
+    процесс по журналу событий и подготовить воспроизводимый пакет анализа.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

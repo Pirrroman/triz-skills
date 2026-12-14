@@ -1,0 +1,14 @@
+interface:
+  display_name: PB-003 — Оценка инновационного потенциала
+  short_description: Ведёт оценку инновационного потенциала компании
+  default_prompt: Используй $run-company-innovation-potential-playbook, чтобы оценить
+    инновационный потенциал компании по PB-003.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

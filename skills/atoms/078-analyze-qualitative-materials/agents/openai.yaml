@@ -1,0 +1,14 @@
+interface:
+  display_name: Качественный анализ материалов
+  short_description: Анализирует качественные корпуса по АТОМУ-078
+  default_prompt: Используй $analyze-qualitative-materials, чтобы выполнить прослеживаемый
+    качественный анализ подготовленного корпуса.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

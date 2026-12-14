@@ -1,0 +1,14 @@
+interface:
+  display_name: Корреляционный анализ
+  short_description: Проверяет попарные статистические связи
+  default_prompt: Используй $analyze-pairwise-correlations, чтобы выполнить воспроизводимый
+    корреляционный анализ по АТОМУ-030.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

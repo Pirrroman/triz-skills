@@ -1,0 +1,155 @@
+{
+  "atom_id": "059",
+  "atom_version": "0.1",
+  "execution_context": "ad_hoc",
+  "execution_mode": "human-led-field-ai-supported",
+  "execution_status": "field_collection_pending",
+  "task_context": {
+    "context_id": "TASK-059-DRAFT-1",
+    "dependent_decision": "Решить, нужна ли профильная проверка осуществимости конкретной версии решения",
+    "decision_owner_role": "Владелец продуктового решения",
+    "human_coordinator_role": "Координатор экспертной оценки",
+    "input_refs": [
+      "ad_hoc:hypothesis-1"
+    ],
+    "hypothesis_refs": [
+      "ad_hoc:hypothesis-1"
+    ],
+    "confidentiality_constraints": [
+      "Контактный ключ хранится только человеческим координатором"
+    ],
+    "legal_ethics_constraints": [
+      "До приглашения требуется человеческое подтверждение согласия и допустимого способа фиксации"
+    ]
+  },
+  "human_gates": {
+    "pre_field_approval": {
+      "status": "approved",
+      "approver_role": "Владелец продуктового решения",
+      "decision_source": "ad_hoc:approval-1"
+    },
+    "field_execution": {
+      "status": "pending",
+      "conducted_by_human": false,
+      "evidence_ref": null
+    },
+    "final_review": {
+      "status": "pending",
+      "approver_role": "Владелец продуктового решения",
+      "decision_source": null
+    }
+  },
+  "art_181": {
+    "artifact_id": "ART-181",
+    "schema_version": "0.1",
+    "assessment_id": "ASSESS-059-1",
+    "task_ref": "TASK-059-DRAFT-1",
+    "dependent_decision": "Решить, нужна ли профильная проверка осуществимости конкретной версии решения",
+    "evaluated_hypothesis_refs": [
+      "ad_hoc:hypothesis-1"
+    ],
+    "purpose": "Получить независимое экспертное суждение о технической правдоподобности предпосылки",
+    "scope_boundary": "Результат не является фактической оценкой осуществимости и не заменяет АТОМ-060",
+    "expertise_requirements": [
+      {
+        "expertise_area_id": "EXP-TECH-1",
+        "area": "Практическая реализация сопоставимых технических систем",
+        "inclusion_criteria": [
+          "Участие минимум в одном сопоставимом проекте с известной ролью"
+        ],
+        "exclusion_criteria": [
+          "Нет опыта с сопоставимым масштабом или контекстом"
+        ],
+        "required_perspectives": [
+          "разработка",
+          "эксплуатация"
+        ]
+      }
+    ],
+    "panel_design": {
+      "candidate_pool_owner": "Человеческий координатор",
+      "selection_rule": "Покрытие релевантной компетенции и видимые зависимости",
+      "conflict_policy": "Конфликт раскрывается и учитывается; исключение не автоматическое",
+      "dependency_types": [
+        "общая организация",
+        "общий источник",
+        "совместная работа",
+        "отношение руководитель-подчинённый"
+      ],
+      "contact_key_storage": "human_coordinator_separate"
+    },
+    "procedure_mode": "independent_only",
+    "information_package": {
+      "facts": [
+        {
+          "statement": "Определена конкретная версия механизма",
+          "source_ref": "ad_hoc:solution-version-1"
+        }
+      ],
+      "models_or_estimates": [],
+      "hypotheses": [
+        {
+          "statement": "Механизм технически правдоподобен в заданном контексте",
+          "hypothesis_ref": "ad_hoc:hypothesis-1"
+        }
+      ],
+      "desired_decision": "Решить, передавать ли версию в АТОМ-060",
+      "presentation_rule": "Одинаковый материал всем участникам; желательный ответ не сообщается"
+    },
+    "questions": [
+      {
+        "question_id": "Q-1",
+        "question_version": "1",
+        "hypothesis_refs": [
+          "ad_hoc:hypothesis-1"
+        ],
+        "expertise_area_ids": [
+          "EXP-TECH-1"
+        ],
+        "wording": "Насколько технически правдоподобно достижение указанного поведения этой версией механизма в заданных условиях?",
+        "response_type": "ordinal",
+        "unit_or_scale": "1 — крайне неправдоподобно; 3 — неопределённо; 5 — крайне правдоподобно",
+        "time_horizon": "В пределах заявленного цикла реализации",
+        "allow_dont_know": true,
+        "uncertainty_collection": "Словесное описание ключевой неизвестности",
+        "rationale_required": true,
+        "randomization_or_order_rule": "Один вопрос; неприменимо"
+      }
+    ],
+    "aggregation_plan": [
+      {
+        "question_id": "Q-1",
+        "primary_method": "ordinal_distribution_with_median",
+        "weighting": "equal",
+        "calibration_ref": null,
+        "missing_policy": "Не включать dont_know/outside_competence/missing в знаменатель валидных ответов; показывать отдельно",
+        "outlier_policy": "Не удалять автоматически; проверить и показать чувствительность",
+        "sensitivity_tests": [
+          "leave_one_expert_out",
+          "leave_one_dependency_cluster_out"
+        ]
+      }
+    ],
+    "change_control": "После первого содержательного ответа изменение вопроса создаёт новую версию; несовместимые версии не агрегируются",
+    "human_communication_script": "Координатор выдаёт одинаковый материал, получает согласие и не показывает чужие ответы до фиксации первой оценки",
+    "human_approval": {
+      "status": "approved",
+      "approver_role": "Владелец продуктового решения",
+      "decision_source": "ad_hoc:approval-1"
+    }
+  },
+  "art_182": null,
+  "art_183": null,
+  "art_184": null,
+  "planned_routes": [
+    {
+      "target_atom": "060",
+      "reason": "Экспертное суждение является дополнительным входом будущей оценки осуществимости",
+      "handoff_question": "Какие критерии осуществимости требуют прямого расчёта или проверки?"
+    }
+  ],
+  "limitations": [
+    "Фактические экспертные ответы ещё не получены",
+    "Пакет содержит только утверждённую спецификацию АРТ-181"
+  ]
+}

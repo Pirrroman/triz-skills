@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ-061: инвестиционное обоснование'
+  short_description: Строит финансовую модель и инвестиционный пакет
+  default_prompt: Используй $build-investment-case, чтобы построить воспроизводимое
+    инвестиционное обоснование конкретной версии решения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

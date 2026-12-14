@@ -1,0 +1,14 @@
+interface:
+  display_name: Синектика — поиск аналогий
+  short_description: Синектический поиск решений по АТОМУ‑056
+  default_prompt: Используй $apply-synectics, чтобы провести синектический поиск и
+    вернуть аналогии в конкретные механизмы решения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

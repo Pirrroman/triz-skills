@@ -1,0 +1,14 @@
+interface:
+  display_name: Декомпозиция проблемы
+  short_description: Строит карту проблемы и ветвей проверки
+  default_prompt: Используй $decompose-problems, чтобы разложить сложную проблему
+    на проверяемые ветви.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

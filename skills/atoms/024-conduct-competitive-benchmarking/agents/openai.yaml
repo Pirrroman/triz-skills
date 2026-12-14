@@ -1,0 +1,14 @@
+interface:
+  display_name: Конкурентный бенчмаркинг
+  short_description: Сравнивает продукт с прямыми конкурентами
+  default_prompt: Используй $conduct-competitive-benchmarking, чтобы провести доказательный
+    конкурентный бенчмаркинг и выпустить АРТ-013/014.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

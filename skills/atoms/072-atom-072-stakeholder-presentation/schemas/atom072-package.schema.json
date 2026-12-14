@@ -1,0 +1,515 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/skills/atom-072-stakeholder-presentation/atom072-package.schema.json",
+  "title": "Пакет артефактов АТОМ-072",
+  "description": "Машиночитаемый контейнер АРТ-269–274 для подготовки презентации заинтересованным сторонам.",
+  "type": "object",
+  "required": [
+    "package_meta",
+    "inputs",
+    "source_claims",
+    "ART-269",
+    "ART-270",
+    "ART-271",
+    "ART-272"
+  ],
+  "properties": {
+    "package_meta": {
+      "type": "object",
+      "required": ["atom_id", "skill_version", "source_system_version", "state", "date_cutoff"],
+      "properties": {
+        "atom_id": {"const": "072"},
+        "skill_version": {"type": "string", "minLength": 1},
+        "source_system_version": {"const": "1.14"},
+        "atom_card_version": {"const": "0.2"},
+        "state": {
+          "enum": [
+            "draft",
+            "blocked",
+            "awaiting-human-approval",
+            "approved",
+            "approved-with-conditions",
+            "not-approved",
+            "handed-off"
+          ]
+        },
+        "date_cutoff": {"type": "string", "minLength": 1},
+        "created_at": {"type": "string"},
+        "updated_at": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "inputs": {
+      "type": "object",
+      "required": ["ART-257", "ART-254", "human_context"],
+      "properties": {
+        "ART-257": {"$ref": "#/$defs/artifactReference"},
+        "ART-254": {"$ref": "#/$defs/artifactReference"},
+        "conditional_artifacts": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/artifactReference"}
+        },
+        "human_context": {
+          "type": "object",
+          "required": [
+            "format",
+            "duration_minutes",
+            "language",
+            "confidentiality",
+            "mandatory_topics",
+            "approver"
+          ],
+          "properties": {
+            "format": {"type": "string", "minLength": 1},
+            "channel": {"type": "string"},
+            "duration_minutes": {"type": "number", "exclusiveMinimum": 0},
+            "questions_minutes": {"type": "number", "minimum": 0},
+            "language": {"type": "string", "minLength": 1},
+            "brand_template": {"type": ["string", "null"]},
+            "slide_cap": {"type": ["integer", "null"], "minimum": 1},
+            "confidentiality": {"type": "string", "minLength": 1},
+            "mandatory_topics": {"type": "array", "items": {"type": "string"}},
+            "approver": {"type": "string", "minLength": 1},
+            "presentation_owner": {"type": ["string", "null"]}
+          },
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "source_claims": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/sourceClaim"}
+    },
+    "ART-269": {"$ref": "#/$defs/art269"},
+    "ART-270": {"$ref": "#/$defs/art270"},
+    "ART-271": {"$ref": "#/$defs/art271"},
+    "ART-272": {"$ref": "#/$defs/art272"},
+    "ART-273": {
+      "oneOf": [
+        {"type": "null"},
+        {"$ref": "#/$defs/art273"}
+      ]
+    },
+    "human_approval": {
+      "oneOf": [
+        {"type": "null"},
+        {"$ref": "#/$defs/humanApproval"}
+      ]
+    },
+    "ART-274": {
+      "oneOf": [
+        {"type": "null"},
+        {"$ref": "#/$defs/art274"}
+      ]
+    },
+    "routing": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["target_atom", "reason"],
+        "properties": {
+          "target_atom": {"type": "string"},
+          "reason": {"type": "string", "minLength": 1},
+          "status": {"type": "string"},
+          "request": {"type": "string"}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "artifactReference": {
+      "type": "object",
+      "required": ["artifact_id", "version"],
+      "properties": {
+        "artifact_id": {"type": "string", "pattern": "^АРТ-[0-9]{3}$"},
+        "version": {"type": "string", "minLength": 1},
+        "date_cutoff": {"type": "string"},
+        "title": {"type": "string"},
+        "uri": {"type": ["string", "null"]},
+        "human_approved": {"type": ["boolean", "null"]}
+      },
+      "additionalProperties": true
+    },
+    "sourceClaim": {
+      "type": "object",
+      "required": [
+        "claim_id",
+        "statement",
+        "epistemic_status",
+        "evidence_refs",
+        "counterevidence_refs",
+        "material_caveat_ids"
+      ],
+      "properties": {
+        "claim_id": {"type": "string", "minLength": 1},
+        "source_artifact": {"type": "string"},
+        "source_version": {"type": "string"},
+        "statement": {"type": "string", "minLength": 1},
+        "epistemic_status": {"type": "string", "minLength": 1},
+        "evidence_refs": {"type": "array", "items": {"type": "string"}},
+        "counterevidence_refs": {"type": "array", "items": {"type": "string"}},
+        "material_caveat_ids": {"type": "array", "items": {"type": "string"}},
+        "numeric_context": {
+          "type": ["object", "null"],
+          "properties": {
+            "unit": {"type": "string"},
+            "period": {"type": "string"},
+            "population_or_context": {"type": "string"},
+            "denominator_or_baseline": {"type": "string"},
+            "uncertainty": {"type": "string"}
+          },
+          "additionalProperties": true
+        },
+        "disclosure": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "audience": {
+      "type": "object",
+      "required": [
+        "audience_id",
+        "name",
+        "source",
+        "decision_role",
+        "expected_action",
+        "confirmed_powers",
+        "known_context",
+        "confirmed_questions",
+        "disclosure_rules",
+        "human_confirmed"
+      ],
+      "properties": {
+        "audience_id": {"type": "string", "minLength": 1},
+        "name": {"type": "string", "minLength": 1},
+        "aggregation_level": {"type": "string"},
+        "source": {"type": "string", "minLength": 1},
+        "decision_role": {"type": "string", "minLength": 1},
+        "expected_action": {"type": "string", "minLength": 1},
+        "confirmed_powers": {"type": "string"},
+        "known_context": {"type": "string"},
+        "unknown_context": {"type": "string"},
+        "confirmed_questions": {"type": "array", "items": {"type": "string"}},
+        "disclosure_rules": {"type": "string", "minLength": 1},
+        "mandatory_topics": {"type": "array", "items": {"type": "string"}},
+        "presentation_owner": {"type": ["string", "null"]},
+        "variant_approver": {"type": "string"},
+        "human_confirmed": {"type": "boolean"}
+      },
+      "additionalProperties": true
+    },
+    "art269": {
+      "type": "object",
+      "required": ["artifact_id", "version", "communication_goal", "adaptation_rule", "audiences"],
+      "properties": {
+        "artifact_id": {"const": "АРТ-269"},
+        "version": {"type": "string", "minLength": 1},
+        "communication_goal": {"type": "string", "minLength": 1},
+        "adaptation_rule": {"type": "string", "minLength": 1},
+        "materiality_rule": {"type": "string"},
+        "visual_accessibility_requirements": {"type": "array", "items": {"type": "string"}},
+        "audiences": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/audience"}},
+        "human_approver": {"type": "string"},
+        "status": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "art270Row": {
+      "type": "object",
+      "required": [
+        "row_id",
+        "audience_id",
+        "decision_question",
+        "expected_action",
+        "source_claim_id",
+        "source_statement",
+        "audience_statement",
+        "source_epistemic_status",
+        "presentation_epistemic_status",
+        "evidence_refs",
+        "counterevidence_refs",
+        "material_caveat_ids",
+        "audience_relevance",
+        "detail_level",
+        "representation_type",
+        "included_in_main_variant"
+      ],
+      "properties": {
+        "row_id": {"type": "string", "minLength": 1},
+        "audience_id": {"type": "string", "minLength": 1},
+        "audience_source": {"type": "string"},
+        "decision_question": {"type": "string", "minLength": 1},
+        "expected_action": {"type": "string", "minLength": 1},
+        "source_claim_id": {"type": "string", "minLength": 1},
+        "source_statement": {"type": "string", "minLength": 1},
+        "audience_statement": {"type": "string", "minLength": 1},
+        "source_epistemic_status": {"type": "string", "minLength": 1},
+        "presentation_epistemic_status": {"type": "string", "minLength": 1},
+        "evidence_refs": {"type": "array", "items": {"type": "string"}},
+        "counterevidence_refs": {"type": "array", "items": {"type": "string"}},
+        "material_caveat_ids": {"type": "array", "items": {"type": "string"}},
+        "audience_relevance": {"type": "string", "minLength": 1},
+        "detail_level": {"enum": ["ориентация", "рабочее владение", "глубокая экспертиза"]},
+        "representation_type": {"enum": ["число", "таблица", "график", "схема", "пример", "текст"]},
+        "numeric_context": {"type": ["object", "null"]},
+        "disclosure_restriction": {"type": "string"},
+        "anticipated_question": {"type": "string"},
+        "reserve_material": {"type": "string"},
+        "human_review_status": {"type": "string"},
+        "included_in_main_variant": {"type": "boolean"},
+        "exclusion_reason": {"type": ["string", "null"]}
+      },
+      "additionalProperties": true
+    },
+    "art270": {
+      "type": "object",
+      "required": ["artifact_id", "version", "rows", "excluded_material"],
+      "properties": {
+        "artifact_id": {"const": "АРТ-270"},
+        "version": {"type": "string", "minLength": 1},
+        "rows": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/art270Row"}},
+        "excluded_material": {"type": "array", "items": {"type": "object"}},
+        "status": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "slide": {
+      "type": "object",
+      "required": [
+        "slide_id",
+        "kind",
+        "purpose",
+        "assertion_title",
+        "art270_row_ids",
+        "supporting_evidence_refs",
+        "representation_type",
+        "material_caveat_ids",
+        "transition",
+        "estimated_minutes"
+      ],
+      "properties": {
+        "slide_id": {"type": "string", "minLength": 1},
+        "kind": {"enum": ["основной", "резервный", "приложение"]},
+        "purpose": {"type": "string", "minLength": 1},
+        "assertion_title": {"type": "string", "minLength": 1},
+        "art270_row_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "supporting_evidence_refs": {"type": "array", "items": {"type": "string"}},
+        "representation_type": {"enum": ["число", "таблица", "график", "схема", "пример", "текст"]},
+        "material_caveat_ids": {"type": "array", "items": {"type": "string"}},
+        "anticipated_question": {"type": "string"},
+        "reserve_slide_id": {"type": ["string", "null"]},
+        "transition": {"type": "string"},
+        "speaker_notes": {"type": "string"},
+        "estimated_minutes": {"type": "number", "exclusiveMinimum": 0},
+        "disclosure": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "storyVariant": {
+      "type": "object",
+      "required": ["variant_id", "audience_id", "expected_decision", "time_budget_minutes", "main_request", "slides"],
+      "properties": {
+        "variant_id": {"type": "string", "minLength": 1},
+        "audience_id": {"type": "string", "minLength": 1},
+        "expected_decision": {"type": "string", "minLength": 1},
+        "time_budget_minutes": {"type": "number", "exclusiveMinimum": 0},
+        "main_request": {"type": "string", "minLength": 1},
+        "slides": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/slide"}},
+        "qa_plan": {"type": "array", "items": {"type": "string"}},
+        "human_review_status": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "art271": {
+      "type": "object",
+      "required": ["artifact_id", "version", "variants"],
+      "properties": {
+        "artifact_id": {"const": "АРТ-271"},
+        "version": {"type": "string", "minLength": 1},
+        "source_art269_version": {"type": "string"},
+        "source_art270_version": {"type": "string"},
+        "variants": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/storyVariant"}},
+        "status": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "slideSpec": {
+      "type": "object",
+      "required": [
+        "slide_id",
+        "purpose",
+        "assertion_title",
+        "required_content",
+        "art270_row_ids",
+        "source_refs",
+        "visual_specification",
+        "labels_units_periods_sources",
+        "material_caveat_ids",
+        "readiness_criterion"
+      ],
+      "properties": {
+        "slide_id": {"type": "string", "minLength": 1},
+        "purpose": {"type": "string", "minLength": 1},
+        "assertion_title": {"type": "string", "minLength": 1},
+        "required_content": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "art270_row_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "source_refs": {"type": "array", "items": {"type": "string"}},
+        "visual_specification": {"type": "string", "minLength": 1},
+        "labels_units_periods_sources": {"type": "array", "items": {"type": "string"}},
+        "material_caveat_ids": {"type": "array", "items": {"type": "string"}},
+        "speaker_notes": {"type": "string"},
+        "disclosure": {"type": "string"},
+        "reserve_or_appendix": {"type": ["string", "null"]},
+        "readiness_criterion": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": true
+    },
+    "briefVariant": {
+      "type": "object",
+      "required": ["variant_id", "audience_id", "file_format", "time_budget_minutes", "slide_specs"],
+      "properties": {
+        "variant_id": {"type": "string", "minLength": 1},
+        "audience_id": {"type": "string", "minLength": 1},
+        "file_format": {"type": "string", "minLength": 1},
+        "aspect_ratio": {"type": ["string", "null"]},
+        "time_budget_minutes": {"type": "number", "exclusiveMinimum": 0},
+        "target_slide_count": {"type": ["integer", "null"], "minimum": 1},
+        "brand_template": {"type": ["string", "null"]},
+        "accessibility_requirements": {"type": "array", "items": {"type": "string"}},
+        "general_source_rules": {"type": "array", "items": {"type": "string"}},
+        "confidentiality_rules": {"type": "array", "items": {"type": "string"}},
+        "forbidden_materials": {"type": "array", "items": {"type": "string"}},
+        "prototype_acceptance_criteria": {"type": "array", "items": {"type": "string"}},
+        "human_approver": {"type": "string"},
+        "slide_specs": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/slideSpec"}}
+      },
+      "additionalProperties": true
+    },
+    "art272": {
+      "type": "object",
+      "required": ["artifact_id", "version", "variants"],
+      "properties": {
+        "artifact_id": {"const": "АРТ-272"},
+        "version": {"type": "string", "minLength": 1},
+        "source_art269_version": {"type": "string"},
+        "source_art270_version": {"type": "string"},
+        "source_art271_version": {"type": "string"},
+        "variants": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/briefVariant"}},
+        "status": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "art273": {
+      "type": "object",
+      "required": [
+        "artifact_id",
+        "version",
+        "source_art272_version",
+        "audience_id",
+        "variant_id",
+        "status",
+        "slide_ids",
+        "machine_qa"
+      ],
+      "properties": {
+        "artifact_id": {"const": "АРТ-273"},
+        "version": {"type": "string", "minLength": 1},
+        "source_art272_version": {"type": "string", "minLength": 1},
+        "audience_id": {"type": "string", "minLength": 1},
+        "variant_id": {"type": "string", "minLength": 1},
+        "template_id": {"type": ["string", "null"]},
+        "generator": {"type": "string"},
+        "editable_file": {"type": ["string", "null"]},
+        "control_render": {"type": ["string", "null"]},
+        "status": {"const": "машинный прототип — не утверждено"},
+        "slide_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "generated_or_reformatted_elements": {"type": "array", "items": {"type": "string"}},
+        "warnings": {"type": "array", "items": {"type": "string"}},
+        "machine_qa": {
+          "type": "object",
+          "required": ["overflow", "cropping", "readability", "sources_units_caveats", "sensitive_content"],
+          "properties": {
+            "overflow": {"type": "string"},
+            "cropping": {"type": "string"},
+            "readability": {"type": "string"},
+            "sources_units_caveats": {"type": "string"},
+            "sensitive_content": {"type": "string"}
+          },
+          "additionalProperties": true
+        },
+        "iteration_log": {"type": "array", "items": {"type": "object"}}
+      },
+      "additionalProperties": true
+    },
+    "humanApproval": {
+      "type": "object",
+      "required": ["decision", "approved_by", "decision_date", "basis", "distribution_restrictions"],
+      "properties": {
+        "decision": {"enum": ["можно передавать", "можно с условиями", "не передавать"]},
+        "approved_by": {"type": "string", "minLength": 1},
+        "decision_date": {"type": "string", "minLength": 1},
+        "basis": {"type": "string", "minLength": 1},
+        "conditions": {"type": "array", "items": {"type": "string"}},
+        "distribution_restrictions": {"type": "array", "items": {"type": "string"}},
+        "presentation_owner": {"type": "string"},
+        "open_questions": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "art274": {
+      "type": "object",
+      "required": [
+        "artifact_id",
+        "version",
+        "source_art257_version",
+        "source_art254_version",
+        "audience_ids",
+        "decision_questions",
+        "art269_version",
+        "art270_version",
+        "art271_version",
+        "art272_version",
+        "approved_messages",
+        "mandatory_caveat_ids",
+        "distribution_restrictions",
+        "presentation_owner",
+        "date_cutoff",
+        "open_questions",
+        "transfer_decision",
+        "approved_by",
+        "approval_date"
+      ],
+      "properties": {
+        "artifact_id": {"const": "АРТ-274"},
+        "version": {"type": "string", "minLength": 1},
+        "source_art257_version": {"type": "string", "minLength": 1},
+        "source_art254_version": {"type": "string", "minLength": 1},
+        "audience_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "decision_questions": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "art269_version": {"type": "string", "minLength": 1},
+        "art270_version": {"type": "string", "minLength": 1},
+        "art271_version": {"type": "string", "minLength": 1},
+        "art272_version": {"type": "string", "minLength": 1},
+        "art273_version": {"type": ["string", "null"]},
+        "final_file": {"type": ["string", "null"]},
+        "approved_messages": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+        "mandatory_caveat_ids": {"type": "array", "items": {"type": "string"}},
+        "distribution_restrictions": {"type": "array", "items": {"type": "string"}},
+        "presentation_owner": {"type": "string", "minLength": 1},
+        "date_cutoff": {"type": "string", "minLength": 1},
+        "appendices": {"type": "array", "items": {"type": "string"}},
+        "open_questions": {"type": "array", "items": {"type": "string"}},
+        "transfer_decision": {"enum": ["можно передавать", "можно с условиями", "не передавать"]},
+        "conditions": {"type": "array", "items": {"type": "string"}},
+        "basis": {"type": "string"},
+        "approved_by": {"type": "string", "minLength": 1},
+        "approval_date": {"type": "string", "minLength": 1},
+        "next_channel": {"type": "string"}
+      },
+      "additionalProperties": true
+    }
+  }
+}

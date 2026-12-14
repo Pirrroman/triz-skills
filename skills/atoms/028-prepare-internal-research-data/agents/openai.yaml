@@ -1,0 +1,14 @@
+interface:
+  display_name: Подготовка внутренних данных
+  short_description: Готовит внутренние данные к исследованию
+  default_prompt: Используй $prepare-internal-research-data, чтобы подготовить внутренние
+    данные компании для исследования по АТОМУ-028.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

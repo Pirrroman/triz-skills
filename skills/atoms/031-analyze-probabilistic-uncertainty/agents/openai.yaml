@@ -1,0 +1,14 @@
+interface:
+  display_name: Вероятностный анализ
+  short_description: Распространяет неопределённость через модель
+  default_prompt: Используй $analyze-probabilistic-uncertainty, чтобы выполнить вероятностный
+    анализ заданной модели.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

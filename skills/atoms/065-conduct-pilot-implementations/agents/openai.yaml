@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ‑065: Пилотное внедрение'
+  short_description: Реальный пилот, отклонения и ворота масштаба
+  default_prompt: Используй $conduct-pilot-implementations, чтобы спроектировать,
+    провести и разобрать ограниченное пилотное внедрение решения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

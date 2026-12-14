@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ-074: организационные изменения'
+  short_description: Планирует и сопровождает принятие изменений
+  default_prompt: Используй $manage-organizational-change, чтобы подготовить и проверить
+    программу организационных изменений для этого решения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ‑084: анализ текстовых массивов'
+  short_description: Вычислительно анализирует большие текстовые корпуса
+  default_prompt: Используй $analyze-text-corpora, чтобы воспроизводимо проанализировать
+    текстовый корпус и собрать пакет АТОМ‑084.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

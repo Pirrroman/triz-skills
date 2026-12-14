@@ -1,0 +1,14 @@
+interface:
+  display_name: Разведочный анализ данных
+  short_description: Профилирует данные без ложных выводов
+  default_prompt: Используй $explore-structured-data, чтобы воспроизводимо описать
+    и исследовать мой структурированный набор данных.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

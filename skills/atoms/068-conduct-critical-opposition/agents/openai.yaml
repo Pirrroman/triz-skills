@@ -1,0 +1,14 @@
+interface:
+  display_name: АТОМ-068 — Критическое оппонирование
+  short_description: Ищет слабые места решения через человеческую сессию
+  default_prompt: Используй $conduct-critical-opposition, чтобы подготовить и провести
+    критическое оппонирование этой версии решения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

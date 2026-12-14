@@ -1,0 +1,14 @@
+interface:
+  display_name: Полевое наблюдение
+  short_description: Полевое наблюдение по АТОМУ-019
+  default_prompt: Используй $conduct-field-observations, чтобы спроектировать полевое
+    наблюдение и подготовить пакет для человеческого проведения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

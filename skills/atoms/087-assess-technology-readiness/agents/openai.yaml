@@ -1,0 +1,14 @@
+interface:
+  display_name: Оценка технологической готовности TRL
+  short_description: Доказательная оценка зрелости технологий
+  default_prompt: Используй $assess-technology-readiness, чтобы определить подтверждённый
+    TRL технологии и пробелы до следующего уровня.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

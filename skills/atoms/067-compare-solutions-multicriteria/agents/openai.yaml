@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ-067: Многокритериальный выбор'
+  short_description: Сравнивает альтернативы по нескольким критериям
+  default_prompt: Используй $compare-solutions-multicriteria, чтобы сравнить версии
+    решений по нескольким критериям и проверить устойчивость выбора.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

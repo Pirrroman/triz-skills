@@ -1,0 +1,14 @@
+interface:
+  display_name: Имитационное моделирование АТОМ-032
+  short_description: Строит и проверяет имитационные песочницы
+  default_prompt: Используй $build-simulation-sandboxes, чтобы спроектировать, реализовать
+    и проверить имитационную песочницу моей системы.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

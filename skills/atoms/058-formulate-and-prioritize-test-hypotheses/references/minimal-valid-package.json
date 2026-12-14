@@ -1,0 +1,176 @@
+{
+  "atom_id": "058",
+  "atom_version": "0.1",
+  "execution_context": "ad_hoc",
+  "execution_mode": "AI-led-hybrid",
+  "execution_status": "draft_pending_human_gate",
+  "task_context": {
+    "context_id": "TASK-058-1",
+    "playbook_id": null,
+    "dependent_decision": "Решить, переходить ли к оценке осуществимости конкретного механизма",
+    "decision_owner": "Владелец продуктового решения",
+    "idea_refs": ["ad_hoc:idea-1"],
+    "input_refs": ["ad_hoc:idea-1", "ad_hoc:metric-1"],
+    "known_facts": ["Определена конкретная версия механизма"],
+    "assumptions": ["Механизм достижим в заданных условиях"],
+    "constraints": ["Не делать вывод о фактической осуществимости внутри АТОМА-058"],
+    "test_budget": {
+      "time": "До двух недель на последующую проверку",
+      "cost": "Не задано",
+      "availability": "Доступен технический анализ"
+    }
+  },
+  "art_178": {
+    "artifact_id": "ART-178",
+    "schema_version": "0.1",
+    "portfolio_id": "PORT-058-1",
+    "hypotheses": [
+      {
+        "hypothesis_id": "H-1",
+        "hypothesis_version": "1",
+        "source_refs": ["ad_hoc:idea-1"],
+        "idea_refs": ["ad_hoc:idea-1"],
+        "primary_type": "technical",
+        "secondary_types": [],
+        "statement": "Конкретный механизм достигает требуемого наблюдаемого поведения в заданных условиях",
+        "subject_or_system": "Версия механизма idea-1",
+        "context_conditions": ["Заданные нормальные условия"],
+        "condition_intervention_or_property": "Механизм исполняется с доступными компонентами",
+        "observable_outcome": "Наблюдается поведение, определённое измерительным контрактом",
+        "time_window": "В пределах цикла последующей проверки",
+        "comparison_or_threshold": "Порог задан в ad_hoc:metric-1",
+        "measurement_contract": {
+          "status": "linked",
+          "refs": ["ad_hoc:metric-1"],
+          "gap_description": null,
+          "gap_route_atom": null,
+          "not_applicable_reason": null
+        },
+        "existing_evidence": [
+          {
+            "ref": "ad_hoc:idea-1",
+            "epistemic_status": "idea",
+            "note": "Описание механизма не является результатом проверки"
+          }
+        ],
+        "uncertainty": {
+          "class": "high",
+          "rationale": "Фактическая осуществимость ещё не оценена",
+          "numeric_estimate": null
+        },
+        "outcome_interpretation": {
+          "support_observation": "Профильная проверка показывает достижение указанного поведения в заданных границах",
+          "contradiction_observation": "Профильная проверка показывает существенный разрыв относительно измерительного контракта",
+          "insufficient_data_condition": "Версия, данные или измерение не позволяют интерпретировать результат",
+          "decision_if_support": "Продолжить профильную проверку и развитие версии",
+          "decision_if_contradiction": "Изменить механизм или остановить эту версию",
+          "decision_if_insufficient": "Устранить пробел и повторно квалифицировать проверку"
+        },
+        "alternative_explanations": [],
+        "alternatives_not_applicable_reason": "Техническая пороговая гипотеза без заявленного причинного механизма",
+        "dependent_decision_ref": "TASK-058-1",
+        "decision_owner": "Владелец продуктового решения",
+        "dependencies": [],
+        "proposed_route": {
+          "target_atom": "060",
+          "reason": "Центральный вопрос относится к осуществимости конкретной версии",
+          "handoff_question": "Достижим ли механизм в заданных технических и ресурсных условиях?",
+          "required_inputs_or_gaps": [],
+          "anticipated_followup_atoms": []
+        },
+        "constraints": ["Не считать описание идеи доказательством"],
+        "status": "prioritized",
+        "provenance": {
+          "extracted_by": "AI",
+          "human_contribution": "Ожидается утверждение критичности и очереди"
+        }
+      }
+    ]
+  },
+  "art_179": {
+    "artifact_id": "ART-179",
+    "schema_version": "0.1",
+    "portfolio_id": "PORT-058-1",
+    "dependencies": [],
+    "priority_entries": [
+      {
+        "hypothesis_id": "H-1",
+        "criticality": "Разрыв способен остановить выбранную версию",
+        "error_cost": "Продолжение без ответа создаёт риск бесполезных вложений",
+        "uncertainty": "Высокая: профильной оценки ещё нет",
+        "unlocking": "Ответ разблокирует дальнейшее развитие версии",
+        "information_value": "Результат способен изменить действие",
+        "test_cost": "Не установлено",
+        "test_time": "До двух недель по доступному ограничению",
+        "accessibility": "Доступен маршрут 060",
+        "hard_gate": {
+          "applies": false,
+          "type": null,
+          "reason": "Жёсткий ворот не заявлен"
+        },
+        "redundancy": "Дублирующая проверка не выявлена",
+        "ai_proposed_class": "blocking",
+        "human_approved_class": null,
+        "human_rationale": null,
+        "formal_voi": {
+          "used": false,
+          "reason": "Не заданы вероятности, полезности и стоимость информации"
+        }
+      }
+    ],
+    "test_bundles": [],
+    "final_order": ["H-1"]
+  },
+  "art_180": {
+    "artifact_id": "ART-180",
+    "schema_version": "0.1",
+    "portfolio_id": "PORT-058-1",
+    "dependent_decision": "Решить, переходить ли к развитию конкретного механизма",
+    "summary": "Сформирована одна блокирующая техническая гипотеза для передачи в 060",
+    "art_178_ref": "ART-178:PORT-058-1",
+    "art_179_ref": "ART-179:PORT-058-1",
+    "blocking_hypothesis_ids": ["H-1"],
+    "high_priority_hypothesis_ids": [],
+    "deferred_hypotheses": [],
+    "measurement_gaps": [],
+    "hard_gates": [],
+    "routes": [
+      {
+        "hypothesis_id": "H-1",
+        "target_atom": "060",
+        "reason": "Нужна профильная оценка осуществимости",
+        "handoff_question": "Достижим ли механизм в заданных условиях?",
+        "required_inputs_or_gaps": [],
+        "anticipated_followup_atoms": []
+      }
+    ],
+    "source_status_updates": [
+      {
+        "source_ref": "ad_hoc:idea-1",
+        "status": "linked-to-validation-portfolio"
+      }
+    ],
+    "human_approval": {
+      "required": true,
+      "status": "pending",
+      "decision_owner": "Владелец продуктового решения",
+      "decision_source": null,
+      "approved_order": [],
+      "rationale": "Ожидается подтверждение блокирующей критичности"
+    },
+    "stop_reason": "Приоритетный портфель интерпретируем и готов к human gate",
+    "limitations": ["Фактическая осуществимость не проверялась"],
+    "epistemic_disclaimer": "АРТ-178–180 содержат непроверенные гипотезы и порядок получения информации; это не доказательство качества или осуществимости решения."
+  },
+  "routes": [
+    {
+      "hypothesis_id": "H-1",
+      "target_atom": "060",
+      "reason": "Нужна профильная оценка осуществимости",
+      "handoff_question": "Достижим ли механизм в заданных условиях?",
+      "required_inputs_or_gaps": [],
+      "anticipated_followup_atoms": []
+    }
+  ],
+  "limitations": ["Финальная очередь ожидает утверждения владельца решения"]
+}

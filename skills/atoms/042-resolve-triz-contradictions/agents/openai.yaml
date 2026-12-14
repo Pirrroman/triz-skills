@@ -1,0 +1,14 @@
+interface:
+  display_name: Разрешение противоречий ТРИЗ
+  short_description: Формализует противоречия и создаёт концепции
+  default_prompt: Используй $resolve-triz-contradictions, чтобы формализовать противоречие
+    в моей задаче и получить прослеживаемые концепции решения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

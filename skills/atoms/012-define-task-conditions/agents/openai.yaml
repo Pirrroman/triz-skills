@@ -1,0 +1,14 @@
+interface:
+  display_name: Формулировка условий задачи
+  short_description: Ограничения, допущения и границы задачи
+  default_prompt: Используй $define-task-conditions, чтобы сформировать и проверить
+    контракт условий для моей задачи.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

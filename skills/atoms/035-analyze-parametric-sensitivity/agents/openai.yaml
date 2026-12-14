@@ -1,0 +1,14 @@
+interface:
+  display_name: Анализ чувствительности
+  short_description: Анализирует влияние параметров модели
+  default_prompt: Используй $analyze-parametric-sensitivity, чтобы определить влияние
+    параметров на выбранные выходы моей модели.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

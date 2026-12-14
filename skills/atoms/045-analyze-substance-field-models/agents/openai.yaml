@@ -1,0 +1,14 @@
+interface:
+  display_name: Вепольный анализ ТРИЗ
+  short_description: Строит и преобразует вепольные модели ТРИЗ
+  default_prompt: Используй $analyze-substance-field-models, чтобы построить вепольные
+    модели технической проблемы и получить прослеживаемые идеи.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

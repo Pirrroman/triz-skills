@@ -1,0 +1,14 @@
+interface:
+  display_name: АТОМ-073 — Фасилитация передачи решения
+  short_description: Проводит управляемую передачу решения между командами
+  default_prompt: Используй $facilitate-solution-handover, чтобы подготовить и провести
+    передачу решения принимающей команде.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

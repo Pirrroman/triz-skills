@@ -1,0 +1,14 @@
+interface:
+  display_name: Квалификация инновационных заявок
+  short_description: Оценка внешней новизны и неопределённости
+  default_prompt: Используй $qualify-innovation-requests, чтобы квалифицировать эту
+    заявку по внешней новизне и существенной неопределённости.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

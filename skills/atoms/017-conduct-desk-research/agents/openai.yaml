@@ -1,0 +1,14 @@
+interface:
+  display_name: Кабинетное исследование
+  short_description: Доказательный поиск по АТОМУ-017
+  default_prompt: Используй $conduct-desk-research, чтобы провести прослеживаемое
+    кабинетное исследование и выпустить АРТ-002–005.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

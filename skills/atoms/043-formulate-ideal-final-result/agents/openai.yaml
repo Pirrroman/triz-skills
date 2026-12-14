@@ -1,0 +1,14 @@
+interface:
+  display_name: Формулировка ИКР
+  short_description: Строит ИКР и карту разрывов по ТРИЗ
+  default_prompt: Используй $formulate-ideal-final-result, чтобы сформулировать ИКР
+    для моей задачи и построить карту разрывов.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

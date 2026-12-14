@@ -1,0 +1,14 @@
+interface:
+  display_name: Начальные гипотезы решения
+  short_description: Формирует портфель гипотез по АТОМУ-015
+  default_prompt: Используй $form-initial-solution-hypotheses, чтобы построить начальные
+    гипотезы решения для моей задачи.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

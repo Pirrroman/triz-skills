@@ -1,0 +1,14 @@
+interface:
+  display_name: Поисковое прототипирование
+  short_description: Генерирует решения через быстрые прототипы
+  default_prompt: Используй $generate-solutions-through-prototyping, чтобы провести
+    АТОМ‑057 и превратить наблюдения от прототипов в новые механизмы решения.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

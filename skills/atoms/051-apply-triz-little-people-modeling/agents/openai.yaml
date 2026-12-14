@@ -1,0 +1,14 @@
+interface:
+  display_name: Метод маленьких человечков ТРИЗ
+  short_description: Моделирует локальные взаимодействия по АТОМ‑051
+  default_prompt: Используй $apply-triz-little-people-modeling, чтобы применить АТОМ‑051
+    к этой технической проблеме.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

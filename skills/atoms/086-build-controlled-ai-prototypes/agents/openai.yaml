@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ‑086: управляемый ИИ‑прототип'
+  short_description: Создаёт исполняемый прототип под контролем человека
+  default_prompt: Используй $build-controlled-ai-prototypes, чтобы превратить утверждённое
+    решение в безопасный исполняемый прототип с проверками и контрольными точками.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

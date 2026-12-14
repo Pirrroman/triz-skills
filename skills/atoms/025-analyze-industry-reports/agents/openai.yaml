@@ -1,0 +1,14 @@
+interface:
+  display_name: Анализ отраслевых отчётов
+  short_description: Критический синтез отраслевых отчётов
+  default_prompt: Используй $analyze-industry-reports, чтобы критически сопоставить
+    корпус отраслевых отчётов и выпустить АРТ-015/016/017.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

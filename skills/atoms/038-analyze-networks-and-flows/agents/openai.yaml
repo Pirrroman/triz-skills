@@ -1,0 +1,14 @@
+interface:
+  display_name: Анализ сетей и потоков
+  short_description: Сетевой анализ связей, потоков и структуры
+  default_prompt: Используй $analyze-networks-and-flows, чтобы построить и проверить
+    сетевую модель по моим данным о связях или потоках.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

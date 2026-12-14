@@ -1,0 +1,15 @@
+interface:
+  display_name: Оркестратор инновационных задач
+  short_description: 'Оркестратор 1.1.1: анализ с реальными паузами'
+  default_prompt: 'Используй $orchestrate-innovation-requests: проведи мою идею по
+    методологии 1.15, самостоятельно подготовь анализ и остановись для моего участия
+    на 041 и 068.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

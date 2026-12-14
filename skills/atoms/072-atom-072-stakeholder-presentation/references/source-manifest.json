@@ -1,0 +1,30 @@
+{
+  "skill_name": "atom-072-stakeholder-presentation",
+  "skill_version": "1.0.0",
+  "atom_id": "072",
+  "atom_card_version": "0.2",
+  "source_system_version": "1.14",
+  "source_system_date": "2026-08-22",
+  "sources": [
+    {
+      "file": "01_База_атомов_v1.14_20260822.xlsx",
+      "size_bytes": 1665473,
+      "sha256": "e0597ec060d28851b85865aed3a5dc4cebc46915a28373be2c0d989eb7b2e274"
+    },
+    {
+      "file": "02_Методики_атомов_v1.14_20260822.docx",
+      "size_bytes": 923229,
+      "sha256": "6e73101caaca332d492db986b7e338f56167cba00306dbe75d7c99b079631c16"
+    },
+    {
+      "file": "03_Правила_системы_v1.14_20260822.docx",
+      "size_bytes": 191419,
+      "sha256": "e1654d4543f177745d22abd685b66efd9ca6fc884a9a706c9b980d172e12559a"
+    },
+    {
+      "file": "04_Плейбуки_v1.14_20260822.xlsx",
+      "size_bytes": 103973,
+      "sha256": "4a667060c12ed1846b77f5de407d479aeaccb7851a366ca405cb6def1eccd26b"
+    }
+  ]
+}

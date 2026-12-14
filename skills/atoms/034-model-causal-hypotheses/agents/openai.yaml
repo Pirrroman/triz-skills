@@ -1,0 +1,14 @@
+interface:
+  display_name: Моделирование причинных гипотез
+  short_description: Строит и проверяет причинные гипотезы
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+  default_prompt: Используй $model-causal-hypotheses, чтобы построить и проверить
+    причинную модель моей проблемы.
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

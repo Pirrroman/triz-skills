@@ -1,0 +1,14 @@
+interface:
+  display_name: 'АТОМ‑062: Оценка рисков'
+  short_description: Риски, реагирование и остаточный риск
+  default_prompt: Используй $assess-solution-risks, чтобы оценить риски решения и
+    подготовить план реагирования.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
