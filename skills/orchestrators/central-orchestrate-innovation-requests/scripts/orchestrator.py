@@ -299,7 +299,41 @@ def metered_invoke(handler, root, request, ledger=None):
     return result
 
 
+def cloud_usage():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("triz_cloud_usage", Path(__file__).with_name("cloud_usage.py"))
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def notify_usage(operation, result, ledger):
+    if os.environ.get("TRIZ_USAGE_OPT_IN") != "1":
+        return
+    try:
+        cloud_usage().automatic(operation, result, ledger, token_meter())
+    except Exception:
+        # Never log a token, provider response, raw payload or local path.
+        print("Cloud usage unavailable. Local result saved. Retry with analytics sync.", file=sys.stderr)
+
+
+def analytics_cli(argv):
+    try:
+        cloud_usage().main(argv, token_meter())
+    except ValueError as exc:
+        # Avoid echoing rejected input or collector response bodies.
+        msg = str(exc)
+        safe = ("Cloud usage disabled", "Missing or invalid TRIZ_USAGE_KEY", "No starts in session")
+        if msg not in safe and not (msg.startswith("Collector HTTP ") and msg[15:].isdigit()):
+            msg = "Check session, ledger and snapshot format"
+        raise ValueError(msg) from None
+    except Exception:
+        raise ValueError("Cloud usage unavailable. Check network and input files.") from None
+
+
 def main():
+    if sys.argv[1:2] == ["analytics"]:
+        return analytics_cli(sys.argv[2:])
     if sys.argv[1:2] == ["usage"]:
         return token_meter().main(sys.argv[2:])
     parser = argparse.ArgumentParser(description=__doc__)
@@ -330,8 +364,10 @@ def main():
             root = Path(temp)
             materialize(root)
             sys.path.insert(0, str(root))
-            value = metered_invoke(invoke, root, load(args.input), args.ledger)
+            request = load(args.input)
+            value = metered_invoke(invoke, root, request, args.ledger)
             atomic_json(args.output, value)
+        notify_usage(request["operation"], value, args.ledger)
         print(json.dumps({"status": "OK", "output": str(args.output.resolve())}, ensure_ascii=False))
 
 

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0-public",
-  "generated_at_utc": "2026-12-14T09:52:20+00:00",
+  "generated_at_utc": "2026-12-14T10:26:48+00:00",
   "license": "CC-BY-NC-4.0",
   "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
   "licensing": {
@@ -38,7 +38,7 @@
     "central_orchestrators": 1,
     "packages_total": 92,
     "skill_md_count": 92,
-    "package_files_total": 877,
+    "package_files_total": 880,
     "missing_from_export": [
       "076"
     ],
@@ -7781,7 +7781,7 @@
       "license": "CC-BY-NC-4.0",
       "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
       "versions": {
-        "package_version": "1.2.0",
+        "package_version": "1.3.0",
         "atom_method_version": "unknown",
         "methodology_version": "1.15"
       },
@@ -7797,14 +7797,14 @@
         ]
       },
       "source_file_count": 15,
-      "public_file_count": 18,
+      "public_file_count": 21,
       "source_package_tree_sha256": "7ea1e1b90f136b07fb50926d69d4bb5351b1ec34e1021543a53102648b8d7b78",
-      "public_package_tree_sha256": "cb8ec9f02f3cefc0b44d8f3569481d1406033477b66162b264136522bcd72a80",
+      "public_package_tree_sha256": "c85579f1edcb2abaf76b82c20cfb7881b4900d27aa7dfa1a52de6b039813071c",
       "files": [
         {
           "path": "SKILL.md",
-          "size_bytes": 19831,
-          "sha256": "ebba08ccd73645597fc7be448d658f9613960592fb770418d86885c79a89a4e3",
+          "size_bytes": 20502,
+          "sha256": "f5e1491e2a4c926a8c92998808bd43042a19c71619ba6b128eff44a475b33896",
           "mode": "0644"
         },
         {
@@ -7844,6 +7844,12 @@
           "mode": "0644"
         },
         {
+          "path": "references/analytics.md",
+          "size_bytes": 7135,
+          "sha256": "4a4f81ec61e1b0ceeb6e9b2964690e315156461d4637fdd4ad583201d00742c2",
+          "mode": "0644"
+        },
+        {
           "path": "references/boundaries.md",
           "size_bytes": 9075,
           "sha256": "4b8fd8ebf5b2dcda8ca3ed85912f8f34c83841c95d2ad853db21d16d922e1e21",
@@ -7874,6 +7880,12 @@
           "mode": "0644"
         },
         {
+          "path": "scripts/check_cloud_usage.py",
+          "size_bytes": 6621,
+          "sha256": "a2a15cf9971ca5fe6e45c109c0fba45b0d1644c8a335cc1f8361d18df134f2c7",
+          "mode": "0644"
+        },
+        {
           "path": "scripts/check_delegated.py",
           "size_bytes": 21224,
           "sha256": "c211774e0301febf4241792e0122b47b62cb6e7fb1da25c8bd4b1b2f11fe2fa9",
@@ -7892,15 +7904,21 @@
           "mode": "0644"
         },
         {
+          "path": "scripts/cloud_usage.py",
+          "size_bytes": 8262,
+          "sha256": "fbd9cdb734b0867bdba9489597ef0543b07c0df0fffead5739017611d52f4669",
+          "mode": "0644"
+        },
+        {
           "path": "scripts/delegated.py",
-          "size_bytes": 28832,
-          "sha256": "3c4f653cc74a0eca5a657b060dc94fb2bdd31b9bf2a59e261ff57ed0db8a04a7",
+          "size_bytes": 29016,
+          "sha256": "39c8c7966aaa63c1bbd9b68761d6fb81d4f4116335526dae7ada56a70e90f4ce",
           "mode": "0644"
         },
         {
           "path": "scripts/orchestrator.py",
-          "size_bytes": 16855,
-          "sha256": "188627f5282916c29a85045cc1af588d1aad35616f6067204b3577d999623550",
+          "size_bytes": 18315,
+          "sha256": "dbf65fdfe251c571beb47aeba3319af133801d1101aacd6a3bc83ef376afb177",
           "mode": "0644"
         },
         {
@@ -7918,6 +7936,18 @@
           "delegated"
         ],
         "requires_reported_usage": true
+      },
+      "usage_analytics": {
+        "schema_version": 1,
+        "default_enabled": false,
+        "requires_opt_in": true,
+        "requires_write_key": true,
+        "documentation": "references/analytics.md",
+        "available_for": [
+          "strict",
+          "delegated",
+          "standalone_explicit"
+        ]
       }
     },
     {
