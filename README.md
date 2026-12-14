@@ -57,7 +57,7 @@ from urllib.request import urlopen
 repo = "Pirrroman/triz-skills"
 skill_id = "043"
 # Зафиксированная версия библиотеки. Для обновления укажите SHA нужного коммита.
-revision = "0ba0f23475c67c0f33d537bdf38dd7287581a11b"
+revision = "e6fdd8c6d161bf9b684f299240eb65ae4338076a"
 base = f"https://raw.githubusercontent.com/{repo}/{revision}/"
 
 def read(path):
